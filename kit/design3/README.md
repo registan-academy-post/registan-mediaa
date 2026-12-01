@@ -1,0 +1,56 @@
+# Kundalik postlar — yo'riqnoma (KANAL YURITISH, egasi tasdiqlagan, 24-noyabr / 1-dekabr)
+
+Avval CLAUDE.md ni to'liq o'qing. Bu fayl har bir vaqt uchun aniq ish tartibi. Barcha vaqtlar Toshkent (UTC+5).
+
+## Umumiy qoidalar (hamma postlar)
+- Rasm: `python3 kit/design3/render.py spec.json out.jpg` (suratsiz uslub; spec turlari render.py boshida).
+  Ustoz SURATLARI ishlatilmaydi (egasi yangilarini yuboradi). Istisno: Mr Johns (kit/design2/photos/johns_cut.png).
+  Begona/AI/boshqa filial suratlari TAQIQLANGAN.
+- Caption (parse_mode HTML): BUTUN matn <b> qalin, har qatorda emoji, qatorlar orasida BO'SH QATOR, sarlavha KATTA HARF,
+  hafta kunlari bosh harf bilan. Oxirida kit/design3/footer.txt. Caption ≤ 1024 belgi (teglarsiz).
+- Inline tugmalar (sendPhoto): [["✍️ Bepul darsga yozilish" -> https://registan.edutizim.uz/order/entry/?survey=s33,
+  "📍 Xaritada ochish" -> https://goo.gl/maps/ziHA5ukgVtbGmwwR6]]. Test e'lonida o'rniga "🚀 Testni boshlash" -> bot havolasi.
+- Faktlar faqat manbadan: EduTizim (Registon_Academy konnektori), sayt registanlc-academy-branch.netlify.app (var USTOZLAR),
+  CLAUDE.md dagi egasi tuzatishlari (Mr Johns: 8 yil, IELTS 8.5, 1200+ o'quvchi; Odinaxon: 3 yil). Narx, chegirma, sana O'YLAB TOPILMAYDI.
+- HECH QACHON soxta ism, natija, qatnashchi, sharh yozilmaydi.
+- Yuborish: rasmni posts/<sana>/<HHMM>_<nom>.jpg ga, queue/pending/<sana>-<HHMM>-<nom>.json (not_before = slot vaqti +05:00) yozing,
+  commit (user Claude) + push. Slot vaqti kelganda (until-loop bilan kuting) workflow ni ishga tushiring:
+  `gh api -X POST repos/registan-academy-post/registan-mediaa/actions/workflows/post.yml/dispatches -f ref=main`,
+  so'ng queue/sent da `ok: true` ekanini tekshiring. failed bo'lsa sababini tuzatib bir marta qayta yuboring.
+- Oxirida log/posted.jsonl ga bir qator: {"date","slot","kind","topic","message_id"} qo'shib push qiling (takrorlanmaslik uchun o'qiladi).
+- Muammo bo'lsa (ma'lumot yo'q, xato) — post chiqarmang, sababini log ga yozing.
+
+## 09:15 — Foydali post yoki ta'lim yangiligi
+Eng sara: WebSearch bilan oxirgi 3 kun ichidagi haqiqiy O'zbekiston ta'lim yangiligi (manbasi bilan) YOKI ingliz/rus/matematika bo'yicha
+foydali maslahat (masalan "kun iborasi", imtihon sirlari). log dan oxirgi 14 kunni tekshirib takrorlamang.
+Rasm: card turi, pill "Ta'lim yangiligi" / "Kun iborasi", title 2 qator, rows = 3–4 qisqa fakt.
+
+## 12:00 — Qabul ochiq
+EduTizim `edutizim_groups_list` (state active): kurs Ingliz tili / Rus tili / Matematika, `students` < 4 bo'lgan guruhlar.
+log dan oxirgi 7 kunda e'lon qilinmagan guruhni tanlang (navbat: eng kam o'quvchili birinchi).
+Kunlar: courseDay.days [2,4,6] = Toq kunlar (Dushanba, Chorshanba, Juma); [3,5,7] = Juft kunlar (Seshanba, Payshanba, Shanba).
+Ustoz tajribasi: saytdan (CLAUDE.md tuzatishlari ustun). Daraja: subCourse.name (Beginner, Elementary, Kids Level 1...).
+Mr Johns guruhi bo'lsa tayyor rasm: posts/drafts/qabul_johns_beginner_toq_1000.jpg (Beginner, toq kunlar 10:00) — faqat o'sha guruh uchun.
+Caption namunasi (2026-11-24 qabul posti, queue/sent/2026-11-24-1200-qabul-edit3.json) bilan bir xil shakl.
+
+## 13:30 — Ustoz bilan tanishuv (Seshanba: viktorina)
+Ustoz: saytdagi ustozlardan biri (log da oxirgi 14 kunda bo'lmagan). Rasm: card, pill = fani, title = ism (2 qator),
+rows = Tajriba, Yutuqlar (sayt belgi), Guruhlari (EduTizim dan kunlar va soatlar). Ustoz surati YO'Q.
+SESHANBA: 13:30 da viktorina — card rasm (pill fan, title "3 ta savol") + sendPhoto, keyin 3 ta sendPoll (type quiz,
+is_anonymous true, 4 variant, correct_option_id, explanation ≤200). Fanlar navbat bilan.
+
+## 15:00 — Maslahat posti
+Fan kun bo'yicha: Dushanba Ingliz, Seshanba Rus, Chorshanba Matematika, Payshanba Ingliz, Juma Rus, Shanba Matematika, Yakshanba — yo'q.
+Mavzu: "Natija to'xtadimi?", "Balingiz o'smayaptimi?", imtihon tuzoqlari, uyda mashq usullari. 3–5 aniq, foydali maslahat.
+Rasm: card, pill = fan, title = savol (2 qator), rows = qisqa maslahatlar.
+
+## 19:30 — Test
+Jadval: Seshanba Ingliz e'lon; Chorshanba Ingliz natija; Payshanba Matematika e'lon; Juma Matematika natija;
+Shanba Rus e'lon; Yakshanba Rus natija; Dushanba — yo'q.
+E'lon: quiz bot/quizzes/<YYYYMMDD>.json (id = bugungi sana) KV `registan-test-kv` da `quiz:<id>` bo'lishi shart
+(opens bugun 19:30, closes ertaga 19:30, 15 savol, point 2.5, topics). Yo'q bo'lsa — bot/syllabus va oldingi quizlar uslubida yangi
+15 savol tuzing (javoblarni ikki marta tekshiring, matematikani python bilan), KV ga va repoga qo'ying.
+Rasm: card (pill fan, title "Kunlik<br>test", rows Savollar/Vaqt/Ochiq/Sovrin, foot_left "Test botda", foot_right "Bepul sinov darsi").
+Caption: queue/sent/2026-12-01-1930-test-ingliz.json shakli. Tugma "🚀 Testni boshlash" -> https://t.me/RegistanAcademyYordamchiBot?start=test_<id>
+Natija: `python3 kit/design3/results.py <kechagi id> "<Fan>" "<FAN: MAVZU — NATIJALAR>" "Keyingi test: <Kun>, 19:30 — <Fan>" out.jpg cap.json`
+(exit 2 = qatnashchi yo'q -> post chiqarmang). Caption = cap.json + footer.
