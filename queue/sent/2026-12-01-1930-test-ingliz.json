@@ -1,0 +1,175 @@
+{
+ "id": "2026-12-01-1930-test-ingliz",
+ "not_before": "2026-12-01T19:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-01/1930_test_ingliz_elon.jpg",
+    "caption": "🏆🔥 <b>KUNLIK TEST: INGLIZ TILI</b> 🔥🏆\n\n📚 <b>Mavzular: Present Simple va Continuous, Past Simple, Predloglar (In, On, At), Can, Ko‘plik, Egalik ('s), Qiyoslash, A / An, Kundalik so‘zlar</b>\n\n📝 <b>15 ta savol · Har biri 2.5 ball</b>\n\n⏱ <b>Vaqt: 15 daqiqa</b>\n\n📅 <b>Test 02.12 soat 19:30 gacha ochiq</b>\n\n🥇🥈🥉 <b>TOP-3 ga Registon sertifikati va bepul sinov darsi!</b>\n\n👇 <b>Boshlash uchun pastdagi tugmani bosing. Har kim bir marta qatnashadi!</b>\n\n📞 <b>+998 93 551 27 00</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML",
+    "reply_markup": {
+     "inline_keyboard": [
+      [
+       {
+        "text": "🚀 Testni boshlash",
+        "url": "https://t.me/RegistanAcademyYordamchiBot?start=test_20261201"
+       }
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3837,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796135419,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv1rDtn7_-YFiotopS0geYWvwdKv-AAC3xBrGzEnfVABVJwrCh4jgQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD3xBrGzEnfVB4",
+      "file_size": 1441,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv1rDtn7_-YFiotopS0geYWvwdKv-AAC3xBrGzEnfVABVJwrCh4jgQEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD3xBrGzEnfVBy",
+      "file_size": 16739,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv1rDtn7_-YFiotopS0geYWvwdKv-AAC3xBrGzEnfVABVJwrCh4jgQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD3xBrGzEnfVB9",
+      "file_size": 52287,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv1rDtn7_-YFiotopS0geYWvwdKv-AAC3xBrGzEnfVABVJwrCh4jgQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD3xBrGzEnfVB-",
+      "file_size": 93601,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv1rDtn7_-YFiotopS0geYWvwdKv-AAC3xBrGzEnfVABVJwrCh4jgQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD3xBrGzEnfVB8",
+      "file_size": 215681,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 KUNLIK TEST: INGLIZ TILI 🔥🏆\n\n📚 Mavzular: Present Simple va Continuous, Past Simple, Predloglar (In, On, At), Can, Ko‘plik, Egalik ('s), Qiyoslash, A / An, Kundalik so‘zlar\n\n📝 15 ta savol · Har biri 2.5 ball\n\n⏱ Vaqt: 15 daqiqa\n\n📅 Test 02.12 soat 19:30 gacha ochiq\n\n🥇🥈🥉 TOP-3 ga Registon sertifikati va bepul sinov darsi!\n\n👇 Boshlash uchun pastdagi tugmani bosing. Har kim bir marta qatnashadi!\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 39,
+      "length": 140,
+      "type": "bold"
+     },
+     {
+      "offset": 184,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 219,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 239,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 281,
+      "length": 51,
+      "type": "bold"
+     },
+     {
+      "offset": 337,
+      "length": 69,
+      "type": "bold"
+     },
+     {
+      "offset": 411,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 433,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 474,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 474,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 490,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 490,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 507,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 507,
+      "length": 6,
+      "type": "bold"
+     }
+    ],
+    "reply_markup": {
+     "inline_keyboard": [
+      [
+       {
+        "text": "🚀 Testni boshlash",
+        "url": "https://t.me/RegistanAcademyYordamchiBot?start=test_20261201"
+       }
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-01T14:30:19.959509+00:00"
+}
