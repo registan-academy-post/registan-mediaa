@@ -25,6 +25,15 @@ Eng sara: WebSearch bilan oxirgi 3 kun ichidagi haqiqiy O'zbekiston ta'lim yangi
 foydali maslahat (masalan "kun iborasi", imtihon sirlari). log dan oxirgi 14 kunni tekshirib takrorlamang.
 Rasm: card turi, pill "Ta'lim yangiligi" / "Kun iborasi", title 2 qator, rows = 3–4 qisqa fakt.
 
+### DUSHANBA 09:15 — "Yangi hafta" posti (egasi, 1-dekabr; shu kuni oddiy foydali post o'rniga)
+Hafta boshi uchun ruhlantiruvchi post: "Yangi hafta — yangi imkoniyat / yangi energiya" ruhida.
+Tarkibi: 1) qisqa, samimiy motivatsiya (2-3 qator, o'quvchi va ota-onalarga); 2) shu haftaning test jadvali:
+Seshanba 19:30 Ingliz tili, Payshanba 19:30 Matematika, Shanba 19:30 Rus tili (TOP-3 ga sertifikat va bepul sinov darsi);
+3) haftalik maqsad yoki kichik maslahat (masalan "har kuni 15 daqiqa takrorlash"); 4) "Bepul darsga yozilish" chaqirig'i.
+Rasm: card turi, pill "Yangi hafta", title "Yangi<br>hafta", rows = [["Seshanba","Ingliz tili testi · 19:30"],
+["Payshanba","Matematika testi · 19:30"],["Shanba","Rus tili testi · 19:30"],["Sovrin","TOP-3 ga sertifikat"]],
+foot_left "Yangi energiya!", foot_right "+998 93 551 27 00". Har hafta motivatsiya matni boshqacha bo'lsin (log dan tekshiring).
+
 ## 12:00 — Qabul ochiq
 EduTizim `edutizim_groups_list` (state active) — Registon_Academy konnektori. Konnektor YO'Q bo'lsa: kit/design3/groups_snapshot.json
 (zaxira; snapshot_date 7 kundan eski bo'lsa ham ishlatish mumkin, lekin log ga "snapshot" deb yozing): kurs Ingliz tili / Rus tili / Matematika, `students` < 4 bo'lgan guruhlar.

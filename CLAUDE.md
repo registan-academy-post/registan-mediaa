@@ -13,7 +13,7 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
 
 ## Kanal jadvali (24-noyabrdan, egasi tasdiqlagan)
 - ISH TARTIBI: kit/design3/README.md (har slot uchun). 1-dekabrdan barcha 5 slot har kuni avtomatik (scheduled tasks).
-- 09:15 Foydali post yoki ta'lim yangiligi (eng saralari).
+- 09:15 Foydali post yoki ta'lim yangiligi (eng saralari). DUSHANBA 09:15: "Yangi hafta" posti (motivatsiya + haftalik test jadvali) — egasi, 1-dekabr.
 - 12:00 Qabul ochiq: EduTizim (Registon_Academy, edutizim_groups_list) dan ingliz/rus/matematika guruhlaridan o'quvchisi 4 tadan kam guruh.
   Post: fan + daraja, Ustoz, Tajriba (saytdan: registanlc-academy-branch.netlify.app, var USTOZLAR), Dars kunlari, Soati. Ixcham, hamma tushunadigan.
   EduTizim kunlari: [2,4,6] = toq kunlar (Du/Chor/Ju), [3,5,7] = juft kunlar (Se/Pay/Sha).
