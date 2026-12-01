@@ -25,7 +25,7 @@ Eng sara: WebSearch bilan oxirgi 3 kun ichidagi haqiqiy O'zbekiston ta'lim yangi
 foydali maslahat (masalan "kun iborasi", imtihon sirlari). log dan oxirgi 14 kunni tekshirib takrorlamang.
 Rasm: card turi, pill "Ta'lim yangiligi" / "Kun iborasi", title 2 qator, rows = 3–4 qisqa fakt.
 
-### DUSHANBA 09:15 — "Yangi hafta" posti (egasi, 1-dekabr; shu kuni oddiy foydali post o'rniga)
+## DUSHANBA 08:00 — "Yangi hafta" posti (egasi, 1-dekabr; alohida slot, 09:15 dagi foydali post ham odatdagidek chiqadi)
 Hafta boshi uchun ruhlantiruvchi post: "Yangi hafta — yangi imkoniyat / yangi energiya" ruhida.
 Tarkibi: 1) qisqa, samimiy motivatsiya (2-3 qator, o'quvchi va ota-onalarga); 2) shu haftaning test jadvali:
 Seshanba 19:30 Ingliz tili, Payshanba 19:30 Matematika, Shanba 19:30 Rus tili (TOP-3 ga sertifikat va bepul sinov darsi);
