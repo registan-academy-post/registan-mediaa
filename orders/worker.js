@@ -1,28 +1,40 @@
-// Regbooks — kunlik zakazlar xabarnomasi (Cloudflare Worker)
-// bito (regbooks.bito.uz) dan kun davomida tushgan buyurtmalarni olib, Telegram guruhiga yuboradi.
+// Regbooks — zayavka xabarnomasi (Cloudflare Worker)
+// 1) Har yangi zayavka tushganda — darhol guruhga to'liq shablon bilan yuboradi.
+// 2) Har kuni 19:00 (Toshkent) — kunlik yig'ma hisobot yuboradi.
 //
 // Maxfiy sozlamalar (Cloudflare secrets):
-//   BITO_PHONE     +998XXXXXXXXX
-//   BITO_PASSWORD  bito paroli
-//   BITO_USERNAME  regbooks
-//   BOT_TOKEN      Telegram bot tokeni
-//   GROUP_ID       guruh chat_id (masalan -1001234567890)
-//   TRIGGER_SECRET qo'lda ishga tushirish uchun maxfiy so'z
-// Oddiy sozlamalar (vars):
-//   QUIET_IF_EMPTY  "1" bo'lsa, zakaz bo'lmagan kuni xabar yubormaydi
+//   BITO_PHONE  BITO_PASSWORD  BITO_USERNAME  BOT_TOKEN  GROUP_ID  TRIGGER_SECRET
+// Oddiy sozlama (var):
+//   QUIET_IF_EMPTY  "1" — zakaz bo'lmagan kuni kunlik hisobot yuborilmaydi
+// Bog'lanish: KV (yuborilgan zayavkalarni eslab qolish uchun)
 
 const API = "https://api.bito.uz/back-api";
 const TZ = 5 * 3600 * 1000; // Toshkent UTC+5
+const CRON_KUNLIK = "0 14 * * *"; // 19:00 Toshkent
 
 const bugun = (t = Date.now()) => new Date(t + TZ).toISOString().slice(0, 10);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const son = (n) => Math.round(Number(n) || 0).toLocaleString("ru-RU").replace(/ /g, " ");
+
+const p2 = (x) => String(x).padStart(2, "0");
+
+function vaqt(iso) {
+  const d = new Date(new Date(iso).getTime() + TZ);
+  return `${p2(d.getUTCDate())}.${p2(d.getUTCMonth() + 1)}.${d.getUTCFullYear()} · ${p2(d.getUTCHours())}:${p2(d.getUTCMinutes())}`;
+}
+
+// Toshkent vaqtida faqat soat:daqiqa
+function soat(iso) {
+  const d = new Date(new Date(iso).getTime() + TZ);
+  return `${p2(d.getUTCHours())}:${p2(d.getUTCMinutes())}`;
+}
 
 const HOLAT = {
   new: "Yangi", accepted: "Qabul qilingan", in_progress: "Jarayonda",
   done: "Bajarildi", canceled: "Bekor qilingan",
 };
 
+// ---------- bito ----------
 async function bitoLogin(env) {
   const r = await fetch(`${API}/admin/v2/login`, {
     method: "POST",
@@ -60,74 +72,138 @@ async function tg(env, method, body) {
   return r.json();
 }
 
-// ---- kunlik hisobot matnini yig'ish ----
-export async function hisobot(env, kun) {
-  const token = await bitoLogin(env);
-  const sahifa = await bito(token, "admin/sale-order/get-paging", { page: 1, limit: 200 });
-  const kunlik = (sahifa?.data || []).filter((o) => String(o.date || "").slice(0, 10) === kun);
+const yubor = (env, text) =>
+  tg(env, "sendMessage", { chat_id: env.GROUP_ID, text, parse_mode: "HTML", disable_web_page_preview: true });
 
-  if (!kunlik.length) return { bosh: 0, matn: `📦 <b>${kun}</b>\n\nBugun zakaz tushmadi.` };
+// ---------- 1) bitta zayavka shabloni ----------
+export function zayavkaMatni(d) {
+  const prods = [...(d.products || [])].sort((a, b) => (b.amount || 0) - (a.amount || 0));
+  const jami = prods.reduce((s, p) => s + (p.amount || 0), 0);
+  const c = d.customer || {};
+  return [
+    `🧾 <b>Yangi zayavka</b> — #${esc(d.uuid)}`,
+    "",
+    `🏢 <b>${esc(c.name || "—")}</b>`,
+    `📞 ${esc(c.phone_number || "—")}`,
+    `🕒 ${esc(vaqt(d.date))}`,
+    "",
+    `📚 <b>Kitoblar — ${prods.length} nom</b>`,
+    ...prods.map((p) => `${son(p.amount)} × ${esc(p.name || "—")}`),
+    "",
+    "━━━━━━━━━━━━━━━",
+    `📦 Jami: <b>${son(jami)} dona</b>`,
+    `💰 Summa: <b>${son(d.total_price)} so'm</b>`,
+    `🔖 Holati: ${esc(HOLAT[d.state] || d.state)}`,
+  ].join("\n");
+}
 
-  const det = await bito(token, "admin/sale-order/get-by-ids", { ids: kunlik.map((o) => o._id) });
-  const byId = new Map((det || []).map((d) => [d._id, d]));
-
+// ---------- 2) kunlik yig'ma ----------
+export function kunlikMatni(kun, buyurtmalar) {
+  if (!buyurtmalar.length) return `📊 <b>${kun}</b>\n\nBugun zayavka tushmadi.`;
   let jamiKitob = 0, jamiSum = 0;
-  const qatorlar = kunlik
+  const qatorlar = buyurtmalar
     .sort((a, b) => String(a.date).localeCompare(String(b.date)))
-    .map((o) => {
-      const d = byId.get(o._id) || o;
-      const mahsulotlar = d.products || [];
-      const kitob = mahsulotlar.reduce((s, p) => s + (p.amount || 0), 0);
-      const summa = d.total_price || 0;
-      jamiKitob += kitob; jamiSum += summa;
-      const vaqt = String(o.date).slice(11, 16);
+    .map((d) => {
+      const kitob = (d.products || []).reduce((s, p) => s + (p.amount || 0), 0);
+      jamiKitob += kitob; jamiSum += d.total_price || 0;
       return (
-        `• <b>${esc(o.customer?.name || "—")}</b> — #${esc(o.uuid)}\n` +
-        `   ${son(kitob)} dona · ${mahsulotlar.length} xil nom · ${son(summa)} so'm` +
-        ` · ${esc(HOLAT[o.state] || o.state)} · ${esc(vaqt)}`
+        `• <b>${esc(d.customer?.name || "—")}</b> — #${esc(d.uuid)}\n` +
+        `   ${son(kitob)} dona · ${(d.products || []).length} nom · ${son(d.total_price)} so'm` +
+        ` · ${esc(HOLAT[d.state] || d.state)} · ${esc(soat(d.date))}`
       );
     });
-
-  const matn =
-    `📦 <b>Kunlik zakazlar — ${kun}</b>\n\n` +
-    qatorlar.join("\n") +
-    `\n\n━━━━━━━━━━━━━━━\n` +
-    `Jami: <b>${kunlik.length} ta zakaz</b> · <b>${son(jamiKitob)} dona</b> · <b>${son(jamiSum)} so'm</b>`;
-
-  return { bosh: kunlik.length, matn };
+  return [
+    `📊 <b>Kunlik yakun — ${kun}</b>`, "",
+    ...qatorlar, "",
+    "━━━━━━━━━━━━━━━",
+    `Jami: <b>${buyurtmalar.length} ta zayavka</b> · <b>${son(jamiKitob)} dona</b> · <b>${son(jamiSum)} so'm</b>`,
+  ].join("\n");
 }
 
-async function yubor(env, kun) {
-  const { bosh, matn } = await hisobot(env, kun);
-  if (!bosh && String(env.QUIET_IF_EMPTY || "") === "1") return { skipped: true };
-  const res = await tg(env, "sendMessage", {
-    chat_id: env.GROUP_ID, text: matn, parse_mode: "HTML", disable_web_page_preview: true,
-  });
-  return { bosh, ok: res?.ok === true, xato: res?.description };
+// ---------- ma'lumot olish ----------
+async function buyurtmalar(token, { limit = 200 } = {}) {
+  const s = await bito(token, "admin/sale-order/get-paging", { page: 1, limit });
+  return s?.data || [];
 }
 
-const sozlangan = (env) => Boolean(env.BITO_PHONE && env.BITO_PASSWORD && env.BOT_TOKEN && env.GROUP_ID);
+async function tafsilot(token, ids) {
+  if (!ids.length) return [];
+  const out = [];
+  for (let i = 0; i < ids.length; i += 25) {
+    out.push(...(await bito(token, "admin/sale-order/get-by-ids", { ids: ids.slice(i, i + 25) })));
+  }
+  return out;
+}
+
+// ---------- yangi zayavkalarni yuborish ----------
+async function yangilar(env, { quruq = false } = {}) {
+  const token = await bitoLogin(env);
+  const ro = await buyurtmalar(token, { limit: 50 });
+
+  // Birinchi ishga tushish: mavjudlarini "yuborilgan" deb belgilaymiz, guruhga hech narsa ketmaydi.
+  const ekilgan = await env.KV.get("seeded");
+  if (!ekilgan) {
+    await Promise.all(ro.map((o) => env.KV.put(`posted:${o._id}`, "1", { expirationTtl: 60 * 60 * 24 * 90 })));
+    await env.KV.put("seeded", new Date().toISOString());
+    return { seeded: ro.length };
+  }
+
+  const yangi = [];
+  for (const o of ro) {
+    if (!(await env.KV.get(`posted:${o._id}`))) yangi.push(o);
+  }
+  if (!yangi.length) return { yangi: 0 };
+
+  const det = await tafsilot(token, yangi.map((o) => o._id));
+  det.sort((a, b) => String(a.date).localeCompare(String(b.date)));
+
+  let yuborilgan = 0;
+  for (const d of det) {
+    if (quruq) { yuborilgan++; continue; }
+    const r = await yubor(env, zayavkaMatni(d));
+    if (r?.ok) {
+      await env.KV.put(`posted:${d._id}`, "1", { expirationTtl: 60 * 60 * 24 * 90 });
+      yuborilgan++;
+    }
+  }
+  return { yangi: yangi.length, yuborilgan };
+}
+
+// ---------- kunlik yakun ----------
+async function kunlik(env, kun, { quruq = false } = {}) {
+  const token = await bitoLogin(env);
+  const ro = (await buyurtmalar(token)).filter((o) => String(o.date || "").slice(0, 10) === kun);
+  const det = await tafsilot(token, ro.map((o) => o._id));
+  const matn = kunlikMatni(kun, det);
+  if (quruq) return { bosh: det.length, matn };
+  if (!det.length && String(env.QUIET_IF_EMPTY || "") === "1") return { bosh: 0, skipped: true };
+  const r = await yubor(env, matn);
+  return { bosh: det.length, ok: r?.ok === true, xato: r?.description };
+}
+
+const sozlangan = (env) => Boolean(env.BITO_PHONE && env.BITO_PASSWORD && env.BOT_TOKEN && env.GROUP_ID && env.KV);
 
 export default {
   async scheduled(event, env, ctx) {
-    if (!sozlangan(env)) return; // sozlamalar to'liq emas — jim turamiz
+    if (!sozlangan(env)) return;
+    const ish = event.cron === CRON_KUNLIK ? kunlik(env, bugun()) : yangilar(env);
     ctx.waitUntil(
-      yubor(env, bugun()).catch((e) =>
-        tg(env, "sendMessage", { chat_id: env.GROUP_ID, text: "⚠️ Zakaz hisoboti chiqmadi: " + e.message })
-      )
+      ish.catch((e) => yubor(env, "⚠️ Zayavka xabarnomasi ishlamadi: " + esc(e.message)))
     );
   },
 
-  // Qo'lda ishga tushirish / sinash:
-  //   /chats?key=<TRIGGER_SECRET>                   — guruh chat_id sini topadi
-  //   /preview?key=<TRIGGER_SECRET>[&date=...]      — faqat matnni ko'rsatadi
-  //   /run?key=<TRIGGER_SECRET>[&date=YYYY-MM-DD]   — guruhga yuboradi
+  //  /chats?key=…                      — guruh chat_id sini topadi
+  //  /preview?key=…[&date=…]           — kunlik yakun matnini ko'rsatadi (yubormaydi)
+  //  /last?key=…                       — oxirgi zayavka shablonini ko'rsatadi (yubormaydi)
+  //  /check?key=…                      — yangi zayavkalarni tekshirib, guruhga yuboradi
+  //  /daily?key=…[&date=…]             — kunlik yakunni guruhga yuboradi
   async fetch(req, env) {
     const u = new URL(req.url);
     if (!env.TRIGGER_SECRET || u.searchParams.get("key") !== env.TRIGGER_SECRET) {
       return new Response("not found", { status: 404 });
     }
     const kun = u.searchParams.get("date") || bugun();
+    const matnJavob = (s) => new Response(s, { headers: { "content-type": "text/plain; charset=utf-8" } });
     try {
       if (u.pathname === "/chats") {
         const upd = await tg(env, "getUpdates", { limit: 50 });
@@ -137,20 +213,22 @@ export default {
           if (c) chats.set(c.id, `${c.id}  —  ${c.title || c.username || c.first_name || ""} (${c.type})`);
         }
         const list = [...chats.values()];
-        return new Response(
+        return matnJavob(
           list.length
             ? "Topilgan chatlar:\n\n" + list.join("\n") + "\n\nGuruhnikini GROUP_ID ga yozing."
-            : "Chat topilmadi. Botni guruhga qo'shing va guruhda bitta xabar yozing, keyin qayta urinib ko'ring.",
-          { headers: { "content-type": "text/plain; charset=utf-8" } }
+            : "Chat topilmadi. Botni guruhga qo'shing va guruhda bitta xabar yozing."
         );
       }
-      if (u.pathname === "/preview") {
-        const { matn } = await hisobot(env, kun);
-        return new Response(matn, { headers: { "content-type": "text/plain; charset=utf-8" } });
+      if (u.pathname === "/preview") return matnJavob((await kunlik(env, kun, { quruq: true })).matn);
+      if (u.pathname === "/last") {
+        const token = await bitoLogin(env);
+        const ro = await buyurtmalar(token, { limit: 1 });
+        if (!ro.length) return matnJavob("zayavka yo'q");
+        const [d] = await tafsilot(token, [ro[0]._id]);
+        return matnJavob(zayavkaMatni(d));
       }
-      if (u.pathname === "/run") {
-        return Response.json(await yubor(env, kun));
-      }
+      if (u.pathname === "/check") return Response.json(await yangilar(env));
+      if (u.pathname === "/daily") return Response.json(await kunlik(env, kun));
       return new Response("not found", { status: 404 });
     } catch (e) {
       return new Response("xato: " + e.message, { status: 500 });
