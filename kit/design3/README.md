@@ -26,7 +26,8 @@ foydali maslahat (masalan "kun iborasi", imtihon sirlari). log dan oxirgi 14 kun
 Rasm: card turi, pill "Ta'lim yangiligi" / "Kun iborasi", title 2 qator, rows = 3–4 qisqa fakt.
 
 ## 12:00 — Qabul ochiq
-EduTizim `edutizim_groups_list` (state active): kurs Ingliz tili / Rus tili / Matematika, `students` < 4 bo'lgan guruhlar.
+EduTizim `edutizim_groups_list` (state active) — Registon_Academy konnektori. Konnektor YO'Q bo'lsa: kit/design3/groups_snapshot.json
+(zaxira; snapshot_date 7 kundan eski bo'lsa ham ishlatish mumkin, lekin log ga "snapshot" deb yozing): kurs Ingliz tili / Rus tili / Matematika, `students` < 4 bo'lgan guruhlar.
 log dan oxirgi 7 kunda e'lon qilinmagan guruhni tanlang (navbat: eng kam o'quvchili birinchi).
 Kunlar: courseDay.days [2,4,6] = Toq kunlar (Dushanba, Chorshanba, Juma); [3,5,7] = Juft kunlar (Seshanba, Payshanba, Shanba).
 Ustoz tajribasi: saytdan (CLAUDE.md tuzatishlari ustun). Daraja: subCourse.name (Beginner, Elementary, Kids Level 1...).

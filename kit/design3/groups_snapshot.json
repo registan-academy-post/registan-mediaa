@@ -1,0 +1,87 @@
+{
+ "snapshot_date": "2026-12-01",
+ "source": "EduTizim edutizim_groups_list (active), o'quvchisi 4 tadan kam: ingliz/rus/matematika",
+ "note": "Konnektor bo'lsa har doim EduTizim dan yangisini oling; bu faqat zaxira. 7 kundan eski bo'lsa ehtiyot bo'ling.",
+ "groups": [
+  {
+   "edutizim_name": "MR_Jons_Beginner_M/W/F_10:00 NEW",
+   "fan": "Ingliz tili",
+   "daraja": "Beginner",
+   "ustoz": "Mr. Johns",
+   "kunlar": "Toq kunlar",
+   "boshlanish": "10:00",
+   "tugash": "11:30",
+   "oquvchilar": 3
+  },
+  {
+   "edutizim_name": "Miss_E'zoza_Elementary_M/W/F 14:00",
+   "fan": "Ingliz tili",
+   "daraja": "Elementary",
+   "ustoz": "E'zoza Normurodova",
+   "kunlar": "Toq kunlar",
+   "boshlanish": "14:00",
+   "tugash": "15:30",
+   "oquvchilar": 2
+  },
+  {
+   "edutizim_name": "Miss_E'zoza_Pre_Intermediate_T/TS 17:30",
+   "fan": "Ingliz tili",
+   "daraja": "Pre-Intermediate",
+   "ustoz": "E'zoza Normurodova",
+   "kunlar": "Juft kunlar",
+   "boshlanish": "17:30",
+   "tugash": "19:00",
+   "oquvchilar": 1
+  },
+  {
+   "edutizim_name": "MR_Jons_IELTS_M/W/F_19:00",
+   "fan": "Ingliz tili",
+   "daraja": "IELTS",
+   "ustoz": "Mr. Johns",
+   "kunlar": "Toq kunlar",
+   "boshlanish": "19:00",
+   "tugash": "20:30",
+   "oquvchilar": 1
+  },
+  {
+   "edutizim_name": "MISS_Odina_Pachemuchka_T/T/S_10:30",
+   "fan": "Rus tili",
+   "daraja": "Pochemuchka (bolalar)",
+   "ustoz": "Odinaxon Akromxo'jayeva",
+   "kunlar": "Juft kunlar",
+   "boshlanish": "10:30",
+   "tugash": "12:00",
+   "oquvchilar": 1
+  },
+  {
+   "edutizim_name": "Miss_Rayhona_Matematika_T/T/S_ 15:00",
+   "fan": "Matematika",
+   "daraja": "",
+   "ustoz": "Rayhona Temirova",
+   "kunlar": "Juft kunlar",
+   "boshlanish": "15:00",
+   "tugash": "17:00",
+   "oquvchilar": 3
+  },
+  {
+   "edutizim_name": "MR_Mirzohid_Matematika_T/T/S_16:00",
+   "fan": "Matematika",
+   "daraja": "",
+   "ustoz": "Mirzohid Orziboyev",
+   "kunlar": "Juft kunlar",
+   "boshlanish": "16:00",
+   "tugash": "18:00",
+   "oquvchilar": 3
+  },
+  {
+   "edutizim_name": "MR_Mirzohid_Matematika_T/T/S_18:00",
+   "fan": "Matematika",
+   "daraja": "",
+   "ustoz": "Mirzohid Orziboyev",
+   "kunlar": "Juft kunlar",
+   "boshlanish": "18:00",
+   "tugash": "19:30",
+   "oquvchilar": 3
+  }
+ ]
+}
