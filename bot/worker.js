@@ -179,7 +179,7 @@ async function wrapClosed(env) {
     const r = await results(env, id);
     for (const [n, x] of r.slice(0, 3).entries()) {
       if (x.score < minScore) continue;
-      await send(env, x.uid, `${medal(n)} <b>Tabriklaymiz, ${esc(x.name)}!</b>\n\n<b>${esc(quiz.title)}</b> testida <b>${n + 1}-o‘rinni</b> egalladingiz: ${pts(quiz, x.score)} (${fmtTime(x.time)}).\n\n🎓 Sizga <b>Registon sertifikati</b> va <b>bepul sinov darsi</b>! Markazimiz administratori siz bilan bog‘lanadi.`);
+      await send(env, x.uid, `${medal(n)} <b>Tabriklaymiz, ${esc(x.name)}!</b>\n\n<b>${esc(quiz.title)}</b> testida <b>${n + 1}-o‘rinni</b> egalladingiz: ${pts(quiz, x.score)} (${fmtTime(x.time)}).\n\n🎓 Sertifikatingizni oling va 🎡 <b>sovg'a barabanini</b> aylantiring 👇`, { reply_markup: { inline_keyboard: [[{ text: "🎓 Sertifikat olish", callback_data: `cert:${id}` }]] } });
     }
     for (const a of admins) await send(env, a, r.length ? `📊 ${resultsText(quiz, r)}` : `📊 <b>${esc(quiz.title)}</b>: hech kim qatnashmadi.`);
   }
@@ -189,8 +189,12 @@ async function wrapClosed(env) {
 // ---------- YORDAMCHI: menyu, savol-javob, darsga yozilish (2-dekabr) ----------
 // KV: kb (bot/kb.json), groups (bot/groups.json), lead:<ts>, fq:<admin_msg_id> -> uid
 const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", courses: "📚 Kurslar",
-  groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish" };
-const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.enroll }], [{ text: BTN.courses }, { text: BTN.groups }], [{ text: BTN.addr }, { text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
+  groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish", cert: "🎓 Sertifikat olish" };
+const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.cert }], [{ text: BTN.enroll }, { text: BTN.courses }], [{ text: BTN.groups }, { text: BTN.addr }], [{ text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
+// Lokatsiya (Google Maps: Uchtepa Academy)
+const LOC = { latitude: 41.2892999, longitude: 69.1696822, title: "Registan Academy — Uchtepa filiali",
+  address: "Uchtepa tumani, 22-mavze, 20A-uy. Mo'ljal: Uchtepa prokuraturasi, 238-maktab" };
+const sendLoc = (env, chat) => tg(env, "sendVenue", { chat_id: chat, ...LOC });
 const FANLAR = ["🇬🇧 Ingliz tili", "➗ Matematika", "🇷🇺 Rus tili", "🧒 Bolalar uchun (Kids)"];
 const norm = (t) => String(t || "").toLowerCase().replace(/[ʻʼ‘’`´]/g, "'").replace(/\s+/g, " ").trim();
 const UNKNOWN_REPLY = (name) => `🤝 <b>Hurmatli ${esc(String(name || "").split(" ")[0] || "mehmon")}, savolingiz uchun katta rahmat!</b>\n\n` +
@@ -272,7 +276,8 @@ async function helpdesk(env, m) {
   if (text === BTN.enroll) { await startEnroll(env, uid, chat); return true; }
   if (text === BTN.groups) { await menu(env, chat, await groupsText(env)); return true; }
   if (text === BTN.courses) { const kb = await getJ(env, "kb"); const c = kb.items.find(i => i.id === "kurslar"), n = kb.items.find(i => i.id === "narx"); await menu(env, chat, c.answer + "\n\n" + n.answer); return true; }
-  if (text === BTN.addr) { const kb = await getJ(env, "kb"); await menu(env, chat, ["manzil", "ishvaqti", "aloqa"].map(id => kb.items.find(i => i.id === id).answer).join("\n\n")); return true; }
+  if (text === BTN.addr) { const kb = await getJ(env, "kb"); await sendLoc(env, chat); await menu(env, chat, ["manzil", "ishvaqti", "aloqa"].map(id => kb.items.find(i => i.id === id).answer).join("\n\n")); return true; }
+  if (text === BTN.cert || /sertifikat|baraban|sovg'a|sovga|приз|сертификат/.test(norm(text))) { await certFlow(env, m.from, chat); return true; }
   if (text === BTN.ask) { u.state = "ask"; await putJ(env, `user:${uid}`, u); await send(env, chat, "❓ Savolingizni yozing — menejerimiz shu yerda javob beradi.", { reply_markup: { keyboard: [[{ text: "⬅️ Orqaga" }]], resize_keyboard: true } }); return true; }
   if (!text || text.startsWith("/")) return false;
   // erkin savol. Uzun/shaxsiy savol (6+ so'z) — bot javob beradi VA menejerga ham yuboradi.
@@ -287,6 +292,7 @@ async function helpdesk(env, m) {
   }
   const it = await kbAnswer(env, text);
   if (it) {
+    if (it.id === "manzil") await sendLoc(env, chat);
     await menu(env, chat, it.answer + also);
     if (long) await forwardToAdmins(env, m, text);
     else if (it.notify) await forwardToAdmins(env, m, text, "💰 Narx so'radi (qiziqish bildirdi)");
@@ -333,6 +339,76 @@ async function antispam(env, m) {
   for (const a of admins(env)) await send(env, a, `🛡 <b>Izohlarda himoya</b>\n\n${action}\n👤 ${who}\n🔎 Sabab: ${why}\n\n📝 ${esc(text.trim().slice(0, 300))}`);
 }
 
+// ---------- SERTIFIKAT + BARABAN (2-dekabr) ----------
+// KV: top:<qid> = [uid,...] (results.py yozadi), cert:<qid>:<uid> = JPG, prize:<qid>:<uid> = {prize,code,at,name},
+//     wheel:<k> = GIF (bot/wheel/prize_<k>.gif), wheelfid:<k> = Telegram file_id, prizes = [{name,w}] (ixtiyoriy)
+const PRIZES = [ // tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lishi shart
+  { name: "Bloknot", w: 35 }, { name: "Kitoblar to'plami", w: 25 }, { name: "50 000 so'mlik vaucher", w: 20 },
+  { name: "Smart watch", w: 3 }, { name: "100 000 so'mlik vaucher", w: 10 }, { name: "Maxsus sovg'a", w: 7 } ];
+async function topOf(env, quiz) {
+  const t = await getJ(env, `top:${quiz.id}`); if (t) return t.map(String);
+  const minScore = Number(env.MIN_SCORE ?? 5);
+  return (await results(env, quiz.id)).filter(x => x.score >= minScore).slice(0, 3).map(x => String(x.uid));
+}
+async function sendFile(env, method, field, chat, bytes, name, type, extra = {}) {
+  const fd = new FormData(); fd.append("chat_id", String(chat));
+  for (const [k, v] of Object.entries(extra)) fd.append(k, typeof v === "string" ? v : JSON.stringify(v));
+  fd.append(field, new Blob([bytes], { type }), name);
+  return (await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${method}`, { method: "POST", body: fd })).json();
+}
+const prizeText = (p, quiz) => `🎁 <b>Sovg'angiz: ${esc(p.prize)}</b>\n\n🔖 Kod: <code>${p.code}</code>\n🧪 ${esc(quiz.title)}\n\n` +
+  `📍 Sovg'ani <b>markazimizdan olib keting</b> — administratorga shu kodni ko'rsating.\n🕗 Har kuni 8:00–22:00 · 📞 +998 93 551 27 00`;
+async function certFlow(env, from, chat) {
+  const now = Date.now(), uid = String(from.id);
+  const ids = (await allQuizzes(env)).reverse();
+  for (const id of ids) {
+    if (!(await env.KV.getWithMetadata(`res:${id}:${uid}`)).metadata) continue;
+    const quiz = await getJ(env, `quiz:${id}`); if (!quiz?.closes) continue;
+    if (now < tash(quiz.closes)) return menu(env, chat, `⏳ <b>${esc(quiz.title)}</b> natijalari <b>${human(quiz.closes)}</b> da e'lon qilinadi.\n\n🎓 Shundan keyin shu tugmani yana bosing — TOP-3 ga sertifikat va 🎡 sovg'a barabani!`);
+    if (now - tash(quiz.closes) > 14 * 86400e3) break;
+    const top = await topOf(env, quiz), place = top.indexOf(uid);
+    if (place < 0) {
+      const r = await results(env, id), me = r.findIndex(x => String(x.uid) === uid);
+      return menu(env, chat, `📊 <b>${esc(quiz.title)}</b>\n\nSizning o'rningiz: <b>${me + 1}</b> / ${r.length} · ${pts(quiz, r[me].score)}\n\n🎓 Sertifikat va 🎡 baraban faqat <b>TOP-3</b> uchun. Keyingi testda albatta omad kulib boqadi! 💪`);
+    }
+    const img = await env.KV.get(`cert:${id}:${uid}`, "arrayBuffer");
+    const cap = `${medal(place)} <b>Tabriklaymiz! ${esc(quiz.title)} — ${place + 1}-o'rin</b>\n\n🎓 Registon sertifikatingiz tayyor!`;
+    if (img) await sendFile(env, "sendDocument", "document", chat, img, `Sertifikat_${place + 1}-orin.jpg`, "image/jpeg", { caption: cap, parse_mode: "HTML" });
+    else await send(env, chat, cap.replace("tayyor!", "tayyorlanmoqda — administrator tez orada yuboradi."));
+    const got = await getJ(env, `prize:${id}:${uid}`);
+    if (got) return menu(env, chat, prizeText(got, quiz));
+    return send(env, chat, "🎡 <b>Sovg'a barabani!</b>\n\nSiz TOP-3 dasiz — barabanni bir marta aylantirish huquqingiz bor. Tushgan sovg'ani markazdan olib ketasiz 🎁",
+      { reply_markup: { inline_keyboard: [[{ text: "🎡 Barabanni aylantirish", callback_data: `spin:${id}` }]] } });
+  }
+  return menu(env, chat, "🎓 Sertifikat haftalik test <b>TOP-3</b> g'oliblariga beriladi.\n\nSiz yaqinda testda qatnashmagansiz. 📝 «Test ishlash» tugmasini bosing — omad! 🍀");
+}
+async function spin(env, cb, id) {
+  const uid = String(cb.from.id), chat = cb.message.chat.id;
+  const quiz = await getJ(env, `quiz:${id}`);
+  if (!quiz || Date.now() < tash(quiz.closes) || !(await topOf(env, quiz)).includes(uid))
+    return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Baraban faqat TOP-3 g'oliblari uchun.", show_alert: true });
+  const got = await getJ(env, `prize:${id}:${uid}`);
+  if (got) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Siz barabanni aylantirgansiz 🙂" }); return menu(env, chat, prizeText(got, quiz)); }
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "🎡 Aylanmoqda..." });
+  await tg(env, "editMessageReplyMarkup", { chat_id: chat, message_id: cb.message.message_id, reply_markup: { inline_keyboard: [] } });
+  const list = (await getJ(env, "prizes")) || PRIZES;
+  let x = Math.random() * list.reduce((a, p) => a + p.w, 0), k = 0;
+  while (k < list.length - 1 && (x -= list[k].w) >= 0) k++;
+  const u = await getJ(env, `user:${uid}`);
+  const p = { prize: list[k].name, k, code: `R${id.slice(4)}-${uid.slice(-4)}`, at: new Date().toISOString(), name: u?.name || cb.from.first_name };
+  await putJ(env, `prize:${id}:${uid}`, p, { expirationTtl: 60 * 86400 });
+  const fid = await env.KV.get(`wheelfid:${k}`);
+  if (fid) await tg(env, "sendAnimation", { chat_id: chat, animation: fid });
+  else {
+    const gif = await env.KV.get(`wheel:${k}`, "arrayBuffer");
+    if (gif) { const r = await sendFile(env, "sendAnimation", "animation", chat, gif, "baraban.gif", "image/gif");
+      const f = r.result?.animation?.file_id || r.result?.document?.file_id; if (f) await env.KV.put(`wheelfid:${k}`, f); }
+  }
+  await new Promise(r => setTimeout(r, 3500));
+  await menu(env, chat, "🎉🎉🎉\n\n" + prizeText(p, quiz));
+  for (const a of admins(env)) await send(env, a, `🎡 <b>Baraban:</b> ${esc(p.name)} (${uid})\n🧪 ${esc(quiz.title)}\n🎁 <b>${esc(p.prize)}</b> · kod <code>${p.code}</code>`);
+}
+
 async function onMessage(env, m) {
   if (m.chat.type === "group" || m.chat.type === "supergroup") return antispam(env, m);
   if (!m.from) return;
@@ -350,6 +426,7 @@ async function onMessage(env, m) {
   if (text === "/menu") return menu(env, chat, "Asosiy menyu 👇");
   if (text === "/test") return intro(env, m.from, chat, null);
   if (text === "/top") return sendTop(env, chat);
+  if (text === "/sertifikat") return certFlow(env, m.from, chat);
   if (text === "/id") return send(env, chat, `Sizning ID: <code>${uid}</code>`);
   if (text === "/ism") {
     const u = await getJ(env, `user:${uid}`); u.state = "await_name"; await putJ(env, `user:${uid}`, u);
@@ -382,6 +459,8 @@ export default {
         else if (u.callback_query) {
           const cb = u.callback_query, data = cb.data || "";
           if (data.startsWith("go:")) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id }); await begin(env, cb, data.slice(3)); }
+          else if (data.startsWith("cert:")) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id }); await certFlow(env, cb.from, cb.message.chat.id); }
+          else if (data.startsWith("spin:")) await spin(env, cb, data.slice(5));
           else if (data.startsWith("a:")) { const [, id, i, k] = data.split(":"); await onAnswer(env, cb, id, Number(i), Number(k)); }
           else await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
         }
@@ -395,6 +474,7 @@ export default {
         { command: "test", description: "Ochiq testni boshlash" },
         { command: "top", description: "Natijalar" },
         { command: "menu", description: "Asosiy menyu" },
+        { command: "sertifikat", description: "Sertifikat va sovg'a barabani" },
         { command: "ism", description: "Natijadagi ismni o‘zgartirish" } ] });
       const me = await tg(env, "getMe", {});
       const ok = hook.ok && me.ok;

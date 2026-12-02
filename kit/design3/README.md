@@ -64,3 +64,8 @@ Rasm: card (pill fan, title "Kunlik<br>test", rows Savollar/Vaqt/Ochiq/Sovrin, f
 Caption: queue/sent/2026-12-01-1930-test-ingliz.json shakli. Tugma "🚀 Testni boshlash" -> https://t.me/RegistanAcademyYordamchiBot?start=test_<id>
 Natija: `python3 kit/design3/results.py <kechagi id> "<Fan>" "<FAN: MAVZU — NATIJALAR>" "Keyingi test: <Kun>, 19:30 — <Fan>" out.jpg cap.json`
 (exit 2 = qatnashchi yo'q -> post chiqarmang). Caption = cap.json + footer.
+results.py ni FAQAT test yopilgandan keyin (19:30 dan keyin) ishga tushiring: u g'oliblar (TOP-3, kamida 5 to'g'ri) sertifikatlarini
+(kit/design3/cert.py) yasab KV ga `cert:<id>:<uid>` va `top:<id>` qilib yozadi. Bot «🎓 Sertifikat olish» bo'limida ularni beradi va
+TOP-3 bir marta 🎡 sovg'a barabanini aylantiradi. Sertifikat rasmlarini repoga QO'YMANG (ismlar bor).
+Savollar QIYINROQ bo'lsin (egasi, 2-dekabr): ko'p bosqichli masalalar, tenglamalar, foiz, mantiq; tillarda kelishiklar,
+fe'l turlari, predloglar, zamonlar — oddiy lug'at ("mushuk ruschada?") emas. Namuna: bot/quizzes/20261203.json, 20261205.json.

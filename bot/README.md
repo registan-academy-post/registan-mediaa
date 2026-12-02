@@ -17,3 +17,11 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
 - Guruh adminlari, kanal postlari tegilmaydi. Firibgarlik so'zlari (kompensatsiya, hisobimga ... tushdi, vplt, daromad, kripto, kazino ...)
   yoki pul summasi -> o'chirish + BAN. Faqat havola -> o'chirish. Havola + forward -> BAN. Har holatda ADMINS ga xabar.
 - Narx AYTILMAYDI (egasi): menejer +998 93 551 27 00, @UchtepaAcademyManager. Noma'lum savol: samimiy javob + telefon, Telegram, manzil.
+
+## Sertifikat va sovg'a barabani (2-dekabr)
+- Menyu «🎓 Sertifikat olish» (yoki /sertifikat): oxirgi yopilgan testda TOP-3 bo'lsa — sertifikat (KV `cert:<qid>:<uid>`, kit/design3/results.py yasaydi)
+  va bir martalik «🎡 Barabanni aylantirish». Qolganlarga o'rni va bali.
+- Baraban: og'irliklar KV `prizes` = [{name,w}] (tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lsin), yo'q bo'lsa worker.js PRIZES.
+  Animatsiyalar: KV `wheel:<k>` (bot/wheel/prize_<k>.gif), birinchi yuborilgandan keyin `wheelfid:<k>`.
+  Natija `prize:<qid>:<uid>` {prize, code}, adminlarga «🎡 Baraban» xabari. Sovg'a markazdan kod bilan olinadi.
+- Manzil tugmasi / manzil savoli — lokatsiya (sendVenue) ham yuboriladi.

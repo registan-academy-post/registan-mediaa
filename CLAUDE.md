@@ -43,7 +43,11 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
 
 ## Test boti
 - 2-dekabrdan YORDAMCHI ham: menyu, savol-javob (bot/kb.json), darsga yozilish arizalari, admin Reply orqali javob. Batafsil: bot/README.md.
-  Narxlar hali egasidan olinmagan — kb.json ga qo'shish kerak.
+  Narx AYTILMAYDI (egasi): menejerga yo'naltiriladi.
+- 2-dekabr: Manzil so'ralsa lokatsiya (sendVenue 41.2892999, 69.1696822; mo'ljal Uchtepa prokuraturasi, 238-maktab).
+  «🎓 Sertifikat olish»: TOP-3 ga sertifikat (results.py -> KV cert:) + bir marta 🎡 baraban (bot/wheel, KV prizes og'irliklari).
+  Sovg'alar: Bloknot 35, Kitoblar to'plami 25, 50 000 vaucher 20, 100 000 vaucher 10, Maxsus sovg'a 7, Smart watch 3 (% ehtimol;
+  egasi o'zgartirishi mumkin). Sovg'a markazdan kod bilan olinadi, adminlarga xabar boradi. Testlar endi QIYINROQ.
 - @RegistanAcademyYordamchiBot, kod: bot/ (README ichida). Uchtepa filiallari botidek: kanal posti -> ?start=test_<id> -> Boshlash,
   10 savol / 15 daqiqa / bir marta, test oldingi kun 20:00 dan shu kun 20:00 gacha. Du matematika, Chor ingliz tili, Ju rus tili.
   Darajalar (3 daraja) egasining "xuddi filiallardagidek" talabi bilan olib tashlandi (17-noyabr) — bitta test, masalan A1–A2.

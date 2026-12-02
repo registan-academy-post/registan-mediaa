@@ -1,1 +1,176 @@
-{"id": "20261203", "title": "Matematika: amallar, kasrlar va geometriya", "opens": "2026-12-03 19:30", "closes": "2026-12-04 19:30", "limit_min": 15, "point": 2.5, "topics": "amallar tartibi, Rim raqamlari, o‘lchov birliklari, bo‘linish belgilari, kasrlar, EKUB va EKUK, qoldiqli bo‘lish, burchak, perimetr, daraja, tub sonlar", "questions": [{"q": "6 × 7 − 12 : 4 = ?", "o": ["30", "39", "45", "7,5"], "c": 1, "e": "Avval ko‘paytirish va bo‘lish: 6 × 7 = 42, 12 : 4 = 3, keyin 42 − 3 = 39."}, {"q": "XXIX Rim raqami qaysi songa teng?", "o": ["31", "19", "29", "24"], "c": 2, "e": "XX = 20, IX = 9, jami 29."}, {"q": "3 m 5 sm necha santimetr?", "o": ["35", "350", "3005", "305"], "c": 3, "e": "1 m = 100 sm: 3 m = 300 sm, 300 + 5 = 305 sm."}, {"q": "Qaysi son 3 ga bo‘linadi?", "o": ["2025", "1001", "2023", "1235"], "c": 0, "e": "Raqamlar yig‘indisi 3 ga bo‘linsa, son ham bo‘linadi: 2+0+2+5 = 9."}, {"q": "5/8 − 3/8 = ?", "o": ["1/8", "1/4", "2/16", "8/16"], "c": 1, "e": "5/8 − 3/8 = 2/8, qisqartirsak 1/4."}, {"q": "EKUB(16; 24) = ?", "o": ["4", "24", "8", "48"], "c": 2, "e": "16 va 24 ning eng katta umumiy bo‘luvchisi — 8."}, {"q": "4,25 × 100 = ?", "o": ["42,5", "4250", "0,0425", "425"], "c": 3, "e": "100 ga ko‘paytirishda vergul ikki xona o‘ngga suriladi: 425."}, {"q": "50 ni 7 ga bo‘lganda qoldiq nechaga teng?", "o": ["1", "7", "3", "6"], "c": 0, "e": "50 = 7 × 7 + 1, qoldiq 1."}, {"q": "To‘g‘ri burchak necha gradus?", "o": ["45°", "90°", "180°", "360°"], "c": 1, "e": "To‘g‘ri burchak — 90°."}, {"q": "3² + 4² = ?", "o": ["14", "49", "25", "12"], "c": 2, "e": "3² = 9, 4² = 16, 9 + 16 = 25."}, {"q": "Kvadratning perimetri 36 sm. Uning tomoni necha sm?", "o": ["6", "12", "4", "9"], "c": 3, "e": "Kvadratning 4 ta teng tomoni bor: 36 : 4 = 9 sm."}, {"q": "2 soat 15 daqiqa necha daqiqa?", "o": ["135", "215", "120", "150"], "c": 0, "e": "2 soat = 120 daqiqa, 120 + 15 = 135 daqiqa."}, {"q": "1/2 ning 3/4 qismi nechaga teng?", "o": ["3/4", "3/8", "1/4", "4/6"], "c": 1, "e": "1/2 × 3/4 = 3/8."}, {"q": "Qaysi son tub?", "o": ["21", "27", "29", "33"], "c": 2, "e": "29 faqat 1 ga va o‘ziga bo‘linadi. 21 = 3×7, 27 = 3×9, 33 = 3×11."}, {"q": "EKUK(6; 8) = ?", "o": ["48", "14", "2", "24"], "c": 3, "e": "6 ga ham, 8 ga ham bo‘linadigan eng kichik son — 24."}]}
+{
+ "id": "20261203",
+ "title": "Matematika: tenglamalar, kasrlar va mantiqiy masalalar",
+ "opens": "2026-12-03 19:30",
+ "closes": "2026-12-04 19:30",
+ "limit_min": 15,
+ "point": 2.5,
+ "topics": "daraja, tenglama, EKUK, kasrlar va aralash sonlar, o‘nli kasrlar, foizlar, ketma-ketlik, uchburchak burchaklari, perimetr va yuza, bo‘linish, harakat masalasi, tub ko‘paytuvchilar, yosh masalasi",
+ "questions": [
+  {
+   "q": "2⁵ − 3³ + 4² = ?",
+   "o": [
+    "13",
+    "21",
+    "29",
+    "5"
+   ],
+   "c": 1,
+   "e": "2⁵ = 32, 3³ = 27, 4² = 16: 32 − 27 + 16 = 21."
+  },
+  {
+   "q": "Tenglamani yeching: 3(x − 4) + 5 = 2x + 7",
+   "o": [
+    "x = 14",
+    "x = 6",
+    "x = 10",
+    "x = 12"
+   ],
+   "c": 0,
+   "e": "3x − 12 + 5 = 2x + 7 → 3x − 7 = 2x + 7 → x = 14."
+  },
+  {
+   "q": "EKUK(12; 18; 30) = ?",
+   "o": [
+    "60",
+    "90",
+    "180",
+    "360"
+   ],
+   "c": 2,
+   "e": "12 = 2²·3, 18 = 2·3², 30 = 2·3·5 → EKUK = 2²·3²·5 = 180."
+  },
+  {
+   "q": "3/4 + 5/6 − 1/3 = ?",
+   "o": [
+    "1 1/4",
+    "7/12",
+    "1 1/6",
+    "1 5/12"
+   ],
+   "c": 0,
+   "e": "Umumiy maxraj 12: 9/12 + 10/12 − 4/12 = 15/12 = 1 1/4."
+  },
+  {
+   "q": "2 3/5 : 1 3/10 = ?",
+   "o": [
+    "1/2",
+    "2",
+    "3 9/50",
+    "1 3/10"
+   ],
+   "c": 1,
+   "e": "13/5 : 13/10 = 13/5 · 10/13 = 2."
+  },
+  {
+   "q": "0,25 · 0,4 + 1,9 = ?",
+   "o": [
+    "1,1",
+    "2,9",
+    "2",
+    "1,91"
+   ],
+   "c": 2,
+   "e": "0,25 · 0,4 = 0,1; 0,1 + 1,9 = 2."
+  },
+  {
+   "q": "720 ning 35% i nechaga teng?",
+   "o": [
+    "252",
+    "245",
+    "270",
+    "216"
+   ],
+   "c": 0,
+   "e": "720 · 0,35 = 252."
+  },
+  {
+   "q": "50 000 so‘mlik kitob narxi 20% oshdi, keyin yangi narx 20% tushdi. Oxirgi narx?",
+   "o": [
+    "50 000",
+    "48 000",
+    "52 000",
+    "40 000"
+   ],
+   "c": 1,
+   "e": "50 000 · 1,2 = 60 000; 60 000 · 0,8 = 48 000. Foizlar har xil sondan olinadi!"
+  },
+  {
+   "q": "Ketma-ketlikni davom ettiring: 2, 6, 12, 20, 30, …",
+   "o": [
+    "40",
+    "36",
+    "42",
+    "44"
+   ],
+   "c": 2,
+   "e": "Farqlar 4, 6, 8, 10, 12 → 30 + 12 = 42 (yoki n·(n+1): 6·7 = 42)."
+  },
+  {
+   "q": "Uchburchak burchaklari 2 : 3 : 4 nisbatda. Eng katta burchak?",
+   "o": [
+    "60°",
+    "80°",
+    "90°",
+    "100°"
+   ],
+   "c": 1,
+   "e": "2 + 3 + 4 = 9 qism, 180° : 9 = 20° → eng kattasi 4 · 20° = 80°."
+  },
+  {
+   "q": "To‘g‘ri to‘rtburchak perimetri 46 sm, bir tomoni ikkinchisidan 7 sm uzun. Yuzasi?",
+   "o": [
+    "120 sm²",
+    "105 sm²",
+    "138 sm²",
+    "161 sm²"
+   ],
+   "c": 0,
+   "e": "Yarim perimetr 23: tomonlar 15 va 8 sm → yuza 15 · 8 = 120 sm²."
+  },
+  {
+   "q": "1 dan 100 gacha sonlardan nechtasi 3 ga ham, 5 ga ham bo‘linmaydi?",
+   "o": [
+    "47",
+    "53",
+    "60",
+    "67"
+   ],
+   "c": 1,
+   "e": "3 ga: 33 ta, 5 ga: 20 ta, 15 ga: 6 ta → bo‘linadiganlar 33 + 20 − 6 = 47; 100 − 47 = 53."
+  },
+  {
+   "q": "Poyezd 220 km ni 2 soat 45 daqiqada bosib o‘tdi. Tezligi?",
+   "o": [
+    "75 km/soat",
+    "88 km/soat",
+    "80 km/soat",
+    "85 km/soat"
+   ],
+   "c": 2,
+   "e": "2 soat 45 daqiqa = 2,75 soat; 220 : 2,75 = 80 km/soat."
+  },
+  {
+   "q": "252 ni tub ko‘paytuvchilarga ajrating",
+   "o": [
+    "2² · 3² · 7",
+    "2 · 3³ · 7",
+    "2³ · 3 · 7",
+    "2² · 3 · 21"
+   ],
+   "c": 0,
+   "e": "252 = 4 · 63 = 2² · 3² · 7 (21 tub son emas)."
+  },
+  {
+   "q": "Ota 40 yoshda, o‘g‘li 12 yoshda. Necha yildan keyin ota o‘g‘lidan 3 marta katta bo‘ladi?",
+   "o": [
+    "4",
+    "2",
+    "6",
+    "3"
+   ],
+   "c": 1,
+   "e": "40 + x = 3(12 + x) → 40 + x = 36 + 3x → x = 2. Tekshiruv: 42 = 3 · 14."
+  }
+ ]
+}
