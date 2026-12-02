@@ -9,8 +9,9 @@
 // Bog'lanish: KV (yuborilgan zayavkalarni eslab qolish uchun)
 
 import {
-  MENYU, HUDUD, slug, isAdmin, indeks, saqla, kopSaqla, hududAniqla, filialMatni,
-  hududTugmalari, royxatTugmalari, filialTugmalari, qidir, holatOl, holatQoy, raqamlarniAjrat,
+  MENYU, HUDUD, slug, isAdmin, indeks, saqla, kopSaqla, ochir, hududAniqla, filialMatni,
+  hududTugmalari, royxatTugmalari, filialTugmalari, ochirishTugmalari, qidir,
+  holatOl, holatQoy, raqamlarniAjrat,
 } from "./branches.js";
 
 const API = "https://api.bito.uz/back-api";
@@ -218,14 +219,14 @@ async function hududKorsat(env, chat, msgId) {
   );
 }
 
-async function royxatKorsat(env, chat, hudud, sahifa, admin, msgId) {
+async function royxatKorsat(env, chat, hudud, admin, msgId) {
   const idx = await indeks(env.KV);
   const soni = idx.filter((x) => x.hudud === hudud).length;
   const h = HUDUD[hudud] || HUDUD.viloyat;
   return tahrirYoki(
     env, chat, msgId,
     `${h.emoji} <b>${h.nom}</b> — ${soni} ta filial`,
-    royxatTugmalari(idx, hudud, sahifa, admin)
+    royxatTugmalari(idx, hudud, admin)
   );
 }
 
@@ -239,8 +240,7 @@ async function botUpdate(env, upd) {
     await tg(env, "answerCallbackQuery", { callback_query_id: cq.id });
     if (d === "hud") return hududKorsat(env, chat, cq.message.message_id);
     if (d.startsWith("h:")) {
-      const [, hudud, sahifa] = d.split(":");
-      return royxatKorsat(env, chat, hudud, Number(sahifa) || 0, admin, cq.message.message_id);
+      return royxatKorsat(env, chat, d.split(":")[1], admin, cq.message.message_id);
     }
     if (d.startsWith("b:")) return filialKorsat(env, chat, d.slice(2), admin);
     if (!admin) return;
@@ -250,6 +250,21 @@ async function botUpdate(env, upd) {
       if (!b) return;
       await saqla(env.KV, id, { ...b, hudud: b.hudud === "shahar" ? "viloyat" : "shahar" });
       return filialKorsat(env, chat, id, admin);
+    }
+    if (d.startsWith("delok:")) {
+      const id = d.slice(6);
+      const b = await env.KV.get(`br:${id}`, "json");
+      await ochir(env.KV, id);
+      await javob(env, chat, `🗑 <b>${(b?.name || id)}</b> o'chirildi.`);
+      return royxatKorsat(env, chat, b?.hudud || "shahar", admin);
+    }
+    if (d.startsWith("del:")) {
+      const id = d.slice(4);
+      const b = await env.KV.get(`br:${id}`, "json");
+      if (!b) return;
+      return javob(env, chat, `🗑 <b>${b.name}</b> ro'yxatdan o'chirilsinmi?`, {
+        reply_markup: ochirishTugmalari(id, b.hudud),
+      });
     }
     if (d.startsWith("tel:")) {
       await holatQoy(env.KV, uid, { step: "tel", id: d.slice(4) });

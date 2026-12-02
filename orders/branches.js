@@ -64,6 +64,13 @@ export async function saqla(kv, id, data) {
   await indeksSaqla(kv, idx);
 }
 
+/** Filialni butunlay o'chiradi. */
+export async function ochir(kv, id) {
+  await kv.delete(`br:${id}`);
+  const idx = (await indeks(kv)).filter((x) => x.id !== id);
+  await indeksSaqla(kv, idx);
+}
+
 /** Ko'p filialni yozadi, indeksni esa oxirida bir marta — KV limitiga urilmaslik uchun. */
 export async function kopSaqla(kv, royxat) {
   const idx = await indeks(kv);
@@ -93,22 +100,28 @@ export function hududTugmalari(idx) {
   const n = (h) => idx.filter((x) => x.hudud === h).length;
   return {
     inline_keyboard: [
-      [{ text: `🏙 Toshkent shahar — ${n("shahar")} ta`, callback_data: "h:shahar:0" }],
-      [{ text: `🌄 Viloyatlar — ${n("viloyat")} ta`, callback_data: "h:viloyat:0" }],
+      [{ text: `🏙 Toshkent shahar — ${n("shahar")} ta`, callback_data: "h:shahar" }],
+      [{ text: `🌄 Viloyatlar — ${n("viloyat")} ta`, callback_data: "h:viloyat" }],
     ],
   };
 }
 
-const SAHIFA = 8;
+/** Tugmaga sig'adigan qisqa nom: "Registon Chilonzor filiali" → "Chilonzor" */
+export function qisqaNom(nom) {
+  return String(nom)
+    .replace(/^regist[oa]n\s+/i, "")
+    .replace(/\s+(filiali|filliali|fillili|fillial|filial)\s*$/i, "")
+    .trim() || nom;
+}
 
-export function royxatTugmalari(idx, hudud, sahifa = 0, admin = false) {
+const USTUN = 2;
+
+export function royxatTugmalari(idx, hudud, admin = false) {
   const royxat = idx.filter((x) => x.hudud === hudud);
-  const boshi = sahifa * SAHIFA;
-  const kb = royxat.slice(boshi, boshi + SAHIFA).map((x) => [{ text: x.name, callback_data: `b:${x.id}` }]);
-  const nav = [];
-  if (sahifa > 0) nav.push({ text: "‹ Oldingi", callback_data: `h:${hudud}:${sahifa - 1}` });
-  if (boshi + SAHIFA < royxat.length) nav.push({ text: "Keyingi ›", callback_data: `h:${hudud}:${sahifa + 1}` });
-  if (nav.length) kb.push(nav);
+  const kb = [];
+  for (let i = 0; i < royxat.length; i += USTUN) {
+    kb.push(royxat.slice(i, i + USTUN).map((x) => ({ text: qisqaNom(x.name), callback_data: `b:${x.id}` })));
+  }
   kb.push([{ text: "‹ Hududlar", callback_data: "hud" }]);
   if (admin) kb.push([{ text: "➕ Yangi filial", callback_data: "yangi" }]);
   return { inline_keyboard: kb };
@@ -122,10 +135,19 @@ export function filialTugmalari(id, b, admin) {
       [{ text: "📞 Raqamlar", callback_data: `tel:${id}` },
        { text: "📍 Lokatsiya", callback_data: `loc:${id}` }],
       [{ text: `🔁 ${HUDUD[teskari].nom}ga ko'chirish`, callback_data: `hud:${id}` }],
-      [{ text: "‹ Ro'yxatga", callback_data: `h:${b?.hudud || "shahar"}:0` }],
+      [{ text: "🗑 Filialni o'chirish", callback_data: `del:${id}` }],
+      [{ text: "‹ Ro'yxatga", callback_data: `h:${b?.hudud || "shahar"}` }],
     ],
   };
 }
+
+export const ochirishTugmalari = (id, hudud) => ({
+  inline_keyboard: [
+    [{ text: "🗑 Ha, o'chirilsin", callback_data: `delok:${id}` },
+     { text: "Bekor qilish", callback_data: `b:${id}` }],
+    [{ text: "‹ Ro'yxatga", callback_data: `h:${hudud || "shahar"}` }],
+  ],
+});
 
 // ---------- qidiruv ----------
 export function qidir(idx, matn) {
