@@ -99,3 +99,5 @@
 {"date": "2026-11-28", "slot": "19:30", "kind": "test-elon", "topic": "Rus tili 20261128", "message_id": 3835}
 {"date": "2026-11-29", "slot": "19:30", "kind": "test-natija", "topic": "Rus tili 20261128", "message_id": 3836}
 {"date": "2026-12-01", "slot": "19:30", "kind": "test-elon", "topic": "Ingliz tili 20261201", "message_id": 3837}
+{"date": "2026-12-02", "slot": "15:00", "kind": "maslahat", "fan": "matematika", "topic": "masala yechish 4 qadami (kechikib 15:15 da)", "message_id": 3838}
+{"date": "2026-12-02", "slot": "09:15/12:00/13:30", "kind": "skipped", "topic": "chiqmadi: avtomatik sessiyalarda push huquqi yo'q (403) va 13:30 usage limit; vazifalar shu sessiyaga ko'chirildi"}
