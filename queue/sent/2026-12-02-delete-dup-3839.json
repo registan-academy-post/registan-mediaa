@@ -8,5 +8,12 @@
     "message_id": 3839
    }
   }
- ]
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": true
+  }
+ ],
+ "posted_at": "2026-12-02T10:41:30.097072+00:00"
 }
