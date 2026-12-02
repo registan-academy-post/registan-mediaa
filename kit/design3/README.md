@@ -16,7 +16,8 @@ Avval CLAUDE.md ni to'liq o'qing. Bu fayl har bir vaqt uchun aniq ish tartibi. B
 - Yuborish: rasmni posts/<sana>/<HHMM>_<nom>.jpg ga, queue/pending/<sana>-<HHMM>-<nom>.json (not_before = slot vaqti +05:00) yozing,
   commit (user Claude) + push. Slot vaqti kelganda (until-loop bilan kuting) workflow ni ishga tushiring:
   `gh api -X POST repos/registan-academy-post/registan-mediaa/actions/workflows/post.yml/dispatches -f ref=main`,
-  so'ng queue/sent da `ok: true` ekanini tekshiring. failed bo'lsa sababini tuzatib bir marta qayta yuboring.
+  so'ng queue/sent da `ok: true` ekanini tekshiring.
+  DIQQAT: not_before allaqachon o'tgan bo'lsa dispatch QILMANG — push o'zi workflow ni ishga tushiradi (aks holda dublikat, 2-dekabr). failed bo'lsa sababini tuzatib bir marta qayta yuboring.
 - Oxirida log/posted.jsonl ga bir qator: {"date","slot","kind","topic","message_id"} qo'shib push qiling (takrorlanmaslik uchun o'qiladi).
 - Muammo bo'lsa (ma'lumot yo'q, xato) — post chiqarmang, sababini log ga yozing.
 
