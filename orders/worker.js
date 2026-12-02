@@ -273,6 +273,18 @@ async function botUpdate(env, upd) {
   const admin = isAdmin(env, uid);
   const matn = (m.text || "").trim();
 
+  // Botga kim yozganini eslab qolamiz — admin ID sini aniqlash uchun (faqat id va ism).
+  await env.KV.put(
+    "lastuser",
+    JSON.stringify({
+      id: uid,
+      ism: [m.from?.first_name, m.from?.last_name].filter(Boolean).join(" "),
+      username: m.from?.username || null,
+      vaqt: new Date().toISOString(),
+    }),
+    { expirationTtl: 60 * 60 * 24 }
+  );
+
   if (matn === "/id") return javob(env, chat, `Sizning ID: <code>${uid}</code>`);
   if (matn === "/start") {
     return javob(
