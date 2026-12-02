@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-02-1500-maslahat-matematika",
+ "not_before": "2026-12-02T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-02/1500_matematika_masala.jpg",
+    "caption": "🧠🔥 <b>MATEMATIK MASALADA ADASHASIZMI?</b> 🔥🧠\n\n📖 <b>1-qadam: Shartni 2 marta o‘qing — birinchisida tushunish, ikkinchisida raqamlarni belgilash uchun</b>\n\n✍️ <b>2-qadam: «Berilgan» va «Topish kerak» ni alohida yozing — nima so‘ralayotgani aniq bo‘ladi</b>\n\n📐 <b>3-qadam: Sxema yoki chizma chizing — harakat, yosh va geometriya masalalari ancha osonlashadi</b>\n\n✅ <b>4-qadam: Javobni shartga qo‘yib tekshiring — xatoning ko‘pi shu yerda ushlanadi</b>\n\n💡 <b>Masalan: «Ota 40, o‘g‘li 12 yoshda. Necha yildan keyin ota 3 marta katta bo‘ladi?» — javobingizni izohlarda yozing!</b>\n\n📝 <b>Payshanba, 19:30 da matematika testi — bilimingizni sinab ko‘ring!</b>\n\n📞 <b>+998 93 551 27 00</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML",
+    "reply_markup": {
+     "inline_keyboard": [
+      [
+       {
+        "text": "✍️ Bepul darsga yozilish",
+        "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+       },
+       {
+        "text": "📍 Xaritada ochish",
+        "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+       }
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3838,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796206394,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB4",
+      "file_size": 1559,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFBy",
+      "file_size": 19577,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB9",
+      "file_size": 64103,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB-",
+      "file_size": 114478,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB8",
+      "file_size": 259082,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧠🔥 MATEMATIK MASALADA ADASHASIZMI? 🔥🧠\n\n📖 1-qadam: Shartni 2 marta o‘qing — birinchisida tushunish, ikkinchisida raqamlarni belgilash uchun\n\n✍️ 2-qadam: «Berilgan» va «Topish kerak» ni alohida yozing — nima so‘ralayotgani aniq bo‘ladi\n\n📐 3-qadam: Sxema yoki chizma chizing — harakat, yosh va geometriya masalalari ancha osonlashadi\n\n✅ 4-qadam: Javobni shartga qo‘yib tekshiring — xatoning ko‘pi shu yerda ushlanadi\n\n💡 Masalan: «Ota 40, o‘g‘li 12 yoshda. Necha yildan keyin ota 3 marta katta bo‘ladi?» — javobingizni izohlarda yozing!\n\n📝 Payshanba, 19:30 da matematika testi — bilimingizni sinab ko‘ring!\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 46,
+      "length": 97,
+      "type": "bold"
+     },
+     {
+      "offset": 148,
+      "length": 90,
+      "type": "bold"
+     },
+     {
+      "offset": 243,
+      "length": 93,
+      "type": "bold"
+     },
+     {
+      "offset": 340,
+      "length": 79,
+      "type": "bold"
+     },
+     {
+      "offset": 424,
+      "length": 115,
+      "type": "bold"
+     },
+     {
+      "offset": 544,
+      "length": 66,
+      "type": "bold"
+     },
+     {
+      "offset": 615,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 637,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 678,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 678,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 694,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 694,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 711,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 711,
+      "length": 6,
+      "type": "bold"
+     }
+    ],
+    "reply_markup": {
+     "inline_keyboard": [
+      [
+       {
+        "text": "✍️ Bepul darsga yozilish",
+        "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+       },
+       {
+        "text": "📍 Xaritada ochish",
+        "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+       }
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-02T10:13:14.908457+00:00"
+}
