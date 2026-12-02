@@ -27,7 +27,7 @@ subprocess.run(['python3', str(pathlib.Path(__file__).parent / 'render.py'), str
 medals = ['🥇', '🥈', '🥉']
 L = [f'🏆🔥 <b>{title}</b> 🔥🏆', f'👥 <b>Qatnashdi: {len(rows)} nafar</b>',
      '\n'.join(f'{medals[i]} <b>{short(r["name"])} — {b(r["score"])} ball ({t(r["time"])})</b>' for i, r in enumerate(win)),
-     '🎓 <b>G‘oliblar! Botga kirib «🎓 Sertifikat olish» tugmasini bosing: sertifikat + 🎡 sovg‘a barabanini aylantirasiz!</b>',
+     '🎓 <b>G‘oliblar! Botga kirib «🎓 Sertifikat olish» tugmasini bosing: sertifikat, 📚 BEPUL DARS va 🎡 sovg‘a barabani!</b>',
      f'📅 <b>{nxt}</b>',
      '🙏 <b>Barchaga rahmat! Har bir qatnashchiga xatolar tahlili botda yuborildi</b> 📚']
 json.dump({"caption": '\n\n'.join(L)}, open(capout, 'w'), ensure_ascii=False)

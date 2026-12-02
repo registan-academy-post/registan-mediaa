@@ -356,7 +356,7 @@ async function sendFile(env, method, field, chat, bytes, name, type, extra = {})
   fd.append(field, new Blob([bytes], { type }), name);
   return (await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${method}`, { method: "POST", body: fd })).json();
 }
-const prizeText = (p, quiz) => `🎁 <b>Sovg'angiz: ${esc(p.prize)}</b>\n\n🔖 Kod: <code>${p.code}</code>\n🧪 ${esc(quiz.title)}\n\n` +
+const prizeText = (p, quiz) => `🎁 <b>Sovg'angiz: ${esc(p.prize)}</b>\n\n📚 <b>+ BEPUL DARS</b> — TOP-3 uchun qo'shimcha sovg'a! Menejerimiz vaqtini siz bilan kelishadi.\n\n🔖 Kod: <code>${p.code}</code>\n🧪 ${esc(quiz.title)}\n\n` +
   `📍 Sovg'ani <b>markazimizdan olib keting</b> — administratorga shu kodni ko'rsating.\n🕗 Har kuni 8:00–22:00 · 📞 +998 93 551 27 00`;
 async function certFlow(env, from, chat) {
   const now = Date.now(), uid = String(from.id);
@@ -372,7 +372,7 @@ async function certFlow(env, from, chat) {
       return menu(env, chat, `📊 <b>${esc(quiz.title)}</b>\n\nSizning o'rningiz: <b>${me + 1}</b> / ${r.length} · ${pts(quiz, r[me].score)}\n\n🎓 Sertifikat va 🎡 baraban faqat <b>TOP-3</b> uchun. Keyingi testda albatta omad kulib boqadi! 💪`);
     }
     const img = await env.KV.get(`cert:${id}:${uid}`, "arrayBuffer");
-    const cap = `${medal(place)} <b>Tabriklaymiz! ${esc(quiz.title)} — ${place + 1}-o'rin</b>\n\n🎓 Registon sertifikatingiz tayyor!`;
+    const cap = `${medal(place)} <b>Tabriklaymiz! ${esc(quiz.title)} — ${place + 1}-o'rin</b>\n\n🎓 Registon sertifikatingiz tayyor!\n📚 Sovg'a: <b>BEPUL DARS</b> + 🎡 baraban sovg'asi!`;
     if (img) await sendFile(env, "sendDocument", "document", chat, img, `Sertifikat_${place + 1}-orin.jpg`, "image/jpeg", { caption: cap, parse_mode: "HTML" });
     else await send(env, chat, cap.replace("tayyor!", "tayyorlanmoqda — administrator tez orada yuboradi."));
     const got = await getJ(env, `prize:${id}:${uid}`);
@@ -406,7 +406,8 @@ async function spin(env, cb, id) {
   }
   await new Promise(r => setTimeout(r, 3500));
   await menu(env, chat, "🎉🎉🎉\n\n" + prizeText(p, quiz));
-  for (const a of admins(env)) await send(env, a, `🎡 <b>Baraban:</b> ${esc(p.name)} (${uid})\n🧪 ${esc(quiz.title)}\n🎁 <b>${esc(p.prize)}</b> · kod <code>${p.code}</code>`);
+  const un = cb.from.username ? ` @${cb.from.username}` : "";
+  for (const a of admins(env)) await send(env, a, `🎡 <b>Baraban:</b> ${esc(p.name)}${un} (<code>${uid}</code>)\n🧪 ${esc(quiz.title)}\n🎁 <b>${esc(p.prize)}</b> + 📚 bepul dars · kod <code>${p.code}</code>\n\n👉 Bepul dars vaqtini kelishish uchun bog'laning.`);
 }
 
 async function onMessage(env, m) {
