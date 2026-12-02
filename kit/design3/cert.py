@@ -37,7 +37,7 @@ html = f'''<html><head><meta charset="utf-8"><style>{css}</style></head><body><d
 <div class="body"><div class="k">REGISTON · UCHTEPA ACADEMY</div><h1>SERTIFIKAT</h1>
 <div class="to">Ushbu sertifikat taqdim etiladi:</div><div class="n">{e(s["name"])}</div>
 <div class="t"><b>{e(s["test"])}</b> haftalik testida <b>{place}-o‘rinni</b> egallagani uchun.<br>Natija: <b>{e(s["score"])}</b></div></div>
-<div class="f"><div><span>Sana</span><b>{e(s["date"])}</b></div><div style="text-align:right"><span>Registan Academy</span><b>Uchtepa filiali</b></div></div>
+<div class="f"><div><span>Sana</span><b>{e(s["date"])}</b></div><div style="text-align:right"><span>Registon o‘quv markazi</span><b>Uchtepa Academy</b></div></div>
 </div></body></html>'''
 tmp = out.with_suffix('.html'); tmp.write_text(html)
 subprocess.run(['node', str(ROOT / 'shot.js'), str(tmp), str(out)], check=True); tmp.unlink()

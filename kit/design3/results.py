@@ -41,10 +41,14 @@ def kvput(key, path=None, data=None, ttl=60*86400):
     r = json.loads(subprocess.run(args, capture_output=True, text=True).stdout); assert r.get('success'), r
 subj = quiz['title'].split(':')[0].strip()
 date = datetime.datetime.strptime(quiz['closes'][:10], '%Y-%m-%d').strftime('%d.%m.%Y')
+import re
+def certname(n):  # sertifikatda faqat harflar: emoji, toj, belgilar olib tashlanadi
+    c = ' '.join(w for w in re.sub(r"[^\w\s'‘’ʻ-]|_", ' ', str(n)).split() if any(ch.isalpha() for ch in w))
+    return c or 'O‘quvchi'
 tmpd = pathlib.Path(tempfile.mkdtemp())
 for i, r in enumerate(win):
     sp = tmpd / 'c.json'; img = tmpd / f'cert_{i}.jpg'
-    sp.write_text(json.dumps({"name": str(r['name']).strip(), "place": i + 1, "subject": subj, "score": f"{b(r['score'])} ball ({t(r['time'])})", "date": date, "test": quiz['title']}, ensure_ascii=False))
+    sp.write_text(json.dumps({"name": certname(r['name']), "place": i + 1, "subject": subj, "score": f"{b(r['score'])} ball ({t(r['time'])})", "date": date, "test": quiz['title']}, ensure_ascii=False))
     subprocess.run(['python3', str(pathlib.Path(__file__).parent / 'cert.py'), str(sp), str(img)], check=True)
     kvput(f'cert:{qid}:{r["uid"]}', path=str(img))
 kvput(f'top:{qid}', data=json.dumps([r['uid'] for r in win]))

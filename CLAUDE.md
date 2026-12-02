@@ -48,6 +48,7 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
   «🎓 Sertifikat olish»: TOP-3 ga sertifikat (results.py -> KV cert:) + bir marta 🎡 baraban (bot/wheel, KV prizes og'irliklari).
   Sovg'alar: Bloknot 35, Kitoblar to'plami 25, 50 000 vaucher 20, 100 000 vaucher 10, Maxsus sovg'a 7, Smart watch 3 (% ehtimol;
   egasi o'zgartirishi mumkin). Sovg'a markazdan kod bilan olinadi, adminlarga xabar boradi. Testlar endi QIYINROQ.
+- FILIAL NOMI: «Uchtepa Academy» (egasi, 2-dekabr). «Uchtepa filiali» deb YOZILMAYDI (sertifikat, bot, postlar).
 - @RegistanAcademyYordamchiBot, kod: bot/ (README ichida). Uchtepa filiallari botidek: kanal posti -> ?start=test_<id> -> Boshlash,
   10 savol / 15 daqiqa / bir marta, test oldingi kun 20:00 dan shu kun 20:00 gacha. Du matematika, Chor ingliz tili, Ju rus tili.
   Darajalar (3 daraja) egasining "xuddi filiallardagidek" talabi bilan olib tashlandi (17-noyabr) — bitta test, masalan A1–A2.
