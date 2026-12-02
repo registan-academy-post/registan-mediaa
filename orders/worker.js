@@ -8,6 +8,11 @@
 //   QUIET_IF_EMPTY  "1" — zakaz bo'lmagan kuni kunlik hisobot yuborilmaydi
 // Bog'lanish: KV (yuborilgan zayavkalarni eslab qolish uchun)
 
+import {
+  MENYU, HUDUD, slug, isAdmin, indeks, saqla, kopSaqla, hududAniqla, filialMatni,
+  hududTugmalari, royxatTugmalari, filialTugmalari, qidir, holatOl, holatQoy, raqamlarniAjrat,
+} from "./branches.js";
+
 const API = "https://api.bito.uz/back-api";
 const TZ = 5 * 3600 * 1000; // Toshkent UTC+5
 const CRON_KUNLIK = "0 14 * * *"; // 19:00 Toshkent
@@ -181,6 +186,142 @@ async function kunlik(env, kun, { quruq = false } = {}) {
   return { bosh: det.length, ok: r?.ok === true, xato: r?.description };
 }
 
+// ---------- Telegram bot: filiallar bo'limi ----------
+const javob = (env, chat, text, extra = {}) =>
+  tg(env, "sendMessage", { chat_id: chat, text, parse_mode: "HTML", disable_web_page_preview: true, ...extra });
+
+async function filialKorsat(env, chat, id, admin) {
+  const b = await env.KV.get(`br:${id}`, "json");
+  if (!b) return javob(env, chat, "Filial topilmadi.");
+  await javob(env, chat, filialMatni(b), { reply_markup: filialTugmalari(id, b, admin) });
+  if (b.lat && b.long) {
+    await tg(env, "sendLocation", { chat_id: chat, latitude: b.lat, longitude: b.long });
+  }
+}
+
+async function tahrirYoki(env, chat, msgId, matn, kb) {
+  if (msgId) {
+    return tg(env, "editMessageText", {
+      chat_id: chat, message_id: msgId, text: matn, parse_mode: "HTML", reply_markup: kb,
+    });
+  }
+  return javob(env, chat, matn, { reply_markup: kb });
+}
+
+async function hududKorsat(env, chat, msgId) {
+  const idx = await indeks(env.KV);
+  if (!idx.length) return javob(env, chat, "Filiallar ro'yxati hali bo'sh.");
+  return tahrirYoki(
+    env, chat, msgId,
+    `🏢 <b>Filiallar</b> — ${idx.length} ta\n\nHududni tanlang yoki filial nomini yozib qidiring.`,
+    hududTugmalari(idx)
+  );
+}
+
+async function royxatKorsat(env, chat, hudud, sahifa, admin, msgId) {
+  const idx = await indeks(env.KV);
+  const soni = idx.filter((x) => x.hudud === hudud).length;
+  const h = HUDUD[hudud] || HUDUD.viloyat;
+  return tahrirYoki(
+    env, chat, msgId,
+    `${h.emoji} <b>${h.nom}</b> — ${soni} ta filial`,
+    royxatTugmalari(idx, hudud, sahifa, admin)
+  );
+}
+
+async function botUpdate(env, upd) {
+  const cq = upd.callback_query;
+  if (cq) {
+    const chat = cq.message?.chat?.id;
+    const uid = cq.from?.id;
+    const admin = isAdmin(env, uid);
+    const d = cq.data || "";
+    await tg(env, "answerCallbackQuery", { callback_query_id: cq.id });
+    if (d === "hud") return hududKorsat(env, chat, cq.message.message_id);
+    if (d.startsWith("h:")) {
+      const [, hudud, sahifa] = d.split(":");
+      return royxatKorsat(env, chat, hudud, Number(sahifa) || 0, admin, cq.message.message_id);
+    }
+    if (d.startsWith("b:")) return filialKorsat(env, chat, d.slice(2), admin);
+    if (!admin) return;
+    if (d.startsWith("hud:")) {
+      const id = d.slice(4);
+      const b = await env.KV.get(`br:${id}`, "json");
+      if (!b) return;
+      await saqla(env.KV, id, { ...b, hudud: b.hudud === "shahar" ? "viloyat" : "shahar" });
+      return filialKorsat(env, chat, id, admin);
+    }
+    if (d.startsWith("tel:")) {
+      await holatQoy(env.KV, uid, { step: "tel", id: d.slice(4) });
+      return javob(env, chat, "📞 Raqamlarni yuboring — har birini yangi qatordan yoki vergul bilan.");
+    }
+    if (d.startsWith("loc:")) {
+      await holatQoy(env.KV, uid, { step: "loc", id: d.slice(4) });
+      return javob(env, chat, "📍 Lokatsiyani yuboring: 📎 → Location.");
+    }
+    if (d === "yangi") {
+      await holatQoy(env.KV, uid, { step: "nom" });
+      return javob(env, chat, "🏢 Yangi filial nomini yozing.");
+    }
+    return;
+  }
+
+  const m = upd.message;
+  if (!m || m.chat?.type !== "private") return; // guruhdagi yozishmalarga aralashmaymiz
+  const chat = m.chat.id;
+  const uid = m.from?.id;
+  const admin = isAdmin(env, uid);
+  const matn = (m.text || "").trim();
+
+  if (matn === "/id") return javob(env, chat, `Sizning ID: <code>${uid}</code>`);
+  if (matn === "/start") {
+    return javob(
+      env, chat,
+      "Assalomu alaykum! 👋\n\nBu bot orqali <b>filial ma'lumotlarini</b> topishingiz mumkin: telefon raqami va lokatsiya.\n\nPastdagi <b>🏢 Filiallar</b> tugmasini bosing yoki filial nomini yozing.",
+      { reply_markup: MENYU }
+    );
+  }
+
+  // admin oqimi
+  const st = admin ? await holatOl(env.KV, uid) : null;
+  if (st?.step === "loc" && m.location) {
+    const b = (await env.KV.get(`br:${st.id}`, "json")) || {};
+    await saqla(env.KV, st.id, { ...b, lat: m.location.latitude, long: m.location.longitude });
+    await holatQoy(env.KV, uid, null);
+    await javob(env, chat, "✅ Lokatsiya saqlandi.");
+    return filialKorsat(env, chat, st.id, admin);
+  }
+  if (st?.step === "tel" && matn) {
+    const raqamlar = raqamlarniAjrat(matn);
+    if (!raqamlar.length) return javob(env, chat, "Raqam topilmadi. Masalan: +998 90 123 45 67");
+    const b = (await env.KV.get(`br:${st.id}`, "json")) || {};
+    await saqla(env.KV, st.id, { ...b, phones: raqamlar });
+    await holatQoy(env.KV, uid, null);
+    await javob(env, chat, `✅ ${raqamlar.length} ta raqam saqlandi.`);
+    return filialKorsat(env, chat, st.id, admin);
+  }
+  if (st?.step === "nom" && matn) {
+    const id = slug(matn);
+    await saqla(env.KV, id, { name: matn, phones: [], hudud: hududAniqla({ name: matn }) });
+    await holatQoy(env.KV, uid, null);
+    await javob(env, chat, "✅ Filial qo'shildi.");
+    return filialKorsat(env, chat, id, admin);
+  }
+
+  if (matn === "🏢 Filiallar") return hududKorsat(env, chat);
+
+  if (matn.length >= 2) {
+    const topildi = qidir(await indeks(env.KV), matn);
+    if (topildi.length === 1) return filialKorsat(env, chat, topildi[0].id, admin);
+    if (topildi.length) {
+      return javob(env, chat, `🔎 <b>${topildi.length} ta filial topildi</b>`, {
+        reply_markup: { inline_keyboard: topildi.map((x) => [{ text: x.name, callback_data: `b:${x.id}` }]) },
+      });
+    }
+    return javob(env, chat, "Bunday filial topilmadi. 🏢 Filiallar tugmasidan ro'yxatni ko'ring.", { reply_markup: MENYU });
+  }
+}
+
 const sozlangan = (env) => Boolean(env.BITO_PHONE && env.BITO_PASSWORD && env.BOT_TOKEN && env.GROUP_ID && env.KV);
 
 export default {
@@ -199,6 +340,17 @@ export default {
   //  /daily?key=…[&date=…]             — kunlik yakunni guruhga yuboradi
   async fetch(req, env) {
     const u = new URL(req.url);
+
+    // Telegram webhook
+    if (req.method === "POST" && env.TRIGGER_SECRET && u.pathname === `/tg/${env.TRIGGER_SECRET}`) {
+      try {
+        await botUpdate(env, await req.json());
+      } catch (e) {
+        console.log("bot xato:", e.message);
+      }
+      return new Response("ok");
+    }
+
     if (!env.TRIGGER_SECRET || u.searchParams.get("key") !== env.TRIGGER_SECRET) {
       return new Response("not found", { status: 404 });
     }
@@ -226,6 +378,42 @@ export default {
         if (!ro.length) return matnJavob("zayavka yo'q");
         const [d] = await tafsilot(token, [ro[0]._id]);
         return matnJavob(zayavkaMatni(d));
+      }
+      if (u.pathname === "/seedbranches") {
+        // bito dan filiallarni va zayavkalardagi yetkazish manzillarini olib, KV ga yozadi.
+        // Mavjud yozuvlar ustiga yozilmaydi — faqat bo'sh maydonlar to'ldiriladi.
+        const token = await bitoLogin(env);
+        const mijozlar = (await bito(token, "admin/sale/customer/get-all", {}) || [])
+          .filter((c) => /^regist/i.test(c.name || ""));
+        const ro = await buyurtmalar(token);
+        const loc = new Map();
+        for (const o of ro.sort((a, b) => String(a.date).localeCompare(String(b.date)))) {
+          const da = o.delivery_address, nm = o.customer?.name;
+          if (nm && da?.lat && da?.long) loc.set(nm, { lat: da.lat, long: da.long, address: da.human_address?.address });
+        }
+        const royxat = [];
+        let yangi = 0, yangilandi = 0;
+        for (const c of mijozlar) {
+          const id = slug(c.name);
+          const bor = (await env.KV.get(`br:${id}`, "json")) || null;
+          const l = loc.get(c.name) || {};
+          const data = {
+            name: c.name,
+            phones: bor?.phones?.length ? bor.phones : (c.phone_number ? [c.phone_number] : []),
+            lat: bor?.lat ?? l.lat,
+            long: bor?.long ?? l.long,
+            address: bor?.address ?? l.address,
+          };
+          data.hudud = bor?.hudud || hududAniqla(data);
+          royxat.push({ id, data });
+          bor ? yangilandi++ : yangi++;
+        }
+        await kopSaqla(env.KV, royxat); // indeks bir marta yoziladi — KV limitiga urilmaslik uchun
+        return Response.json({
+          filiallar: mijozlar.length, yangi, yangilandi,
+          shahar: royxat.filter((x) => x.data.hudud === "shahar").length,
+          viloyat: royxat.filter((x) => x.data.hudud === "viloyat").length,
+        });
       }
       if (u.pathname === "/check") return Response.json(await yangilar(env));
       if (u.pathname === "/daily") return Response.json(await kunlik(env, kun));
