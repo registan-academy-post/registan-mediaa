@@ -42,6 +42,8 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
 - Testlar kanalda 5 ta poll emas: botda o'tadi, kanalga e'lon va natija chiqadi.
 
 ## Test boti
+- 2-dekabrdan YORDAMCHI ham: menyu, savol-javob (bot/kb.json), darsga yozilish arizalari, admin Reply orqali javob. Batafsil: bot/README.md.
+  Narxlar hali egasidan olinmagan — kb.json ga qo'shish kerak.
 - @RegistanAcademyYordamchiBot, kod: bot/ (README ichida). Uchtepa filiallari botidek: kanal posti -> ?start=test_<id> -> Boshlash,
   10 savol / 15 daqiqa / bir marta, test oldingi kun 20:00 dan shu kun 20:00 gacha. Du matematika, Chor ingliz tili, Ju rus tili.
   Darajalar (3 daraja) egasining "xuddi filiallardagidek" talabi bilan olib tashlandi (17-noyabr) — bitta test, masalan A1–A2.

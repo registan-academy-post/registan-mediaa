@@ -185,14 +185,125 @@ async function wrapClosed(env) {
   }
 }
 
+
+// ---------- YORDAMCHI: menyu, savol-javob, darsga yozilish (2-dekabr) ----------
+// KV: kb (bot/kb.json), groups (bot/groups.json), lead:<ts>, fq:<admin_msg_id> -> uid
+const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", courses: "📚 Kurslar va narxlar",
+  groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish" };
+const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.enroll }], [{ text: BTN.courses }, { text: BTN.groups }], [{ text: BTN.addr }, { text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
+const FANLAR = ["🇬🇧 Ingliz tili", "➗ Matematika", "🇷🇺 Rus tili", "🧒 Bolalar uchun (Kids)"];
+const norm = (t) => String(t || "").toLowerCase().replace(/[ʻʼ‘’`´]/g, "'").replace(/\s+/g, " ").trim();
+const admins = (env) => String(env.ADMINS || "").split(",").map(s => s.trim()).filter(Boolean);
+const menu = (env, chat, text) => send(env, chat, text, { reply_markup: MENU_KB });
+
+async function kbAnswer(env, text) {
+  const kb = await getJ(env, "kb"); if (!kb) return null;
+  const t = norm(text); let best = null, score = 0;
+  for (const it of kb.items) {
+    const sc = it.keys.reduce((a, k) => a + (t.includes(norm(k)) ? norm(k).length : 0), 0);
+    if (sc > score) { score = sc; best = it; }
+  }
+  return best;
+}
+async function groupsText(env) {
+  const g = await getJ(env, "groups");
+  if (!g || !g.groups?.length) return "🕒 Guruhlar ro'yxati hozircha yangilanmoqda. 📞 +998 93 551 27 00";
+  const by = {};
+  for (const x of g.groups) (by[x.fan] ||= []).push(x);
+  const parts = Object.entries(by).map(([fan, xs]) => `<b>${esc(fan)}</b>\n` + xs.map(x =>
+    `• ${esc(x.daraja ? x.daraja + " — " : "")}${esc(x.ustoz)}\n   ${esc(x.kunlar)}, ${esc(x.boshlanish)}–${esc(x.tugash)}`).join("\n"));
+  return "🕒 <b>Qabul ochiq guruhlar</b> (bo'sh joylari bor):\n\n" + parts.join("\n\n") +
+    "\n\n📅 Toq kunlar — Dushanba, Chorshanba, Juma\n📅 Juft kunlar — Seshanba, Payshanba, Shanba\n\n✍️ Yozilish uchun «Darsga yozilish» tugmasini bosing.";
+}
+async function forwardToAdmins(env, m, text, kind = "❓ Savol") {
+  const u = await getJ(env, `user:${m.from.id}`);
+  const who = `${esc(u?.name || m.from.first_name || "")}${m.from.username ? " @" + esc(m.from.username) : ""} (ID ${m.from.id})`;
+  for (const a of admins(env)) {
+    const r = await send(env, a, `${kind}\n\n${esc(text)}\n\n👤 ${who}\n\n↩️ Javob berish uchun shu xabarga <b>Reply</b> qilib yozing.`);
+    if (r?.ok) await env.KV.put(`fq:${a}:${r.result.message_id}`, String(m.from.id), TTL);
+  }
+}
+async function startEnroll(env, uid, chat) {
+  const u = await getJ(env, `user:${uid}`); u.state = "enroll_fan"; await putJ(env, `user:${uid}`, u);
+  return send(env, chat, "✍️ <b>Bepul sinov darsiga yozilish</b>\n\nQaysi fanga yozilmoqchisiz? 👇",
+    { reply_markup: { keyboard: FANLAR.map(f => [{ text: f }]).concat([[{ text: "⬅️ Orqaga" }]]), resize_keyboard: true, one_time_keyboard: true } });
+}
+// true qaytarsa — xabar shu yerda ko'rib chiqildi
+async function helpdesk(env, m) {
+  const uid = m.from.id, chat = m.chat.id, text = (m.text || "").trim();
+  // admin javobi (reply)
+  if (isAdmin(env, uid) && m.reply_to_message) {
+    const to = await env.KV.get(`fq:${uid}:${m.reply_to_message.message_id}`);
+    if (to) {
+      await send(env, to, `💬 <b>Registan Academy menejeri:</b>\n\n${esc(text || "")}`, { reply_markup: MENU_KB });
+      await send(env, chat, "✅ Javob yuborildi."); return true;
+    }
+  }
+  const u = await getJ(env, `user:${uid}`);
+  if (text === "⬅️ Orqaga") { if (u) { u.state = null; await putJ(env, `user:${uid}`, u); } await menu(env, chat, "Asosiy menyu 👇"); return true; }
+  if (u?.state === "enroll_fan") {
+    if (!text) return true;
+    u.state = "enroll_phone"; u.enroll_fan = text.slice(0, 60); await putJ(env, `user:${uid}`, u);
+    await send(env, chat, "📞 Telefon raqamingizni yuboring — pastdagi tugmani bosing yoki raqamni yozing (masalan: 90 123 45 67).",
+      { reply_markup: { keyboard: [[{ text: "📱 Raqamni yuborish", request_contact: true }], [{ text: "⬅️ Orqaga" }]], resize_keyboard: true, one_time_keyboard: true } });
+    return true;
+  }
+  if (u?.state === "enroll_phone") {
+    const phone = m.contact?.phone_number || (text.replace(/[^\d+]/g, "").length >= 9 ? text : null);
+    if (!phone) { await send(env, chat, "Iltimos, telefon raqamingizni yuboring 📱"); return true; }
+    u.state = null; u.phone = phone; await putJ(env, `user:${uid}`, u);
+    await env.KV.put(`lead:${Date.now()}:${uid}`, JSON.stringify({ uid, name: u.name, username: m.from.username || null, phone, fan: u.enroll_fan, at: new Date().toISOString() }), TTL);
+    await forwardToAdmins(env, m, `Fan: ${u.enroll_fan}\nTelefon: ${phone}`, "🆕 <b>YANGI ARIZA — bepul sinov darsi</b>");
+    await menu(env, chat, "✅ <b>Rahmat! Arizangiz qabul qilindi.</b>\n\n📞 Menejerimiz tez orada siz bilan bog'lanadi va bepul sinov darsi vaqtini kelishadi.\n\n🎁 Birinchi dars bepul!");
+    return true;
+  }
+  if (u?.state === "ask") {
+    u.state = null; await putJ(env, `user:${uid}`, u);
+    await forwardToAdmins(env, m, text || "(matnsiz xabar)");
+    await menu(env, chat, "✅ Savolingiz menejerga yuborildi. Tez orada shu yerda javob olasiz 💬");
+    return true;
+  }
+  if (text === BTN.test) return false; // test oqimi
+  if (text === BTN.enroll) { await startEnroll(env, uid, chat); return true; }
+  if (text === BTN.groups) { await menu(env, chat, await groupsText(env)); return true; }
+  if (text === BTN.courses) { const kb = await getJ(env, "kb"); const c = kb.items.find(i => i.id === "kurslar"), n = kb.items.find(i => i.id === "narx"); await menu(env, chat, c.answer + "\n\n" + n.answer); return true; }
+  if (text === BTN.addr) { const kb = await getJ(env, "kb"); await menu(env, chat, ["manzil", "ishvaqti", "aloqa"].map(id => kb.items.find(i => i.id === id).answer).join("\n\n")); return true; }
+  if (text === BTN.ask) { u.state = "ask"; await putJ(env, `user:${uid}`, u); await send(env, chat, "❓ Savolingizni yozing — menejerimiz shu yerda javob beradi.", { reply_markup: { keyboard: [[{ text: "⬅️ Orqaga" }]], resize_keyboard: true } }); return true; }
+  if (!text || text.startsWith("/")) return false;
+  // erkin savol. Uzun/shaxsiy savol (6+ so'z) — bot javob beradi VA menejerga ham yuboradi.
+  const long = norm(text).split(" ").length > 6;
+  const also = long ? "\n\n👩‍💼 Savolingizni menejerga ham yubordim, aniq javobni shu yerda olasiz." : "\n\n💬 Boshqa savol bo'lsa, yozavering!";
+  if (!long && /yozil|ro'yxat|ariza|qabul|запис/.test(norm(text))) { await startEnroll(env, uid, chat); return true; }
+  if (/^test|test ishla|testga/.test(norm(text)) && !long) return false;
+  if (/guruh|jadval|dars vaqti|qaysi kun|расписан/.test(norm(text))) {
+    await menu(env, chat, (await groupsText(env)) + also);
+    if (long) await forwardToAdmins(env, m, text);
+    return true;
+  }
+  const it = await kbAnswer(env, text);
+  if (it) {
+    await menu(env, chat, it.answer + also);
+    if (long) await forwardToAdmins(env, m, text);
+    else if (it.notify) await forwardToAdmins(env, m, text, "💰 Narx so'radi (qiziqish bildirdi)");
+    return true;
+  }
+  await forwardToAdmins(env, m, text);
+  await menu(env, chat, "🙏 Savolingiz uchun rahmat! Uni menejerimizga yubordim, tez orada shu yerda javob olasiz 💬\n\n📞 Shoshilinch bo'lsa: <b>+998 93 551 27 00</b>");
+  return true;
+}
+
 async function onMessage(env, m) {
   const uid = m.from.id, chat = m.chat.id, text = (m.text || "").trim();
   if (m.chat.type !== "private") return;
   await ensureUser(env, m.from);
   if (text.startsWith("/start")) {
     const p = text.split(" ")[1] || "";
-    return intro(env, m.from, chat, p.startsWith("test_") ? p.slice(5) : null);
+    if (p.startsWith("test_")) return intro(env, m.from, chat, p.slice(5));
+    const u0 = await getJ(env, `user:${uid}`); if (u0?.state) { u0.state = null; await putJ(env, `user:${uid}`, u0); }
+    if (p === "kurs" || p === "yozilish") return startEnroll(env, uid, chat);
+    return menu(env, chat, "👋 <b>Assalomu alaykum! Registan Academy (Uchtepa) yordamchi botiga xush kelibsiz!</b>\n\n📝 Haftalik testlar · ✍️ Bepul sinov darsiga yozilish · 📚 Kurslar · 🕒 Guruhlar va vaqtlar · 📍 Manzil\n\n💬 Istalgan savolingizni yozing — javob beraman!");
   }
+  if (text === "/menu") return menu(env, chat, "Asosiy menyu 👇");
   if (text === "/test") return intro(env, m.from, chat, null);
   if (text === "/top") return sendTop(env, chat);
   if (text === "/id") return send(env, chat, `Sizning ID: <code>${uid}</code>`);
@@ -206,6 +317,7 @@ async function onMessage(env, m) {
     return send(env, chat, "🔗 Testlar havolalari (kanal posti uchun):\n\n" + qs.map(q => `<b>${esc(q.title)}</b> (${human(q.opens)} – ${human(q.closes)})\nhttps://t.me/${me.result.username}?start=test_${q.id}`).join("\n\n"));
   }
   const u = await getJ(env, `user:${uid}`);
+  if (!(u && u.state === "await_name") && await helpdesk(env, m)) return;
   if (u && u.state === "await_name") {
     const name = text.replace(/\s+/g, " ").slice(0, 40);
     if (name.length < 3 || name.startsWith("/")) return send(env, chat, "Iltimos, ism va familiyangizni yozing.");
@@ -238,6 +350,7 @@ export default {
       await tg(env, "setMyCommands", { commands: [
         { command: "test", description: "Ochiq testni boshlash" },
         { command: "top", description: "Natijalar" },
+        { command: "menu", description: "Asosiy menyu" },
         { command: "ism", description: "Natijadagi ismni o‘zgartirish" } ] });
       const me = await tg(env, "getMe", {});
       const ok = hook.ok && me.ok;
