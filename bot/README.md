@@ -11,3 +11,9 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
   Sovg'a tabrigi faqat MIN_SCORE (5) va undan yuqori ballga. Rejasi: matematika 3 daraja (Boshlang'ich / O'rta / Yuqori — bot/syllabus/matematika.md),
   ingliz tili 3 daraja (Beginner A1 / Elementary A2 / Pre-Intermediate+ B1), rus tili hozircha 1 daraja.
 - Lokal sinov: `node bot/test_harness.mjs` (Telegram va KV soxta, darajali oqimni tekshiradi).
+
+## ANTISPAM (2-dekabr) — kanal izohlari guruhi
+- Egasi botni izohlar guruhiga ADMIN qilib qo'shishi kerak (Xabarlarni o'chirish + Foydalanuvchilarni bloklash huquqi).
+- Guruh adminlari, kanal postlari tegilmaydi. Firibgarlik so'zlari (kompensatsiya, hisobimga ... tushdi, vplt, daromad, kripto, kazino ...)
+  yoki pul summasi -> o'chirish + BAN. Faqat havola -> o'chirish. Havola + forward -> BAN. Har holatda ADMINS ga xabar.
+- Narx AYTILMAYDI (egasi): menejer +998 93 551 27 00, @UchtepaAcademyManager. Noma'lum savol: samimiy javob + telefon, Telegram, manzil.

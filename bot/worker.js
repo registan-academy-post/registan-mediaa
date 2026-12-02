@@ -188,11 +188,16 @@ async function wrapClosed(env) {
 
 // ---------- YORDAMCHI: menyu, savol-javob, darsga yozilish (2-dekabr) ----------
 // KV: kb (bot/kb.json), groups (bot/groups.json), lead:<ts>, fq:<admin_msg_id> -> uid
-const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", courses: "📚 Kurslar va narxlar",
+const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", courses: "📚 Kurslar",
   groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish" };
 const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.enroll }], [{ text: BTN.courses }, { text: BTN.groups }], [{ text: BTN.addr }, { text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
 const FANLAR = ["🇬🇧 Ingliz tili", "➗ Matematika", "🇷🇺 Rus tili", "🧒 Bolalar uchun (Kids)"];
 const norm = (t) => String(t || "").toLowerCase().replace(/[ʻʼ‘’`´]/g, "'").replace(/\s+/g, " ").trim();
+const UNKNOWN_REPLY = (name) => `🤝 <b>Hurmatli ${esc(String(name || "").split(" ")[0] || "mehmon")}, savolingiz uchun katta rahmat!</b>\n\n` +
+  "Bu savol bo'yicha menejerlarimiz sizga aniq va batafsil javob berishadi 😊\n\n" +
+  "📞 <b>Telefon:</b> +998 93 551 27 00\n\n✈️ <b>Telegram:</b> @UchtepaAcademyManager\n\n" +
+  "📍 <b>Yoki markazimizga keling:</b> Uchtepa tumani, 22-mavze, 20A-uy (mo'ljal: Uchtepa tumani prokuraturasi, 238-maktab)\n\n" +
+  "🕗 Har kuni 8:00 dan 22:00 gacha sizni kutamiz! Savolingizni menejerga ham yetkazdim 💬";
 const admins = (env) => String(env.ADMINS || "").split(",").map(s => s.trim()).filter(Boolean);
 const menu = (env, chat, text) => send(env, chat, text, { reply_markup: MENU_KB });
 
@@ -288,12 +293,51 @@ async function helpdesk(env, m) {
     return true;
   }
   await forwardToAdmins(env, m, text);
-  await menu(env, chat, "🙏 Savolingiz uchun rahmat! Uni menejerimizga yubordim, tez orada shu yerda javob olasiz 💬\n\n📞 Shoshilinch bo'lsa: <b>+998 93 551 27 00</b>");
+  await menu(env, chat, UNKNOWN_REPLY(u?.name || m.from.first_name));
   return true;
 }
 
+
+// ---------- ANTISPAM: kanal izohlari guruhi (2-dekabr) ----------
+// Bot guruhda ADMIN bo'lishi kerak (Xabarlarni o'chirish + Foydalanuvchilarni bloklash).
+const SPAM_RE = /kompensats|компенсац|hisobim(ga)?\s|kelib\s+tushdi|pul\s+tushdi|vplt|выплат|daromad|ishlab\s+top|pul\s+ishla|заработ|kripto|crypto|binance|invest|инвест|bonus|бонус|yutu[qg]|lotereya|лотере|казино|kazino|stavka|ставк|1xbet|mostbet|интим|18\+|onlyfans|sex|секс|tez\s+pul|oson\s+pul|ish\s+bor|работа\s+на\s+дому|kredit|кредит/i;
+const MONEY_RE = /\d{1,3}([ .,]\d{3}){1,3}\s*(so['ʻ’`]?m|сум|sum|\$|usd)/i;
+const LINK_RE = /(https?:\/\/|www\.|t\.me\/|\b[a-z0-9-]+\.(uz|com|ru|net|org|me|io|xyz|top|site|online|link|click)\b)/i;
+async function isGroupAdmin(env, chat, uid) {
+  const k = `adm:${chat}:${uid}`, c = await env.KV.get(k);
+  if (c !== null) return c === "1";
+  const r = await tg(env, "getChatMember", { chat_id: chat, user_id: uid });
+  const ok = r?.ok && ["creator", "administrator"].includes(r.result.status);
+  await env.KV.put(k, ok ? "1" : "0", { expirationTtl: 86400 });
+  return ok;
+}
+async function antispam(env, m) {
+  if (m.sender_chat) return;                 // kanalning o'z postlari yoki anonim admin
+  if (!m.from) return;
+  const chat = m.chat.id, uid = m.from.id;
+  if (isAdmin(env, uid) || await isGroupAdmin(env, chat, uid)) return;
+  const text = `${m.text || ""} ${m.caption || ""}`;
+  const ents = [...(m.entities || []), ...(m.caption_entities || [])];
+  const hasLink = LINK_RE.test(text) || ents.some(e => e.type === "url" || e.type === "text_link" || e.type === "mention" && /bot\b/i.test(text));
+  const fwd = !!(m.forward_origin || m.forward_from || m.forward_from_chat);
+  const spam = SPAM_RE.test(text) || MONEY_RE.test(text);
+  if (!spam && !hasLink && !fwd) return;
+  await tg(env, "deleteMessage", { chat_id: chat, message_id: m.message_id });
+  const who = `${esc([m.from.first_name, m.from.last_name].filter(Boolean).join(" "))}${m.from.username ? " @" + esc(m.from.username) : ""} (ID ${uid})`;
+  let action = "🗑 Xabar o'chirildi";
+  if (spam || (hasLink && fwd)) {
+    await tg(env, "banChatMember", { chat_id: chat, user_id: uid, revoke_messages: true });
+    action = "⛔️ Xabar o'chirildi va foydalanuvchi BLOKLANDI";
+  }
+  const why = [spam && "spam/firibgarlik so'zlari", hasLink && "havola", fwd && "boshqa joydan forward"].filter(Boolean).join(", ");
+  for (const a of admins(env)) await send(env, a, `🛡 <b>Izohlarda himoya</b>\n\n${action}\n👤 ${who}\n🔎 Sabab: ${why}\n\n📝 ${esc(text.trim().slice(0, 300))}`);
+}
+
 async function onMessage(env, m) {
+  if (m.chat.type === "group" || m.chat.type === "supergroup") return antispam(env, m);
+  if (!m.from) return;
   const uid = m.from.id, chat = m.chat.id, text = (m.text || "").trim();
+  if (m.chat.type === "group" || m.chat.type === "supergroup") return antispam(env, m);
   if (m.chat.type !== "private") return;
   await ensureUser(env, m.from);
   if (text.startsWith("/start")) {
