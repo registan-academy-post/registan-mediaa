@@ -64,12 +64,16 @@ export async function saqla(kv, id, data) {
   await indeksSaqla(kv, idx);
 }
 
-/** Filialni butunlay o'chiradi. */
+/** Filialni o'chiradi va belgisini qoldiradi — qayta yuklashda tiklanib qolmasligi uchun. */
 export async function ochir(kv, id) {
   await kv.delete(`br:${id}`);
+  await kv.put(`del:${id}`, "1");
   const idx = (await indeks(kv)).filter((x) => x.id !== id);
   await indeksSaqla(kv, idx);
 }
+
+/** Qo'lda o'chirilganmi? */
+export const ochirilgan = async (kv, id) => (await kv.get(`del:${id}`)) !== null;
 
 /** Ko'p filialni yozadi, indeksni esa oxirida bir marta — KV limitiga urilmaslik uchun. */
 export async function kopSaqla(kv, royxat) {

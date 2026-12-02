@@ -9,7 +9,7 @@
 // Bog'lanish: KV (yuborilgan zayavkalarni eslab qolish uchun)
 
 import {
-  MENYU, HUDUD, slug, isAdmin, indeks, saqla, kopSaqla, ochir, hududAniqla, filialMatni,
+  MENYU, HUDUD, slug, isAdmin, indeks, saqla, kopSaqla, ochir, ochirilgan, hududAniqla, filialMatni,
   hududTugmalari, royxatTugmalari, filialTugmalari, ochirishTugmalari, qidir,
   holatOl, holatQoy, raqamlarniAjrat,
 } from "./branches.js";
@@ -420,8 +420,10 @@ export default {
         }
         const royxat = [];
         let yangi = 0, yangilandi = 0;
+        let otkazildi = 0;
         for (const c of mijozlar) {
           const id = slug(c.name);
+          if (await ochirilgan(env.KV, id)) { otkazildi++; continue; } // qo'lda o'chirilgan
           const bor = (await env.KV.get(`br:${id}`, "json")) || null;
           const l = loc.get(c.name) || {};
           const data = {
@@ -437,7 +439,7 @@ export default {
         }
         await kopSaqla(env.KV, royxat); // indeks bir marta yoziladi — KV limitiga urilmaslik uchun
         return Response.json({
-          filiallar: mijozlar.length, yangi, yangilandi,
+          filiallar: mijozlar.length, yangi, yangilandi, otkazildi,
           shahar: royxat.filter((x) => x.data.hudud === "shahar").length,
           viloyat: royxat.filter((x) => x.data.hudud === "viloyat").length,
         });
