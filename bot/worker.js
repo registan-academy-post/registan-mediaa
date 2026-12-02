@@ -421,6 +421,7 @@ async function onMessage(env, m) {
     if (p.startsWith("test_")) return intro(env, m.from, chat, p.slice(5));
     const u0 = await getJ(env, `user:${uid}`); if (u0?.state) { u0.state = null; await putJ(env, `user:${uid}`, u0); }
     if (p === "kurs" || p === "yozilish") return startEnroll(env, uid, chat);
+    if (p === "sertifikat") return certFlow(env, m.from, chat);
     return menu(env, chat, "👋 <b>Assalomu alaykum! Registan Academy (Uchtepa) yordamchi botiga xush kelibsiz!</b>\n\n📝 Haftalik testlar · ✍️ Bepul sinov darsiga yozilish · 📚 Kurslar · 🕒 Guruhlar va vaqtlar · 📍 Manzil\n\n💬 Istalgan savolingizni yozing — javob beraman!");
   }
   if (text === "/menu") return menu(env, chat, "Asosiy menyu 👇");
