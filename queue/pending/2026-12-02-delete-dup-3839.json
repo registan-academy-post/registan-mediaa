@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-02-delete-dup-3839",
+ "steps": [
+  {
+   "method": "deleteMessage",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3839
+   }
+  }
+ ]
+}

@@ -16,6 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Eng yangi holatni olish (dublikat post bo'lmasligi uchun)
+        run: git pull --rebase origin main
       - name: Post due items
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
