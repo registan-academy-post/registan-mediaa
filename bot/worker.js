@@ -469,6 +469,17 @@ export default {
       } catch (e) { console.log("error", e.stack || e); }
       return new Response("ok");
     }
+    if (url.pathname === "/diag") { // kanal va izohlar guruhi holati (faqat kalit bilan)
+      if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
+      const me = await tg(env, "getMe", {}), ch = await tg(env, "getChat", { chat_id: "@RegistanLC_Academy" });
+      const out = { me: me.result?.username, channel: ch.result ? { id: ch.result.id, linked_chat_id: ch.result.linked_chat_id } : ch };
+      if (ch.result) out.bot_in_channel = (await tg(env, "getChatMember", { chat_id: ch.result.id, user_id: me.result.id })).result?.status;
+      const g = ch.result?.linked_chat_id;
+      if (g) { const gc = await tg(env, "getChat", { chat_id: g }); out.group = { title: gc.result?.title, username: gc.result?.username, slow: gc.result?.slow_mode_delay, perms: gc.result?.permissions };
+        out.bot_in_group = (await tg(env, "getChatMember", { chat_id: g, user_id: me.result.id })).result; }
+      out.webhook = (await tg(env, "getWebhookInfo", {})).result;
+      return new Response(JSON.stringify(out, null, 1), { headers: { "content-type": "application/json; charset=utf-8" } });
+    }
     if (url.pathname === "/setup") {
       if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
       const hook = await tg(env, "setWebhook", { url: `${url.origin}/tg`, secret_token: env.WEBHOOK_SECRET, allowed_updates: ["message", "callback_query"] });

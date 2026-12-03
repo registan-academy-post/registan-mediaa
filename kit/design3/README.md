@@ -8,8 +8,9 @@ Avval CLAUDE.md ni to'liq o'qing. Bu fayl har bir vaqt uchun aniq ish tartibi. B
   Begona/AI/boshqa filial suratlari TAQIQLANGAN.
 - Caption (parse_mode HTML): BUTUN matn <b> qalin, har qatorda emoji, qatorlar orasida BO'SH QATOR, sarlavha KATTA HARF,
   hafta kunlari bosh harf bilan. Oxirida kit/design3/footer.txt. Caption ≤ 1024 belgi (teglarsiz).
-- Inline tugmalar (sendPhoto): [["✍️ Bepul darsga yozilish" -> https://registan.edutizim.uz/order/entry/?survey=s33,
-  "📍 Xaritada ochish" -> https://goo.gl/maps/ziHA5ukgVtbGmwwR6]]. Test e'lonida o'rniga "🚀 Testni boshlash" -> bot havolasi.
+- INLINE TUGMA (reply_markup) QO'YILMAYDI (3-dekabr): Telegram tugmali postda IZOH tugmasini yashiradi, egasi izohlar ko'rinmayapti dedi.
+  Havolalar caption ichida: <a href="https://registan.edutizim.uz/order/entry/?survey=s33">Bepul darsga yozilish</a>, test e'lonida
+  <a href="https://t.me/RegistanAcademyYordamchiBot?start=test_<id>">🚀 TESTNI BOSHLASH</a> (alohida qatorda, qalin).
 - Faktlar faqat manbadan: EduTizim (Registon_Academy konnektori), sayt registanlc-academy-branch.netlify.app (var USTOZLAR),
   CLAUDE.md dagi egasi tuzatishlari (Mr Johns: 8 yil, IELTS 8.5, 1200+ o'quvchi; Odinaxon: 3 yil). Narx, chegirma, sana O'YLAB TOPILMAYDI.
 - HECH QACHON soxta ism, natija, qatnashchi, sharh yozilmaydi.

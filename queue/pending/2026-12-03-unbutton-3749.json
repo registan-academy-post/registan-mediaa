@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-03-unbutton-3749",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3749,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ]
+}
