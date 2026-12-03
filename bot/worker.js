@@ -189,8 +189,8 @@ async function wrapClosed(env) {
 // ---------- YORDAMCHI: menyu, savol-javob, darsga yozilish (2-dekabr) ----------
 // KV: kb (bot/kb.json), groups (bot/groups.json), lead:<ts>, fq:<admin_msg_id> -> uid
 const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", courses: "📚 Kurslar",
-  groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish", cert: "🎓 Sertifikat olish" };
-const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.cert }], [{ text: BTN.enroll }, { text: BTN.courses }], [{ text: BTN.groups }, { text: BTN.addr }], [{ text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
+  groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish", cert: "🎓 Sertifikat olish", invite: "🎁 Do'st taklif qil — sovg'a yut" };
+const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.cert }], [{ text: BTN.enroll }, { text: BTN.courses }], [{ text: BTN.groups }, { text: BTN.addr }], [{ text: BTN.invite }], [{ text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
 // Lokatsiya (Google Maps: Uchtepa Academy)
 const LOC = { latitude: 41.2892999, longitude: 69.1696822, title: "Registon — Uchtepa Academy",
   address: "Uchtepa tumani, 22-mavze, 20A-uy. Mo'ljal: Uchtepa prokuraturasi, 238-maktab" };
@@ -277,6 +277,7 @@ async function helpdesk(env, m) {
   if (text === BTN.groups) { await menu(env, chat, await groupsText(env)); return true; }
   if (text === BTN.courses) { const kb = await getJ(env, "kb"); const c = kb.items.find(i => i.id === "kurslar"), n = kb.items.find(i => i.id === "narx"); await menu(env, chat, c.answer + "\n\n" + n.answer); return true; }
   if (text === BTN.addr) { const kb = await getJ(env, "kb"); await sendLoc(env, chat); await menu(env, chat, ["manzil", "ishvaqti", "aloqa"].map(id => kb.items.find(i => i.id === id).answer).join("\n\n")); return true; }
+  if (text === BTN.invite || /taklif|reyting|do'st/.test(norm(text)) && norm(text).split(" ").length < 4) { await inviteFlow(env, m.from, chat); return true; }
   if (text === BTN.cert || /sertifikat|baraban|sovg'a|sovga|приз|сертификат/.test(norm(text))) { await certFlow(env, m.from, chat); return true; }
   if (text === BTN.ask) { u.state = "ask"; await putJ(env, `user:${uid}`, u); await send(env, chat, "❓ Savolingizni yozing — menejerimiz shu yerda javob beradi.", { reply_markup: { keyboard: [[{ text: "⬅️ Orqaga" }]], resize_keyboard: true } }); return true; }
   if (!text || text.startsWith("/")) return false;
@@ -327,7 +328,7 @@ async function antispam(env, m) {
   const hasLink = LINK_RE.test(text) || ents.some(e => e.type === "url" || e.type === "text_link" || e.type === "mention" && /bot\b/i.test(text));
   const fwd = !!(m.forward_origin || m.forward_from || m.forward_from_chat);
   const spam = SPAM_RE.test(text) || MONEY_RE.test(text);
-  if (!spam && !hasLink && !fwd) return;
+  if (!spam && !hasLink && !fwd) return commentReply(env, m, text.trim());
   await tg(env, "deleteMessage", { chat_id: chat, message_id: m.message_id });
   const who = `${esc([m.from.first_name, m.from.last_name].filter(Boolean).join(" "))}${m.from.username ? " @" + esc(m.from.username) : ""} (ID ${uid})`;
   let action = "🗑 Xabar o'chirildi";
@@ -337,6 +338,69 @@ async function antispam(env, m) {
   }
   const why = [spam && "spam/firibgarlik so'zlari", hasLink && "havola", fwd && "boshqa joydan forward"].filter(Boolean).join(", ");
   for (const a of admins(env)) await send(env, a, `🛡 <b>Izohlarda himoya</b>\n\n${action}\n👤 ${who}\n🔎 Sabab: ${why}\n\n📝 ${esc(text.trim().slice(0, 300))}`);
+}
+
+// ---------- IZOHLARGA JAVOB (3-dekabr) ----------
+// Bot izohlar guruhida admin bo'lsa: har izohga reaksiya, savollarga qisqa javob (kb.json), noma'lum savol — menejerga.
+const QWORDS = /\?|qancha|narx|qayer|manzil|qachon|qanday|yozil|ro'yxat|bormi|necha|kurs|guruh|сколько|где|когда|как/;
+async function commentReply(env, m, text) {
+  if (!text || !m.reply_to_message) return;               // faqat kanal posti ostidagi izohlar
+  const t = norm(text);
+  await tg(env, "setMessageReaction", { chat_id: m.chat.id, message_id: m.message_id, reaction: [{ type: "emoji", emoji: QWORDS.test(t) ? "👍" : "❤" }] });
+  if (!QWORDS.test(t) || t.split(" ").length < 2) return;
+  const key = `cr:${m.from.id}:${new Date().toISOString().slice(0, 10)}`;
+  const n = Number(await env.KV.get(key) || 0); if (n >= 3) return;  // bir kishiga kuniga ko'pi bilan 3 javob
+  await env.KV.put(key, String(n + 1), { expirationTtl: 86400 });
+  const it = await kbAnswer(env, text), name = esc(m.from.first_name || "");
+  const body = it ? it.answer : "Savolingiz uchun rahmat! 😊 Menejerimiz aniq javob beradi:\n📞 +998 93 551 27 00 · ✈️ @UchtepaAcademyManager";
+  await send(env, m.chat.id, `${name ? "<b>" + name + "</b>, " : ""}${body}\n\n🤖 Batafsil: @RegistanAcademyYordamchiBot`, { reply_parameters: { message_id: m.message_id } });
+  if (!it || it.notify) for (const a of admins(env)) await send(env, a, `💬 <b>Izohda savol</b> (${name}${m.from.username ? " @" + esc(m.from.username) : ""}):\n\n${esc(text.slice(0, 400))}`);
+}
+
+// ---------- DO'ST TAKLIF QIL O'YINI (3-dekabr) ----------
+// Bot kanalda admin (Invite users) bo'lishi va webhook allowed_updates da chat_member bo'lishi shart (/setup).
+// KV: ref:link:<uid> = shaxsiy havola, ref:by:<link> = uid, ref:j:<yangi_uid> = taklif qilgan uid, refc:<uid> (metadata {n,name}),
+//     ref:contest = {"title","ends","prizes":[".."]} — egasi tasdiqlagan shartlar (bo'lmasa umumiy matn).
+const CHANNEL = "@RegistanLC_Academy";
+async function refBoard(env) {
+  const out = []; let cursor;
+  do { const r = await env.KV.list({ prefix: "refc:", cursor });
+    for (const k of r.keys) if (k.metadata?.n > 0) out.push({ uid: k.name.slice(5), ...k.metadata });
+    cursor = r.list_complete ? null : r.cursor; } while (cursor);
+  return out.sort((a, b) => b.n - a.n);
+}
+async function inviteFlow(env, from, chat) {
+  const uid = String(from.id);
+  let link = await env.KV.get(`ref:link:${uid}`);
+  if (!link) {
+    const r = await tg(env, "createChatInviteLink", { chat_id: CHANNEL, name: `ref ${uid}` });
+    if (!r.ok) { for (const a of admins(env)) await send(env, a, `⚠️ Do'st taklif o'yini: havola yaratilmadi (${esc(r.description || "")}). Botni kanalga admin qiling (Invite users huquqi).`);
+      return menu(env, chat, "🎁 «Do'st taklif qil» o'yini tez orada boshlanadi! Kuzatib boring 😊"); }
+    link = r.result.invite_link; await env.KV.put(`ref:link:${uid}`, link); await env.KV.put(`ref:by:${link}`, uid);
+  }
+  const c = await getJ(env, "ref:contest"), board = await refBoard(env), me = board.findIndex(x => x.uid === uid), mine = me >= 0 ? board[me].n : 0;
+  const top = board.slice(0, 5).map((x, i) => `${medal(i)} ${esc(shortName(x.name))} — ${x.n} ta`).join("\n") || "Hali hech kim yo'q — birinchi bo'ling! 🚀";
+  const rules = c ? `🏆 <b>${esc(c.title)}</b>\n📅 Tugaydi: ${esc(c.ends)}\n🎁 ${c.prizes.map(esc).join("\n🎁 ")}` : "🏆 Eng ko'p do'st taklif qilganlar sovrin oladi — sovrinlar kanalda e'lon qilinadi!";
+  return menu(env, chat, `🎁 <b>DO'ST TAKLIF QIL — SOVG'A YUT!</b>\n\n${rules}\n\n🔗 <b>Sizning shaxsiy havolangiz:</b>\n${link}\n\nShu havolani do'stlaringizga yuboring. Kim shu havola orqali kanalga qo'shilsa, sizga +1 ball 🔥\n\n👥 Siz taklif qilganlar: <b>${mine}</b> ta${me >= 0 ? ` (${me + 1}-o'rin)` : ""}\n\n📊 <b>Reyting:</b>\n${top}`);
+}
+async function onChatMember(env, u) {
+  const ch = await env.KV.get("ref:chid") || (await tg(env, "getChat", { chat_id: CHANNEL })).result?.id;
+  if (!ch || String(u.chat.id) !== String(ch)) return; await env.KV.put("ref:chid", String(ch));
+  const user = u.new_chat_member.user, nid = String(user.id), st = u.new_chat_member.status, was = u.old_chat_member.status;
+  const joined = ["member", "restricted"].includes(st) && ["left", "kicked"].includes(was), left = ["left", "kicked"].includes(st) && ["member", "restricted"].includes(was);
+  if (joined && u.invite_link) {
+    const by = await env.KV.get(`ref:by:${u.invite_link.invite_link}`);
+    if (!by || by === nid || user.is_bot || await env.KV.get(`ref:j:${nid}`)) return;   // o'zini, botni, qayta kirganni sanamaymiz
+    await env.KV.put(`ref:j:${nid}`, by);
+    const k = await env.KV.getWithMetadata(`refc:${by}`), owner = await getJ(env, `user:${by}`);
+    const n = (k.metadata?.n || 0) + 1; await env.KV.put(`refc:${by}`, "", { metadata: { n, name: owner?.name || "O'quvchi" } });
+    await send(env, by, `🎉 Do'stingiz <b>${esc(user.first_name || "")}</b> kanalga qo'shildi! Sizda endi <b>${n}</b> ta taklif. Davom eting! 🔥`);
+  } else if (left) {
+    const by = await env.KV.get(`ref:j:${nid}`); if (!by) return;
+    await env.KV.delete(`ref:j:${nid}`);
+    const k = await env.KV.getWithMetadata(`refc:${by}`); const n = Math.max(0, (k.metadata?.n || 1) - 1);
+    await env.KV.put(`refc:${by}`, "", { metadata: { ...(k.metadata || {}), n } });     // chiqib ketgan do'st sanalmaydi
+  }
 }
 
 // ---------- SERTIFIKAT + BARABAN (2-dekabr) ----------
@@ -423,12 +487,14 @@ async function onMessage(env, m) {
     const u0 = await getJ(env, `user:${uid}`); if (u0?.state) { u0.state = null; await putJ(env, `user:${uid}`, u0); }
     if (p === "kurs" || p === "yozilish") return startEnroll(env, uid, chat);
     if (p === "sertifikat") return certFlow(env, m.from, chat);
+    if (p === "dost" || p === "taklif") return inviteFlow(env, m.from, chat);
     return menu(env, chat, "👋 <b>Assalomu alaykum! Registan Academy (Uchtepa) yordamchi botiga xush kelibsiz!</b>\n\n📝 Haftalik testlar · ✍️ Bepul sinov darsiga yozilish · 📚 Kurslar · 🕒 Guruhlar va vaqtlar · 📍 Manzil\n\n💬 Istalgan savolingizni yozing — javob beraman!");
   }
   if (text === "/menu") return menu(env, chat, "Asosiy menyu 👇");
   if (text === "/test") return intro(env, m.from, chat, null);
   if (text === "/top") return sendTop(env, chat);
   if (text === "/sertifikat") return certFlow(env, m.from, chat);
+  if (text === "/taklif" || text === "/reyting") return inviteFlow(env, m.from, chat);
   if (text === "/id") return send(env, chat, `Sizning ID: <code>${uid}</code>`);
   if (text === "/ism") {
     const u = await getJ(env, `user:${uid}`); u.state = "await_name"; await putJ(env, `user:${uid}`, u);
@@ -458,6 +524,7 @@ export default {
       const u = await req.json();
       try {
         if (u.message) await onMessage(env, u.message);
+        else if (u.chat_member) await onChatMember(env, u.chat_member);
         else if (u.callback_query) {
           const cb = u.callback_query, data = cb.data || "";
           if (data.startsWith("go:")) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id }); await begin(env, cb, data.slice(3)); }
@@ -482,12 +549,13 @@ export default {
     }
     if (url.pathname === "/setup") {
       if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
-      const hook = await tg(env, "setWebhook", { url: `${url.origin}/tg`, secret_token: env.WEBHOOK_SECRET, allowed_updates: ["message", "callback_query"] });
+      const hook = await tg(env, "setWebhook", { url: `${url.origin}/tg`, secret_token: env.WEBHOOK_SECRET, allowed_updates: ["message", "callback_query", "chat_member", "message_reaction"] });
       await tg(env, "setMyCommands", { commands: [
         { command: "test", description: "Ochiq testni boshlash" },
         { command: "top", description: "Natijalar" },
         { command: "menu", description: "Asosiy menyu" },
         { command: "sertifikat", description: "Sertifikat va sovg'a barabani" },
+        { command: "taklif", description: "Do'st taklif qil — sovg'a yut" },
         { command: "ism", description: "Natijadagi ismni o‘zgartirish" } ] });
       const me = await tg(env, "getMe", {});
       const ok = hook.ok && me.ok;
