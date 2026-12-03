@@ -29,6 +29,9 @@ Tavsiya: 09:15 hero yoki quote, 12:00 hero (Mr Johns guruhi bo'lsa johns_cut.png
 19:30 card/results. Odam surati FAQAT egasining real surati (hozircha faqat Mr Johns); begona/AI surat yo'q — o'rniga katta emoji.
 
 ## 09:15 — Foydali post yoki ta'lim yangiligi
+MAJBURIY (egasi, 3-dekabr): avval kit/design3/ideas.md navbatini o'qing, so'ng WebSearch (mode extended) bilan bugungi/kechagi
+O'zbekiston ta'lim yangiliklari (uzedu.uz, gazeta.uz, kun.uz, daryo.uz, uzbmb.uz) + dunyo (AI va ta'lim, IELTS, olimpiadalar) ni tekshiring.
+Kuchli, odamlarga foydali yangilik bo'lsa — uni chiqaring (manba bilan); bo'lmasa kun iborasi/maslahat. ideas.md ni yangilang.
 Eng sara: WebSearch bilan oxirgi 3 kun ichidagi haqiqiy O'zbekiston ta'lim yangiligi (manbasi bilan) YOKI ingliz/rus/matematika bo'yicha
 foydali maslahat (masalan "kun iborasi", imtihon sirlari). log dan oxirgi 14 kunni tekshirib takrorlamang.
 Rasm: card turi, pill "Ta'lim yangiligi" / "Kun iborasi", title 2 qator, rows = 3–4 qisqa fakt.
