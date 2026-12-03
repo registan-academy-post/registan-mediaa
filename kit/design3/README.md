@@ -21,6 +21,13 @@ Avval CLAUDE.md ni to'liq o'qing. Bu fayl har bir vaqt uchun aniq ish tartibi. B
 - Oxirida log/posted.jsonl ga bir qator: {"date","slot","kind","topic","message_id"} qo'shib push qiling (takrorlanmaslik uchun o'qiladi).
 - Muammo bo'lsa (ma'lumot yo'q, xato) — post chiqarmang, sababini log ga yozing.
 
+## DIZAYNLARNI ALMASHTIRISH (egasi, 3-dekabr: "hamma postlar bir xil bo'lib qolyapti" — MAJBURIY)
+Bir xil dizayn ketma-ket ikki postda ishlatilmaydi. Oldingi postning dizayn turini log dagi "design" dan tekshiring va log ga yozing.
+Turlar: kit/design3/render2.py — hero (yorug' fon + katta doirada emoji/surat), poster (oq fon, emoji ro'yxat),
+split (ulkan raqam + oq kartochka), quote (sariq fon, iqtibos); kit/design3/render.py — card (eski to'q sariq kartochka, kamroq ishlating).
+Tavsiya: 09:15 hero yoki quote, 12:00 hero (Mr Johns guruhi bo'lsa johns_cut.png bilan), 13:30 split yoki poster, 15:00 poster yoki split,
+19:30 card/results. Odam surati FAQAT egasining real surati (hozircha faqat Mr Johns); begona/AI surat yo'q — o'rniga katta emoji.
+
 ## 09:15 — Foydali post yoki ta'lim yangiligi
 Eng sara: WebSearch bilan oxirgi 3 kun ichidagi haqiqiy O'zbekiston ta'lim yangiligi (manbasi bilan) YOKI ingliz/rus/matematika bo'yicha
 foydali maslahat (masalan "kun iborasi", imtihon sirlari). log dan oxirgi 14 kunni tekshirib takrorlamang.
