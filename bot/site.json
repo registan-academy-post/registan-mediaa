@@ -1,0 +1,1670 @@
+{
+ "_manba": "registanlc-academy-branch.netlify.app (3-dekabr) + egasining tuzatishlari",
+ "fanlar": [
+  {
+   "id": "ingliz",
+   "nom": "🇬🇧 Ingliz tili",
+   "chips": [
+    "3 oy bosqich",
+    "Haftasiga 6 kun",
+    "1,5 soatlik dars"
+   ],
+   "asos": [
+    "IELTS va CEFR tayyorlov",
+    "General English: 4 bosqich, har biri 3 oy",
+    "Kids English guruhlari"
+   ],
+   "qisqa": "IELTS, CEFR, General English va Kids English guruhlari.",
+   "kurs": {
+    "lead": "Pearson'ning O'zbekiston yoshlari uchun moslashtirilgan eksklyuziv dasturi bo'yicha o'qitamiz. Registon bu dasturdan litsenziya asosida foydalanadigan birinchi markaz.",
+    "kimlar": [
+     [
+      "Noldan boshlovchilar",
+      "General English'ning 1-bosqichidan boshlab, bosqichma-bosqich o'qiysiz."
+     ],
+     [
+      "CEFR sertifikati kerak bo'lganlar",
+      "Pre-intermediate darajasini tugatgan bo'lsangiz, 3 oylik CEFR intensiv kursi."
+     ],
+     [
+      "IELTS topshirmoqchilar",
+      "Imtihon strategiyasi, to'rt ko'nikma va Mock imtihonlar."
+     ],
+     [
+      "Bolalar",
+      "Kichkintoylar uchun Kids guruhlari."
+     ]
+    ],
+    "bosqich": [
+     [
+      "Beginner",
+      "1-bosqich"
+     ],
+     [
+      "Elementary",
+      "2-bosqich"
+     ],
+     [
+      "Pre-Intermediate",
+      "3-bosqich"
+     ],
+     [
+      "Intermediate",
+      "4-bosqich"
+     ],
+     [
+      "IELTS",
+      "imtihonga tayyorlov"
+     ]
+    ],
+    "bosqichIzoh": "har bosqich 3 oy, oxirida nazorat imtihoni",
+    "band": [
+     "Haftasiga 6 kun: 3 kun asosiy dars (1,5 soatdan, kompyuter va interaktiv doska bilan), 3 kun Academic Support bilan.",
+     "Har bosqich davomida va oxirida nazorat imtihoni: natija har 3 oyda ko'rinadi.",
+     "Academic Support grammatika, Speaking va uy vazifasida yordam beradi, Edutizim tizimi orqali masofadan ham.",
+     "Ustozlar maxsus metodik dasturni tugatgan, oliy ma'lumotli, IELTS'dan yuqori ball olgan mutaxassislar.",
+     "IELTS kursida imtihon strategiyasi, vaqtni boshqarish va to'rt ko'nikma (Listening, Reading, Writing, Speaking) o'rgatiladi, Mock imtihonlar o'tkaziladi.",
+     "Xohlovchi faqat IELTS bosqichini o'qishi ham mumkin."
+    ]
+   },
+   "darslik": {
+    "lead": "General English kitoblari: 4 bosqich — 4 ta kitob, har birida Student's Book va Workbook. Faqat Registon o'quvchilari uchun chop etiladi: bozorda sotilmaydi va o'quvchilarga bepul beriladi.",
+    "kitob": [
+     "Beginner",
+     "Elementary",
+     "Pre-Intermediate",
+     "Intermediate",
+     "IELTS"
+    ]
+   },
+   "ustoz": [
+    "johns",
+    "ogiloy",
+    "ezoza",
+    "zilola"
+   ],
+   "savol": [
+    [
+     "Faqat IELTS bosqichini o'qisam bo'ladimi?",
+     "Ha, xohlovchi faqat IELTS bosqichini o'qishi mumkin."
+    ],
+    [
+     "CEFR intensivga kim qabul qilinadi?",
+     "Pre-intermediate darajasini tugatganlar. Kurs 3 oy davom etadi."
+    ],
+    [
+     "Natijani qachon ko'raman?",
+     "Har bosqich davomida va oxirida nazorat imtihoni bor: natija har 3 oyda ko'rinadi."
+    ]
+   ],
+   "test": "ingliz"
+  },
+  {
+   "id": "matematika",
+   "nom": "➗ Matematika",
+   "chips": [
+    "Milliy sertifikat",
+    "Haftasiga 6 kun",
+    "2 ta ustoz"
+   ],
+   "asos": [
+    "Milliy sertifikatga tayyorlov",
+    "Ixtisoslashgan va Prezident maktablariga tayyorlov",
+    "Kids Matematika guruhlari"
+   ],
+   "qisqa": "Milliy sertifikat, ixtisoslashgan maktablar va Prezident maktabiga tayyorlov, Kids Matematika.",
+   "kurs": {
+    "lead": "Formulalarni yodlatmaymiz: mavzuni tushunish, tahlil qilish va masalani mustaqil yechishga o'rgatamiz.",
+    "kimlar": [
+     [
+      "Milliy sertifikat olmoqchilar",
+      "Matematika bo'yicha milliy sertifikat imtihoniga tayyorlov kurslari."
+     ],
+     [
+      "Ixtisoslashgan maktabga kirmoqchilar",
+      "Ixtisoslashgan maktablarning kirish imtihoniga tayyorlov."
+     ],
+     [
+      "Prezident maktabiga kirmoqchilar",
+      "Prezident maktablarining kirish imtihoniga tayyorlov."
+     ],
+     [
+      "Bolalar",
+      "Kids Matematika guruhlari: kichik yoshdan mustahkam asos."
+     ]
+    ],
+    "band": [
+     "Darsda 2 ta ustoz: har bir o'quvchiga o'ziga mos tushuntiriladi, faqat guruhga umumiy emas.",
+     "Ustozlar qattiqqo'l va talabchan: o'quvchilarning yaxshi natijasi shundan.",
+     "Haftasiga 6 kun: 3 kun asosiy dars (1,5 soatdan), 3 kun yordamchi ustoz bilan.",
+     "Har oy nazorat testi; 1–3-o'rin egalariga Direktor stipendiyasi."
+    ]
+   },
+   "darslik": {
+    "lead": "Kerakli kitoblarni markaz bepul beradi.",
+    "kitob": [
+     "Arifmetika",
+     "Algebra",
+     "Geometriya",
+     "Testlar"
+    ]
+   },
+   "ustoz": [
+    "mirzohid",
+    "rayhona"
+   ],
+   "savol": [
+    [
+     "Farzandim matematikadan bo'sh. Qabul qilasizmi?",
+     "Ha. Darajasini kirish imtihonida aniqlab, mos guruhga joylaymiz: kichik yoshdagilar uchun Kids Matematika guruhlari ham bor."
+    ]
+   ],
+   "test": "matematika"
+  },
+  {
+   "id": "onatili",
+   "nom": "📝 Ona tili",
+   "chips": [
+    "Milliy sertifikat",
+    "Haftasiga 6 kun",
+    "2 ta ustoz"
+   ],
+   "asos": [
+    "Milliy sertifikatga tayyorlov",
+    "A+ darajali, tajribali ustozlar",
+    "Rasch modeli asosidagi sinovlar bepul"
+   ],
+   "qisqa": null,
+   "kurs": null,
+   "darslik": null,
+   "ustoz": [],
+   "savol": [],
+   "test": "onatili"
+  },
+  {
+   "id": "biologiya",
+   "nom": "🧬 Biologiya",
+   "chips": [
+    "Abituriyentlar",
+    "Haftasiga 6 kun",
+    "2 ta ustoz"
+   ],
+   "asos": [
+    "OTM va milliy sertifikatga tayyorlov",
+    "Fan yilda kamida 2 marta to'liq takrorlanadi",
+    "Jonli va qiziqarli darslar"
+   ],
+   "qisqa": null,
+   "kurs": null,
+   "darslik": null,
+   "ustoz": [],
+   "savol": [],
+   "test": "biologiya"
+  },
+  {
+   "id": "rustili",
+   "nom": "🇷🇺 Rus tili",
+   "chips": [
+    "Noldan",
+    "Haftasiga 6 kun",
+    "2 ta ustoz"
+   ],
+   "asos": [
+    "Rus tilini umuman bilmasangiz ham boshlaysiz",
+    "Erkin so'zlashuvgacha olib boramiz",
+    "Darsliklar bepul"
+   ],
+   "qisqa": null,
+   "kurs": null,
+   "darslik": null,
+   "ustoz": [
+    "odinaxon"
+   ],
+   "savol": [],
+   "test": "rustili"
+  },
+  {
+   "id": "turktili",
+   "nom": "🇹🇷 Turk tili",
+   "chips": [
+    "Haftasiga 6 kun",
+    "2 ta ustoz"
+   ],
+   "asos": [
+    "3 kun asosiy dars, 3 kun yordamchi ustoz bilan",
+    "Har oy nazorat testi",
+    "Darsliklar bepul"
+   ],
+   "qisqa": null,
+   "kurs": null,
+   "darslik": null,
+   "ustoz": [],
+   "savol": [],
+   "test": "turktili"
+  },
+  {
+   "id": "tarix",
+   "nom": "🏛 Tarix",
+   "chips": [
+    "Abituriyentlar",
+    "O'zbek va rus tillarida"
+   ],
+   "asos": [
+    "OTMga kirish uchun tayyorlov",
+    "O'zbek va rus tillarida o'qitiladi",
+    "Darsliklar bepul"
+   ],
+   "qisqa": null,
+   "kurs": null,
+   "darslik": null,
+   "ustoz": [],
+   "savol": [],
+   "test": "tarix"
+  },
+  {
+   "id": "kids",
+   "nom": "🧸 Kids",
+   "chips": [
+    "7 yoshdan",
+    "Har oy test",
+    "Coin tizimi"
+   ],
+   "asos": [
+    "Kids English va Kids Matematika",
+    "Prezident maktabiga tayyorlov",
+    "Oyning eng yaxshi o'quvchilariga sovrinlar"
+   ],
+   "qisqa": "Bolalar uchun: Kids English va Kids Matematika. Prezident maktabiga tayyorlov ham bor.",
+   "kurs": {
+    "lead": "Kids guruhlari bolalar uchun: ingliz tili va matematika. Prezident maktabiga kirishga ham tayyorlaymiz.",
+    "kimlarSar": "Kids yo'nalishlari",
+    "kimlar": [
+     [
+      "Kids English",
+      "Bolalar uchun ingliz tili: Beginner'dan boshlab, daraja (Level) bo'yicha guruhlar."
+     ],
+     [
+      "Kids Matematika",
+      "Bolalar uchun matematika. Har oy ingliz tili bilan birga matematikadan ham test topshiriladi."
+     ],
+     [
+      "Prezident maktabiga tayyorlov",
+      "Prezident maktablarining kirish imtihonlariga tayyorlov."
+     ]
+    ],
+    "band": [
+     "Har oy ingliz tili va matematikadan nazorat testi: har bir bolaning bilimi oyma-oy ko'rinib turadi.",
+     "Kids guruhlarida coin tizimi bor.",
+     "Oyning eng yaxshi uchta o'quvchisi naqd pul va coin bilan taqdirlanadi.",
+     "Haftasiga 6 kun: 3 kun asosiy dars (1,5 soatdan), 3 kun yordamchi ustoz bilan.",
+     "Birinchi dars bepul va majburiyatsiz: to'lov ikkinchi darsdan."
+    ]
+   },
+   "darslik": {
+    "lead": "Kids English kitoblari: 4 daraja (Level 1–4), har birida Student's Book, Workbook va Wordlist. Faqat Registon o'quvchilari uchun chop etiladi va bepul beriladi. Matematika darsliklari ham bepul.",
+    "kitob": [
+     "Kids English",
+     "Matematika"
+    ]
+   },
+   "ustoz": [
+    "ogiloy",
+    "zilola",
+    "johns"
+   ],
+   "savol": [
+    [
+     "Necha yoshdan qabul qilasiz?",
+     "7 yoshdan."
+    ],
+    [
+     "Bolam qaysi kursdan boshlasin?",
+     "Bepul birinchi darsda ustoz bilan maslahatlashib tanlaysiz: ingliz tili yoki matematika."
+    ]
+   ],
+   "test": null
+  },
+  {
+   "id": "kimyo",
+   "nom": "⚗️ Kimyo",
+   "chips": [
+    "Abituriyentlar",
+    "Haftasiga 6 kun",
+    "2 ta ustoz"
+   ],
+   "asos": [
+    "OTMga kirish imtihoniga tayyorlov",
+    "Tibbiyot yo'nalishi: biologiya bilan birga",
+    "Darsliklar bepul"
+   ],
+   "qisqa": null,
+   "kurs": null,
+   "darslik": null,
+   "ustoz": [],
+   "savol": [],
+   "test": "kimyo"
+  },
+  {
+   "id": "huquq",
+   "nom": "⚖️ Huquq",
+   "chips": [
+    "Abituriyentlar",
+    "Haftasiga 6 kun",
+    "2 ta ustoz"
+   ],
+   "asos": [
+    "Yuridik yo'nalishlarga kirish imtihoniga tayyorlov",
+    "Har oy nazorat testi",
+    "Darsliklar bepul"
+   ],
+   "qisqa": null,
+   "kurs": null,
+   "darslik": null,
+   "ustoz": [],
+   "savol": [],
+   "test": "huquq"
+  }
+ ],
+ "ustozlar": {
+  "johns": {
+   "ism": "Mr Johns",
+   "rol": "IELTS / CEFR Instructor",
+   "bosh": "MJ",
+   "tajriba": "8",
+   "belgi": [
+    "IELTS 8.5",
+    "CEFR C1",
+    "1200+ o'quvchi"
+   ],
+   "matn": ""
+  },
+  "zilola": {
+   "ism": "Zilola Mamatsoliyeva",
+   "rol": "General English Teacher (Yevro)",
+   "bosh": "ZM",
+   "tajriba": "3",
+   "belgi": [
+    "IELTS 7.5",
+    "120+ natija"
+   ],
+   "matn": ""
+  },
+  "ogiloy": {
+   "ism": "O'g'iloy To'xtamurodova",
+   "rol": "CEFR Instructor · General English",
+   "bosh": "OT",
+   "tajriba": "3",
+   "belgi": [
+    "IELTS 7.5",
+    "CEFR C1",
+    "120+ natija"
+   ],
+   "matn": ""
+  },
+  "ezoza": {
+   "ism": "E'zoza Normurodova",
+   "rol": "General English Instructor",
+   "bosh": "EN",
+   "tajriba": "3",
+   "belgi": [
+    "IELTS 7.5",
+    "CEFR C1"
+   ],
+   "matn": ""
+  },
+  "mirzohid": {
+   "ism": "Mirzohid Orziboyev",
+   "rol": "Matematika ustozi",
+   "bosh": "MO",
+   "tajriba": "5",
+   "belgi": [
+    "Milliy sertifikat A+",
+    "300+ natija"
+   ],
+   "matn": ""
+  },
+  "rayhona": {
+   "ism": "Rayxona Temirova",
+   "rol": "Matematika ustozi",
+   "bosh": "RT",
+   "tajriba": "3",
+   "belgi": [
+    "Milliy sertifikat A",
+    "150+ natija"
+   ],
+   "matn": ""
+  },
+  "odinaxon": {
+   "ism": "Odinaxon Akromxo'jayeva",
+   "rol": "Rus tili ustozi",
+   "tajriba": "3",
+   "belgi": []
+  }
+ },
+ "testlar": {
+  "ingliz": {
+   "daq": 7,
+   "savollar": [
+    [
+     "My brother ___ in a bank. He's a manager.",
+     [
+      "work",
+      "works",
+      "is work",
+      "working"
+     ],
+     1,
+     "He / she / it bilan Present Simple: works."
+    ],
+    [
+     "There ___ any milk in the fridge.",
+     [
+      "isn't",
+      "aren't",
+      "not is",
+      "haven't"
+     ],
+     0,
+     "Sanalmaydigan ot (milk) bilan: there isn't any."
+    ],
+    [
+     "___ does the film start? — At 7 o'clock.",
+     [
+      "What",
+      "How long",
+      "What time",
+      "Which"
+     ],
+     2,
+     "Soatni so'rash: What time …?"
+    ],
+    [
+     "I can't find ___ keys. Have you seen them?",
+     [
+      "me",
+      "mine",
+      "I",
+      "my"
+     ],
+     3,
+     "Ot oldidan egalik olmoshi keladi: my keys."
+    ],
+    [
+     "Be quiet! The baby ___ .",
+     [
+      "sleeps",
+      "is sleeping",
+      "sleep",
+      "has sleep"
+     ],
+     1,
+     "Ayni paytda bo'layotgan ish — Present Continuous: is sleeping."
+    ],
+    [
+     "When I was a child, we ___ in Samarkand.",
+     [
+      "use to live",
+      "were used to live",
+      "used to live",
+      "are used to living"
+     ],
+     2,
+     "O'tmishdagi odat yoki holat: used to + fe'l."
+    ],
+    [
+     "This is ___ film I have ever seen.",
+     [
+      "the most boring",
+      "the boringest",
+      "more boring",
+      "most boring"
+     ],
+     0,
+     "Orttirma daraja: the most boring."
+    ],
+    [
+     "I've known her ___ ten years.",
+     [
+      "since",
+      "during",
+      "from",
+      "for"
+     ],
+     3,
+     "Muddat bilan — for ten years; since esa boshlanish nuqtasi bilan (since 2020)."
+    ],
+    [
+     "You ___ wear a uniform at our school — it's optional.",
+     [
+      "mustn't",
+      "don't have to",
+      "can't",
+      "shouldn't to"
+     ],
+     1,
+     "Majburiy emas — don't have to. Mustn't esa taqiqni bildiradi."
+    ],
+    [
+     "If I ___ you, I would take the IELTS course.",
+     [
+      "am",
+      "will be",
+      "were",
+      "was being"
+     ],
+     2,
+     "Second conditional: If I were you, …"
+    ],
+    [
+     "I'm really looking forward ___ you next week.",
+     [
+      "to seeing",
+      "to see",
+      "seeing",
+      "for seeing"
+     ],
+     0,
+     "look forward to + -ing: to seeing."
+    ],
+    [
+     "By the time the manager arrived, the report ___ .",
+     [
+      "has already finished",
+      "had already been finished",
+      "was already finishing",
+      "had already finished"
+     ],
+     1,
+     "Majhul nisbat, Past Perfect: had been finished — hisobotni kimdir tugatgan."
+    ],
+    [
+     "She asked me where ___ the day before.",
+     [
+      "had I been",
+      "was I",
+      "I have been",
+      "I had been"
+     ],
+     3,
+     "Ko'chirma so'roqda so'z tartibi darak gapdagidek, zamon esa bir qadam orqaga suriladi: where I had been."
+    ],
+    [
+     "___ the heavy rain, the match wasn't cancelled.",
+     [
+      "Although",
+      "In spite",
+      "Despite",
+      "Even"
+     ],
+     2,
+     "Despite + ot: despite the heavy rain. Although'dan keyin to'liq gap keladi, in spite esa of bilan ishlatiladi."
+    ],
+    [
+     "The man ___ car was stolen called the police.",
+     [
+      "whose",
+      "who",
+      "whom",
+      "which"
+     ],
+     0,
+     "Egalik ma'nosida: whose car."
+    ],
+    [
+     "I wish I ___ to the party last night — everyone says it was great.",
+     [
+      "went",
+      "would go",
+      "had gone",
+      "have gone"
+     ],
+     2,
+     "O'tmishdagi afsus: wish + Past Perfect."
+    ],
+    [
+     "If she had taken that job in Tashkent, she ___ a lot more money now.",
+     [
+      "would have earned",
+      "would earn",
+      "will earn",
+      "had earned"
+     ],
+     1,
+     "Aralash shart gap: o'tmishdagi shart → hozirgi natija (now): would earn."
+    ],
+    [
+     "It's high time we ___ preparing for the exam.",
+     [
+      "start",
+      "will start",
+      "have started",
+      "started"
+     ],
+     3,
+     "It's high time + Past Simple: started."
+    ],
+    [
+     "He denied ___ the window.",
+     [
+      "to break",
+      "breaking",
+      "to have broke",
+      "break"
+     ],
+     1,
+     "deny fe'lidan keyin -ing shakli keladi: denied breaking."
+    ],
+    [
+     "The meeting has been ___ until next Monday.",
+     [
+      "put out",
+      "put up",
+      "put off",
+      "put away"
+     ],
+     2,
+     "put off — keyinga surmoq, kechiktirmoq."
+    ],
+    [
+     "Hardly ___ the station when the train left.",
+     [
+      "had I reached",
+      "I had reached",
+      "I reached",
+      "did I reached"
+     ],
+     0,
+     "Hardly … when bilan inversiya: had I reached."
+    ],
+    [
+     "Not until I read the letter ___ how serious the problem was.",
+     [
+      "I realised",
+      "I had realised",
+      "did I realise",
+      "realised I"
+     ],
+     2,
+     "Not until … bilan bosh gapda inversiya: did I realise."
+    ],
+    [
+     "The new law will ___ effect from 1 January.",
+     [
+      "make",
+      "take",
+      "come",
+      "bring"
+     ],
+     1,
+     "Barqaror birikma: take effect — kuchga kirmoq."
+    ],
+    [
+     "I'd rather you ___ anyone about this.",
+     [
+      "don't tell",
+      "won't tell",
+      "not tell",
+      "didn't tell"
+     ],
+     3,
+     "I'd rather + boshqa shaxs + Past Simple: I'd rather you didn't tell."
+    ],
+    [
+     "His explanation was so ___ that nobody could follow it.",
+     [
+      "convoluted",
+      "concise",
+      "coherent",
+      "lucid"
+     ],
+     0,
+     "convoluted — chalkash, tushunib bo'lmaydigan. Concise, coherent, lucid — aksincha, aniq va ravon."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     9,
+     "A1",
+     "Boshlang'ich daraja",
+     "General English'ning 1-bosqichidan boshlash mumkin. Bolalar uchun — Kids guruhlari."
+    ],
+    [
+     10,
+     14,
+     "A2",
+     "Elementar daraja",
+     "General English bosqichlari sizni keyingi darajaga olib chiqadi."
+    ],
+    [
+     15,
+     18,
+     "B1",
+     "O'rta daraja",
+     "Yuqori bosqichlar yoki pre-intermediate tugagan bo'lsa — CEFR intensiv (3 oy)."
+    ],
+    [
+     19,
+     22,
+     "B2",
+     "Yuqori-o'rta daraja",
+     "IELTS bosqichi yoki CEFR B2+ guruhlari sizga mos kelishi mumkin."
+    ],
+    [
+     23,
+     25,
+     "C1",
+     "Ilg'or daraja",
+     "IELTS yoki CEFR guruhlarida yuqori natijaga tayyorlanishingiz mumkin. Aniq darajani bepul kirish imtihoni ko'rsatadi."
+    ]
+   ]
+  },
+  "matematika": {
+   "savollar": [
+    [
+     "36 : 4 + 5 · 2 = ?",
+     [
+      "28",
+      "19",
+      "46"
+     ],
+     1,
+     "Avval bo'lish va ko'paytirish: 9 + 10 = 19."
+    ],
+    [
+     "20 ning 3/4 qismi nechaga teng?",
+     [
+      "12",
+      "15",
+      "16"
+     ],
+     1,
+     "20 : 4 · 3 = 15."
+    ],
+    [
+     "Kvadratning perimetri 24 sm. Uning yuzi qancha?",
+     [
+      "24 sm²",
+      "36 sm²",
+      "48 sm²"
+     ],
+     1,
+     "Tomoni 6 sm, yuzi 6 · 6 = 36 sm²."
+    ],
+    [
+     "0,5 + 0,25 = ?",
+     [
+      "0,30",
+      "0,75",
+      "0,525"
+     ],
+     1,
+     "Xonalar bo'yicha qo'shamiz: 0,75."
+    ],
+    [
+     "2x + 5 = 17 bo'lsa, x = ?",
+     [
+      "6",
+      "11",
+      "8,5"
+     ],
+     0,
+     "2x = 12, x = 6."
+    ],
+    [
+     "x² − 9x + 20 = 0 tenglama ildizlarining yig'indisi?",
+     [
+      "9",
+      "−9",
+      "20"
+     ],
+     0,
+     "Viyet teoremasi: x₁ + x₂ = 9 (ildizlar 4 va 5)."
+    ],
+    [
+     "Narx 20% oshib, keyin 20% kamaydi. Natijada narx…",
+     [
+      "o'zgarmadi",
+      "4% kamaydi",
+      "4% oshdi"
+     ],
+     1,
+     "1,2 · 0,8 = 0,96: 4% kamaydi."
+    ],
+    [
+     "log₂ 32 = ?",
+     [
+      "4",
+      "5",
+      "16"
+     ],
+     1,
+     "2 ning 5-darajasi 32 ga teng."
+    ],
+    [
+     "sin 30° = ?",
+     [
+      "1/2",
+      "√3/2",
+      "1"
+     ],
+     0,
+     "sin 30° = 1/2."
+    ],
+    [
+     "3, 7, 11, … arifmetik progressiyaning 10-hadi?",
+     [
+      "39",
+      "43",
+      "40"
+     ],
+     0,
+     "a₁₀ = 3 + 9 · 4 = 39."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     4,
+     "Asos",
+     "Asosni mustahkamlash",
+     "3–6-sinflar uchun noldan boshlanadigan guruh sizga mos bo'lishi mumkin."
+    ],
+    [
+     5,
+     7,
+     "O'rta",
+     "Yaxshi asos bor",
+     "Ustoz bilan kirish imtihonida aniq guruhni tanlaysiz."
+    ],
+    [
+     8,
+     10,
+     "Abit.",
+     "Abituriyent darajasi",
+     "Abituriyentlar guruhi sizga mos kelishi mumkin."
+    ]
+   ]
+  },
+  "onatili": {
+   "savollar": [
+    [
+     "Qaysi so'z to'g'ri yozilgan?",
+     [
+      "mo'jiza",
+      "mo'jaza",
+      "mujiza"
+     ],
+     0,
+     "To'g'ri yozilishi: mo'jiza."
+    ],
+    [
+     "Qaysi so'zda tutuq belgisi to'g'ri qo'yilgan?",
+     [
+      "ma'no",
+      "man'o",
+      "mano'"
+     ],
+     0,
+     "To'g'ri yozilishi: ma'no."
+    ],
+    [
+     "Ot turkumiga oid so'zni toping.",
+     [
+      "kitob",
+      "chiroyli",
+      "yugurmoq"
+     ],
+     0,
+     "Kitob — ot (narsa nomi)."
+    ],
+    [
+     "Qaysi gap so'roq gap?",
+     [
+      "Kitobni o'qidim.",
+      "Kitobni o'qidingmi?",
+      "Kitobni o'qi!"
+     ],
+     1,
+     "-mi yuklamasi so'roq ma'nosini beradi."
+    ],
+    [
+     "«Bilimdon» so'zi qanday yasalgan?",
+     [
+      "bilim + -don qo'shimchasi",
+      "ikki so'z qo'shilib",
+      "juft so'z"
+     ],
+     0,
+     "-don — so'z yasovchi qo'shimcha (bilimdon, qalamdon)."
+    ],
+    [
+     "Juft so'zni toping.",
+     [
+      "ota-ona",
+      "toshko'mir",
+      "yozuvchi"
+     ],
+     0,
+     "Ota-ona — juft so'z, chiziqcha bilan yoziladi."
+    ],
+    [
+     "Qaysi so'z sifat?",
+     [
+      "yashil",
+      "yashamoq",
+      "yashash"
+     ],
+     0,
+     "Yashil — belgini bildiradi."
+    ],
+    [
+     "Alisher Navoiyning «Xamsa»si nechta dostondan iborat?",
+     [
+      "3",
+      "5",
+      "7"
+     ],
+     1,
+     "«Xamsa» — beshlik: 5 ta doston."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     3,
+     "Asos",
+     "Asosdan boshlash",
+     "Imlo va grammatika asoslarini mustahkamlab, sertifikatga tayyorlanasiz."
+    ],
+    [
+     4,
+     6,
+     "O'rta",
+     "Yaxshi asos",
+     "Milliy sertifikat guruhida tayyorgarlikni boshlash mumkin."
+    ],
+    [
+     7,
+     8,
+     "A+ yo'li",
+     "Kuchli daraja",
+     "Sertifikat guruhida Rasch modeli asosidagi sinovlar bilan A+ sari."
+    ]
+   ]
+  },
+  "biologiya": {
+   "savollar": [
+    [
+     "Hujayraning «energiya stansiyasi» qaysi organoid?",
+     [
+      "Mitoxondriya",
+      "Ribosoma",
+      "Yadro"
+     ],
+     0,
+     "ATF mitoxondriyada hosil bo'ladi."
+    ],
+    [
+     "Fotosintez qaysi organoidda boradi?",
+     [
+      "Xloroplast",
+      "Lizosoma",
+      "Golji apparati"
+     ],
+     0,
+     "Xloroplastdagi xlorofill yorug'likni yutadi."
+    ],
+    [
+     "Odam qonida kislorodni nima tashiydi?",
+     [
+      "Gemoglobin",
+      "Insulin",
+      "Pepsin"
+     ],
+     0,
+     "Eritrotsitlardagi gemoglobin."
+    ],
+    [
+     "DNKda adenin qaysi asos bilan juftlashadi?",
+     [
+      "Timin",
+      "Sitozin",
+      "Guanin"
+     ],
+     0,
+     "A — T, G — C."
+    ],
+    [
+     "Odamning tana (somatik) hujayrasida nechta xromosoma bor?",
+     [
+      "23",
+      "46",
+      "48"
+     ],
+     1,
+     "46 ta, ya'ni 23 juft."
+    ],
+    [
+     "Qaysi biri sut emizuvchi?",
+     [
+      "Delfin",
+      "Akula",
+      "Toshbaqa"
+     ],
+     0,
+     "Delfin bolasini sut bilan boqadi."
+    ],
+    [
+     "Insulin qaysi bezda ishlab chiqariladi?",
+     [
+      "Oshqozon osti bezi",
+      "Qalqonsimon bez",
+      "Buyrak usti bezi"
+     ],
+     0,
+     "Oshqozon osti bezining endokrin qismida."
+    ],
+    [
+     "Mendelning birinchi qonuni nima deb ataladi?",
+     [
+      "Birinchi avlod duragaylarining bir xilligi",
+      "Belgilarning mustaqil irsiylanishi",
+      "Belgilarning ajralishi"
+     ],
+     0,
+     "F1 duragaylari bir xil bo'ladi."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     3,
+     "Asos",
+     "Asosdan boshlash",
+     "Fan yil davomida 2 marta to'liq takrorlanadi: asosdan mustahkam boshlaysiz."
+    ],
+    [
+     4,
+     6,
+     "O'rta",
+     "Yaxshi asos",
+     "Abituriyent guruhida chuqurlashtirish mumkin."
+    ],
+    [
+     7,
+     8,
+     "Kuchli",
+     "Kuchli daraja",
+     "Abituriyent guruhida sertifikat va OTM sari."
+    ]
+   ]
+  },
+  "rustili": {
+   "savollar": [
+    [
+     "Как тебя ___?",
+     [
+      "зовут",
+      "зовёт",
+      "звать"
+     ],
+     0,
+     "Как тебя зовут?"
+    ],
+    [
+     "Я ___ в школе.",
+     [
+      "учусь",
+      "учишься",
+      "учится"
+     ],
+     0,
+     "Я учусь."
+    ],
+    [
+     "У меня ___ брат.",
+     [
+      "есть",
+      "быть",
+      "будь"
+     ],
+     0,
+     "У меня есть брат."
+    ],
+    [
+     "«Книга» so'zining ko'pligi?",
+     [
+      "книги",
+      "книгы",
+      "книгов"
+     ],
+     0,
+     "Книга — книги."
+    ],
+    [
+     "Мы идём ___ магазин.",
+     [
+      "в",
+      "на",
+      "по"
+     ],
+     0,
+     "Идти в магазин."
+    ],
+    [
+     "Вчера я ___ фильм.",
+     [
+      "смотрю",
+      "смотрел",
+      "буду смотреть"
+     ],
+     1,
+     "O'tgan zamon: смотрел."
+    ],
+    [
+     "Это ___ дом.",
+     [
+      "мой",
+      "моя",
+      "моё"
+     ],
+     0,
+     "Дом — мужской род: мой."
+    ],
+    [
+     "Он говорит ___ русски.",
+     [
+      "по",
+      "на",
+      "в"
+     ],
+     0,
+     "Говорить по-русски."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     3,
+     "Noldan",
+     "Noldan boshlash",
+     "Noldan boshlanadigan guruh sizga mos bo'lishi mumkin."
+    ],
+    [
+     4,
+     6,
+     "Asos",
+     "Asos bor",
+     "So'zlashuvga o'tish uchun mustahkamlash guruhi."
+    ],
+    [
+     7,
+     8,
+     "So'zl.",
+     "So'zlashuv darajasi",
+     "So'zlashuv guruhida erkin gapirishni rivojlantirasiz."
+    ]
+   ]
+  },
+  "turktili": {
+   "savollar": [
+    [
+     "«Merhaba» qanday tarjima qilinadi?",
+     [
+      "Salom",
+      "Xayr",
+      "Rahmat"
+     ],
+     0,
+     "Merhaba — salom."
+    ],
+    [
+     "«Teşekkür ederim» nima degani?",
+     [
+      "Rahmat",
+      "Kechirasiz",
+      "Marhamat"
+     ],
+     0,
+     "Teşekkür ederim — rahmat."
+    ],
+    [
+     "«Ben öğrenci___» (Men o'quvchiman)",
+     [
+      "-yim",
+      "-sin",
+      "-dir"
+     ],
+     0,
+     "Ben öğrenciyim."
+    ],
+    [
+     "«Kitap» so'zining ma'nosi?",
+     [
+      "Kitob",
+      "Daftar",
+      "Qalam"
+     ],
+     0,
+     "Kitap — kitob."
+    ],
+    [
+     "«Nasılsın?» nima degani?",
+     [
+      "Qalaysan?",
+      "Kimsan?",
+      "Qayerdasan?"
+     ],
+     0,
+     "Nasılsın — qalaysan."
+    ],
+    [
+     "«Okul» so'zining ma'nosi?",
+     [
+      "Maktab",
+      "Uy",
+      "Bozor"
+     ],
+     0,
+     "Okul — maktab."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     2,
+     "Noldan",
+     "Noldan boshlash",
+     "Turk tili guruhida asosdan boshlaysiz."
+    ],
+    [
+     3,
+     4,
+     "Asos",
+     "Asos bor",
+     "Guruhda bilimingizni mustahkamlaysiz."
+    ],
+    [
+     5,
+     6,
+     "Yaxshi",
+     "Yaxshi boshlanish",
+     "Aniq darajangizni kirish imtihonida bilasiz."
+    ]
+   ]
+  },
+  "tarix": {
+   "savollar": [
+    [
+     "Amir Temur qaysi yili tug'ilgan?",
+     [
+      "1336",
+      "1405",
+      "1220"
+     ],
+     0,
+     "Amir Temur 1336-yilda tug'ilgan."
+    ],
+    [
+     "O'zbekistonda Mustaqillik kuni qachon nishonlanadi?",
+     [
+      "1-sentabr",
+      "8-dekabr",
+      "21-mart"
+     ],
+     0,
+     "1-sentabr — Mustaqillik kuni."
+    ],
+    [
+     "Registon maydoni qaysi shaharda?",
+     [
+      "Samarqand",
+      "Buxoro",
+      "Xiva"
+     ],
+     0,
+     "Registon — Samarqandda."
+    ],
+    [
+     "Mirzo Ulug'bek kim bo'lgan?",
+     [
+      "Astronom va hukmdor",
+      "Sayyoh",
+      "Me'mor"
+     ],
+     0,
+     "Ulug'bek rasadxonasi bilan mashhur."
+    ],
+    [
+     "Alisher Navoiy qaysi asrda yashagan?",
+     [
+      "XV asr",
+      "XII asr",
+      "XVIII asr"
+     ],
+     0,
+     "1441–1501-yillar: XV asr."
+    ],
+    [
+     "Buyuk ipak yo'li nimani bog'lagan?",
+     [
+      "Sharq va G'arbni",
+      "Shimol va Janubni",
+      "Ikki dengizni"
+     ],
+     0,
+     "Xitoydan O'rta yer dengizigacha savdo yo'li."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     2,
+     "Asos",
+     "Asosdan boshlash",
+     "Tarix kursida asosdan mustahkam boshlaysiz."
+    ],
+    [
+     3,
+     4,
+     "O'rta",
+     "Yaxshi asos",
+     "Abituriyent tayyorlovi sizga mos bo'lishi mumkin."
+    ],
+    [
+     5,
+     6,
+     "Kuchli",
+     "Kuchli daraja",
+     "Abituriyent guruhida chuqurlashtirasiz."
+    ]
+   ]
+  },
+  "kimyo": {
+   "savollar": [
+    [
+     "Suvning kimyoviy formulasi qaysi?",
+     [
+      "CO₂",
+      "H₂O",
+      "H₂O₂"
+     ],
+     1,
+     "Suv molekulasi 2 ta vodorod va 1 ta kislorod atomidan iborat: H₂O."
+    ],
+    [
+     "Osh tuzining kimyoviy formulasi qaysi?",
+     [
+      "NaCl",
+      "KCl",
+      "NaOH"
+     ],
+     0,
+     "Osh tuzi — natriy xlorid: NaCl."
+    ],
+    [
+     "Kimyoviy elementlar davriy jadvalini kim yaratgan?",
+     [
+      "J. Dalton",
+      "A. Lavuaze",
+      "D. I. Mendeleyev"
+     ],
+     2,
+     "Davriy qonunni 1869-yilda D. I. Mendeleyev kashf etgan."
+    ],
+    [
+     "Kislorodning tartib raqami nechaga teng?",
+     [
+      "8",
+      "16",
+      "6"
+     ],
+     0,
+     "Kislorod — 8-element: yadrosida 8 ta proton bor."
+    ],
+    [
+     "pH = 7 bo'lgan eritma qanday muhitga ega?",
+     [
+      "Kislotali",
+      "Neytral",
+      "Ishqoriy"
+     ],
+     1,
+     "pH 7 — neytral muhit; 7 dan kichik — kislotali, 7 dan katta — ishqoriy."
+    ],
+    [
+     "1 mol moddada nechta zarracha bor?",
+     [
+      "6,02 · 10²²",
+      "3,01 · 10²³",
+      "6,02 · 10²³"
+     ],
+     2,
+     "Avogadro doimiysi: 6,02 · 10²³."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     2,
+     "Asos",
+     "Asosdan boshlash",
+     "Kimyo kursida asosdan mustahkam boshlaysiz."
+    ],
+    [
+     3,
+     4,
+     "O'rta",
+     "Yaxshi asos",
+     "Abituriyent tayyorlovi sizga mos bo'lishi mumkin."
+    ],
+    [
+     5,
+     6,
+     "Kuchli",
+     "Kuchli daraja",
+     "Abituriyent guruhida chuqurlashtirasiz."
+    ]
+   ]
+  },
+  "huquq": {
+   "savollar": [
+    [
+     "O'zbekistonda Konstitutsiya kuni qachon nishonlanadi?",
+     [
+      "1-sentabr",
+      "8-dekabr",
+      "9-may"
+     ],
+     1,
+     "1992-yil 8-dekabrda O'zbekiston Respublikasining birinchi Konstitutsiyasi qabul qilingan."
+    ],
+    [
+     "Davlat hokimiyati qaysi tarmoqlarga bo'linadi?",
+     [
+      "Qonun chiqaruvchi, ijro etuvchi va sud",
+      "Prezident, hokim va mahalla",
+      "Oliy Majlis va Senat"
+     ],
+     0,
+     "Hokimiyatlar bo'linishi prinsipi: qonun chiqaruvchi, ijro etuvchi va sud hokimiyati."
+    ],
+    [
+     "Oliy Majlis qanday palatalardan iborat?",
+     [
+      "Vazirlar Mahkamasi va Senat",
+      "Faqat Qonunchilik palatasi",
+      "Qonunchilik palatasi va Senat"
+     ],
+     2,
+     "Oliy Majlis ikki palatali: Qonunchilik palatasi va Senat."
+    ],
+    [
+     "O'zbekistonda fuqaro necha yoshdan saylovda ovoz berish huquqiga ega?",
+     [
+      "16",
+      "18",
+      "21"
+     ],
+     1,
+     "18 yoshga to'lgan fuqarolar saylash huquqiga ega."
+    ],
+    [
+     "O'zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+     [
+      "7 yil",
+      "5 yil",
+      "4 yil"
+     ],
+     0,
+     "2023-yilda qabul qilingan Konstitutsiyaga ko'ra, Prezident 7 yil muddatga saylanadi."
+    ],
+    [
+     "Fuqaroning to'liq muomala layoqati necha yoshdan vujudga keladi?",
+     [
+      "14",
+      "16",
+      "18"
+     ],
+     2,
+     "Fuqarolik kodeksiga ko'ra, voyaga yetgach — 18 yoshdan."
+    ]
+   ],
+   "natija": [
+    [
+     0,
+     2,
+     "Asos",
+     "Asosdan boshlash",
+     "Huquq kursida asosdan mustahkam boshlaysiz."
+    ],
+    [
+     3,
+     4,
+     "O'rta",
+     "Yaxshi asos",
+     "Abituriyent tayyorlovi sizga mos bo'lishi mumkin."
+    ],
+    [
+     5,
+     6,
+     "Kuchli",
+     "Kuchli daraja",
+     "Abituriyent guruhida chuqurlashtirasiz."
+    ]
+   ]
+  }
+ },
+ "savollar": [
+  [
+   "Necha yoshdan qabul qilasiz?",
+   "7 yoshdan kattalargacha. Bolalar uchun Kids English va Kids Matematika guruhlari bor."
+  ],
+  [
+   "Birinchi dars pullikmi?",
+   "Yo'q, birinchi dars bepul va majburiyatsiz: kelib, ustozning dars uslubi sizga mos kelish-kelmasligini o'zingiz ko'rasiz. Ma'qul kelsa, to'lov ikkinchi darsdan boshlanadi."
+  ],
+  [
+   "Darajamni qanday bilaman?",
+   "Har bir fan sahifasida qisqa daraja testi bor: taxminiy darajangizni o'sha yerda bilasiz. Aniq darajani markazdagi kirish imtihoni aniqlaydi va sizni mos guruhga joylaydi."
+  ],
+  [
+   "Darslar haftasiga necha marta?",
+   "Haftasiga 6 kun: 3 kun asosiy dars (1,5 soatdan), yana 3 kun yordamchi ustoz bilan qo'shimcha shug'ullanasiz."
+  ],
+  [
+   "Kitoblar pullikmi?",
+   "Yo'q, barcha darsliklar va qo'shimcha qo'llanmalar bepul beriladi."
+  ],
+  [
+   "Ishlayman, vaqtim kam. Menga mos guruh bormi?",
+   "Ha, kechki va dam olish kuni guruhlari ham bor."
+  ],
+  [
+   "Ustoz yoki guruh yoqmasa-chi?",
+   "Boshqa ustoz yoki boshqa guruhda sinov darsi taklif qilinadi."
+  ],
+  [
+   "Narxi qancha, to'lov qanday qilinadi?",
+   "Narx kursga qarab farq qiladi: aniq ma'lumot uchun +998935512700 raqamiga qo'ng'iroq qiling. To'lovni naqd yoki karta orqali, ofisda yoki onlayn qilasiz."
+  ],
+  [
+   "Qayerda joylashgansiz?",
+   "Toshkent shahri, Uchtepa tumani, 22-mavze, 20A-uy. Mo'ljal: Uchtepa tumani prokuraturasi, 238-maktab. Har kuni 8:00 dan 22:00 gacha ochiqmiz."
+  ]
+ ],
+ "nega": [
+  [
+   "👥 Har guruhda 2 ta ustoz",
+   "Asosiy ustoz dars o'tadi, yordamchi ustoz (Academic Support) har o'quvchi bilan alohida ishlaydi."
+  ],
+  [
+   "📅 Haftasiga 6 kun",
+   "3 kun asosiy dars (1,5 soatdan), yana 3 kun yordamchi ustoz bilan mashg'ulot."
+  ],
+  [
+   "📚 Darsliklar bepul",
+   "Barcha kitob va qo'shimcha qo'llanmalarni markaz beradi: sotib olish shart emas."
+  ],
+  [
+   "🏆 Har oy nazorat testi",
+   "1–3-o'rin egalari Direktor stipendiyasini oladi: natija har oy ko'rinib turadi."
+  ],
+  [
+   "🎬 Yakshanba — klublar kuni",
+   "Qo'shimcha darslar, Speaking club, Movie club va debatlar."
+  ],
+  [
+   "💻 Co-Working va IELTS zona",
+   "Har kuni 8:00 dan 22:00 gacha bepul foydalanasiz. Kechki va dam olish kuni guruhlari ham bor."
+  ]
+ ],
+ "qadam": [
+  [
+   "1️⃣ Yoziling",
+   "Onlayn ariza qoldiring yoki +998935512700 raqamiga qo'ng'iroq qiling."
+  ],
+  [
+   "2️⃣ Darajangizni bilib oling",
+   "Kirish imtihoni sizni darajangizga mos guruhga joylaydi."
+  ],
+  [
+   "3️⃣ Birinchi darsga keling",
+   "Bepul va majburiyatsiz. O'zingiz bilan faqat daftar va ruchka oling."
+  ]
+ ],
+ "qadam_izoh": "Dars ma'qul kelsa, to'lov ikkinchi darsdan boshlanadi: naqd yoki karta orqali, ofisda yoki onlayn. Ustoz yoki guruh mos kelmasa, boshqasida sinab ko'rasiz.",
+ "tarix": {
+  "lead": "Mirzo Ulug'bekdek ma'rifatparvar siymolar va jadid bobolarimiz yo'lini davom ettirayotgan jamoa. Uchtepa Academy 2022-yildan beri shu tarmoqning bir qismi.",
+  "raqam": [
+   "📅 2013-yildan buyon",
+   "🏫 63+ filial",
+   "👨‍🎓 36 000+ o'quvchi"
+  ],
+  "yil": [
+   [
+    "2013",
+    "Yakka repetitorlikdan boshlandi",
+    "Asoschi dastlab ijaradagi uyining bir xonasida dars bergan."
+   ],
+   [
+    "2014",
+    "Birinchi filial ochildi",
+    "14-avgust, Toshkent, Uchtepa tumani: bitta xonada ikki ustoz."
+   ],
+   [
+    "Bugun",
+    "Ta'lim loyihasiga aylandi",
+    "O'quv markazi, xususiy maktab, bog'cha, texnikum, nashriyot va onlayn platforma."
+   ]
+  ],
+  "maqsad": "Maqsadimiz: O'zbekiston ta'limini dunyoda birinchi o'ringa olib chiqish!"
+ },
+ "prezident": "Uchtepa Academy 2022-yildan beri faoliyat yuritadi. Filial Prezidentimiz Sh. M. Mirziyoyev tashabbuslari bilan hamkorlikda ochilgan. Prezidentimiz filialimizga tashrif buyurib, darslar, ustozlar va o'quvchilarimiz bilan tanishgan.",
+ "natija": {
+  "tarmoq": "Registon o'quvchilari 4 oyda olgan milliy va xalqaro sertifikatlar. — 21 789 ta (4 oyda)",
+  "oylik": "Har oylik nazorat testida 1–3-o'rin egalariga Direktor stipendiyasi."
+ },
+ "ariza": "https://registan.edutizim.uz/order/entry/?survey=s33"
+}

@@ -192,8 +192,8 @@ async function wrapClosed(env) {
 // ---------- YORDAMCHI: menyu, savol-javob, darsga yozilish (2-dekabr) ----------
 // KV: kb (bot/kb.json), groups (bot/groups.json), lead:<ts>, fq:<admin_msg_id> -> uid
 const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", courses: "📚 Kurslar",
-  groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish", cert: "🎓 Sertifikat olish", invite: "🎁 Do'st taklif qil — sovg'a yut" };
-const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.cert }], [{ text: BTN.enroll }, { text: BTN.courses }], [{ text: BTN.groups }, { text: BTN.addr }], [{ text: BTN.invite }], [{ text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
+  groups: "🕒 Guruhlar va vaqtlar", addr: "📍 Manzil va aloqa", ask: "❓ Savol berish", cert: "🎓 Sertifikat olish", invite: "🎁 Do'st taklif qil — sovg'a yut", about: "ℹ️ Biz haqimizda", level: "📊 Darajamni bilish" };
+const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.cert }], [{ text: BTN.enroll }, { text: BTN.courses }], [{ text: BTN.level }, { text: BTN.about }], [{ text: BTN.groups }, { text: BTN.addr }], [{ text: BTN.invite }], [{ text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
 // Lokatsiya (Google Maps: Uchtepa Academy)
 const LOC = { latitude: 41.2892999, longitude: 69.1696822, title: "Registon — Uchtepa Academy",
   address: "Manzil: Uchtepa tumani, 22-mavze, 20A-uy.\nMo'ljal: Uchtepa Prokuraturasi, 238-maktab yaqinida" };
@@ -278,7 +278,9 @@ async function helpdesk(env, m) {
   if (text === BTN.test) return false; // test oqimi
   if (text === BTN.enroll) { await startEnroll(env, uid, chat); return true; }
   if (text === BTN.groups) { await menu(env, chat, await groupsText(env)); return true; }
-  if (text === BTN.courses) { const kb = await getJ(env, "kb"); const c = kb.items.find(i => i.id === "kurslar"), n = kb.items.find(i => i.id === "narx"); await menu(env, chat, c.answer + "\n\n" + n.answer); return true; }
+  if (text === BTN.courses) { await coursesMenu(env, chat); return true; }
+  if (text === BTN.about) { await aboutView(env, chat, null, ""); return true; }
+  if (text === BTN.level) { await levelMenu(env, chat, null); return true; }
   if (text === BTN.addr) { const kb = await getJ(env, "kb"); await sendLoc(env, chat); await menu(env, chat, ["manzil", "ishvaqti", "aloqa"].map(id => kb.items.find(i => i.id === id).answer).join("\n\n")); return true; }
   if (text === BTN.invite || /taklif|reyting|do'st/.test(norm(text)) && norm(text).split(" ").length < 4) { await inviteFlow(env, m.from, chat); return true; }
   if (text === BTN.cert || /sertifikat|baraban|sovg'a|sovga|приз|сертификат/.test(norm(text))) { await certFlow(env, m.from, chat); return true; }
@@ -341,6 +343,94 @@ async function antispam(env, m) {
   }
   const why = [spam && "spam/firibgarlik so'zlari", hasLink && "havola", fwd && "boshqa joydan forward"].filter(Boolean).join(", ");
   for (const a of admins(env)) await send(env, a, `🛡 <b>Izohlarda himoya</b>\n\n${action}\n👤 ${who}\n🔎 Sabab: ${why}\n\n📝 ${esc(text.trim().slice(0, 300))}`);
+}
+
+// ---------- SAYT BO'LIMLARI (3-dekabr) ----------
+// KV "site" = bot/site.json (registanlc-academy-branch.netlify.app dan, egasi tuzatishlari bilan). Inline tugmalar faqat shaxsiy chatda.
+const B = (text, data) => ({ text, callback_data: data });
+const rows2 = (a) => a.reduce((r, x, i) => (i % 2 ? r[r.length - 1].push(x) : r.push([x]), r), []);
+const ENR = [B("✍️ Bepul darsga yozilish", "enr")];
+async function coursesMenu(env, chat, msgId) {
+  const S = await getJ(env, "site");
+  return show(env, chat, msgId, "📚 <b>KURSLARIMIZ</b>\n\nHar guruhda 2 ta ustoz · haftasiga 6 kun · darsliklar bepul · birinchi dars BEPUL 🎁\n\nFanni tanlang 👇",
+    rows2(S.fanlar.map(f => B(f.nom, `k:${f.id}`))).concat([ENR]));
+}
+function teacherCard(t) {
+  return `👤 <b>${esc(t.ism)}</b>\n${esc(t.rol || "")}${t.tajriba ? ` · ${esc(t.tajriba)} yil tajriba` : ""}${t.belgi?.length ? "\n🏅 " + t.belgi.map(esc).join(" · ") : ""}`;
+}
+async function courseView(env, chat, msgId, id, part) {
+  const S = await getJ(env, "site"), f = S.fanlar.find(x => x.id === id); if (!f) return coursesMenu(env, chat, msgId);
+  let t = `${f.nom.split(" ")[0]} <b>${esc(f.nom.split(" ").slice(1).join(" ").toUpperCase())}</b>\n\n`;
+  if (!part) {
+    if (f.qisqa) t += `${esc(f.qisqa)}\n\n`;
+    t += f.asos.map(a => `✅ ${esc(a)}`).join("\n") + (f.chips.length ? `\n\n🏷 ${f.chips.map(esc).join(" · ")}` : "") + "\n\n🎁 <b>Birinchi dars — bepul!</b>";
+  } else if (part === "k") {
+    const k = f.kurs; t += `${esc(k.lead)}\n\n<b>👥 Kimlar uchun:</b>\n` + k.kimlar.map(([a, b]) => `▫️ <b>${esc(a)}</b> — ${esc(b)}`).join("\n");
+    if (k.bosqich) t += `\n\n<b>📈 Bosqichlar</b> (${esc(k.bosqichIzoh || "")}):\n` + k.bosqich.map(([a, b]) => `• ${esc(a)} — ${esc(b)}`).join("\n");
+    t += "\n\n<b>📌 O'qish tizimi:</b>\n" + k.band.map(b => `✔️ ${esc(b)}`).join("\n");
+  } else if (part === "d") {
+    t += `📚 ${esc(f.darslik.lead)}` + (f.darslik.kitob?.length ? "\n\n" + f.darslik.kitob.map(b => `📗 ${esc(b)}`).join("\n") : "");
+  } else if (part === "u") {
+    t += "👩‍🏫 <b>Ustozlarimiz</b>\n\n" + f.ustoz.map(u => S.ustozlar[u]).filter(Boolean).map(teacherCard).join("\n\n");
+  } else if (part === "s") {
+    t += "❓ <b>Ko'p beriladigan savollar</b>\n\n" + f.savol.map(([q, a]) => `<b>— ${esc(q)}</b>\n${esc(a)}`).join("\n\n");
+  }
+  const kb = [];
+  const parts = [f.kurs && B("📖 Kurs haqida", `k:${id}:k`), f.darslik && B("📚 Darsliklar", `k:${id}:d`), f.ustoz?.length && B("👩‍🏫 Ustozlar", `k:${id}:u`), f.savol?.length && B("❓ Savollar", `k:${id}:s`)].filter(Boolean)
+    .filter(b => b.callback_data !== `k:${id}:${part}`);
+  if (part) parts.unshift(B("🏠 Umumiy", `k:${id}`));
+  kb.push(...rows2(parts));
+  if (f.test) kb.push([B("📊 Darajamni bilish (test)", `lt:${id}:s`)]);
+  kb.push(ENR, [B("⬅️ Barcha kurslar", "k:")]);
+  return show(env, chat, msgId, t, kb);
+}
+const ABOUT = [["nega", "⭐ Nega Registon?"], ["tarix", "🏛 Biz haqimizda"], ["prez", "🇺🇿 Prezident tashrifi"], ["natija", "🏆 Natijalar"],
+  ["ustoz", "👩‍🏫 Ustozlar"], ["qadam", "🚀 Qanday boshlash?"], ["faq", "❓ Savol-javob"], ["aloqa", "📍 Manzil va aloqa"]];
+async function aboutView(env, chat, msgId, sec) {
+  const S = await getJ(env, "site"); let t;
+  if (!sec) t = "🧡 <b>REGISTON — UCHTEPA ACADEMY</b>\n\n" + S.tarix.raqam.join(" · ") + "\n\n" + esc(S.tarix.maqsad) + "\n\nBo'limni tanlang 👇";
+  else if (sec === "nega") t = "⭐ <b>NEGA REGISTONNI TANLASHADI?</b>\n\n" + S.nega.map(([a, b]) => `<b>${esc(a)}</b>\n${esc(b)}`).join("\n\n");
+  else if (sec === "tarix") t = "🏛 <b>BIZ HAQIMIZDA</b>\n\n" + esc(S.tarix.lead) + "\n\n" + S.tarix.raqam.join("\n") + "\n\n" + S.tarix.yil.map(([y, a, b]) => `📍 <b>${y} — ${esc(a)}</b>\n${esc(b)}`).join("\n\n") + "\n\n🎯 <b>" + esc(S.tarix.maqsad) + "</b>";
+  else if (sec === "prez") t = "🇺🇿 <b>PREZIDENTIMIZ FILIALIMIZDA</b>\n\n" + esc(S.prezident);
+  else if (sec === "natija") t = "🏆 <b>NATIJALARIMIZ</b>\n\n📜 " + esc(S.natija.tarmoq) + "\n\n🥇 " + esc(S.natija.oylik) + "\n\n📝 Har hafta kanalimizda bepul testlar: TOP-3 ga sertifikat, sovg'a va BEPUL DARS!";
+  else if (sec === "ustoz") t = "👩‍🏫 <b>USTOZLARIMIZ</b>\n\nHar guruhda 2 ta ustoz: asosiy va yordamchi ustoz.\n\n" + Object.values(S.ustozlar).map(teacherCard).join("\n\n");
+  else if (sec === "qadam") t = "🚀 <b>BIRINCHI DARSGACHA 3 QADAM</b>\n\n" + S.qadam.map(([a, b]) => `<b>${esc(a)}</b>\n${esc(b)}`).join("\n\n") + "\n\n💳 " + esc(S.qadam_izoh);
+  else if (sec === "faq") t = "❓ <b>KO'P BERILADIGAN SAVOLLAR</b>\n\n" + S.savollar.map(([q, a]) => `<b>— ${esc(q)}</b>\n${esc(a)}`).join("\n\n");
+  else if (sec === "aloqa") { await sendLoc(env, chat); t = "📍 <b>Registon — Uchtepa Academy</b>\nManzil: Uchtepa tumani, 22-mavze, 20A-uy.\nMo'ljal: Uchtepa Prokuraturasi, 238-maktab yaqinida\n\n🕗 Har kuni 8:00 dan 22:00 gacha\n📞 +998935512700\n✈️ @UchtepaAcademyManager"; msgId = null; }
+  const kb = rows2(ABOUT.filter(([k]) => k !== sec).map(([k, n]) => B(n, `i:${k}`)));
+  if (sec) kb.push([B("🏠 Bosh sahifa", "i:")]);
+  kb.push([B("📚 Kurslar", "k:")], ENR);
+  return show(env, chat, msgId, t, kb);
+}
+// Daraja testi (saytdagi bilan bir xil savollar). KV lt:<uid> = {id, i, sc}
+async function levelMenu(env, chat, msgId) {
+  const S = await getJ(env, "site");
+  return show(env, chat, msgId, "📊 <b>DARAJANGIZNI BILIB OLING</b>\n\nQisqa test — bir necha daqiqa. Natijada taxminiy darajangiz va sizga mos guruh chiqadi. Aniq darajani markazdagi bepul kirish imtihoni ko'rsatadi.\n\nFanni tanlang 👇",
+    rows2(S.fanlar.filter(f => f.test).map(f => B(f.nom, `lt:${f.id}:s`))));
+}
+async function levelStep(env, cb, data) {
+  const [, id, a, b] = data.split(":"), uid = cb.from.id, chat = cb.message.chat.id, mid = cb.message.message_id;
+  const S = await getJ(env, "site"), T = S.testlar[id], f = S.fanlar.find(x => x.id === id);
+  if (!T) return levelMenu(env, chat, mid);
+  let st = await getJ(env, `lt:${uid}`), note = "";
+  if (a === "s" || !st || st.id !== id) st = { id, i: 0, sc: 0 };
+  else {
+    const i = Number(a), k = Number(b); if (i !== st.i) return;                    // eski tugma
+    const q = T.savollar[i], ok = q[2] === k; if (ok) st.sc++;
+    note = (ok ? "✅ To'g'ri!" : `❌ To'g'ri javob: <b>${esc(q[1][q[2]])}</b>`) + (q[3] ? ` <i>${esc(q[3])}</i>` : "") + "\n\n";
+    st.i++;
+  }
+  await putJ(env, `lt:${uid}`, st);
+  const n = T.savollar.length;
+  if (st.i < n) {
+    const q = T.savollar[st.i];
+    return show(env, chat, mid, `${note}📊 <b>${esc(f.nom)}</b> · ${st.i + 1}/${n}\n\n<b>${esc(q[0])}</b>`, q[1].map((o, k) => [B(o, `lt:${id}:${st.i}:${k}`)]));
+  }
+  const r = T.natija.find(([lo, hi]) => st.sc >= lo && st.sc <= hi) || T.natija[T.natija.length - 1];
+  await env.KV.delete(`lt:${uid}`);
+  for (const ad of admins(env)) await send(env, ad, `📊 <b>Daraja testi</b>: ${esc(cb.from.first_name || "")}${cb.from.username ? " @" + esc(cb.from.username) : ""} (<code>${uid}</code>)\n${esc(f.nom)}: <b>${esc(r[2])}</b> — ${st.sc}/${n}`);
+  return show(env, chat, mid, `${note}🎉 <b>Test tugadi!</b>\n\n${esc(f.nom)}: <b>${st.sc}/${n}</b>\n\n🏅 Darajangiz: <b>${esc(r[2])} — ${esc(r[3])}</b>\n\n💡 ${esc(r[4])}\n\n🎁 Aniq darajani bilish uchun <b>bepul kirish imtihoni va birinchi bepul darsga</b> yoziling!`,
+    [ENR, [B("📖 Kurs haqida", `k:${id}`), B("🔁 Qayta ishlash", `lt:${id}:s`)]]);
 }
 
 // ---------- IZOHLARGA JAVOB (3-dekabr) ----------
@@ -538,6 +628,15 @@ export default {
           if (data.startsWith("go:")) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id }); await begin(env, cb, data.slice(3)); }
           else if (data.startsWith("cert:")) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id }); await certFlow(env, cb.from, cb.message.chat.id); }
           else if (data.startsWith("spin:")) await spin(env, cb, data.slice(5));
+          else if (data.startsWith("k:") || data.startsWith("i:") || data.startsWith("lt:") || data === "enr") {
+            await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
+            const ch = cb.message.chat.id, mid = cb.message.message_id;
+            if (data === "enr") { await ensureUser(env, cb.from); await startEnroll(env, cb.from.id, ch); }
+            else if (data === "k:") await coursesMenu(env, ch, mid);
+            else if (data.startsWith("k:")) { const [, id, part] = data.split(":"); await courseView(env, ch, mid, id, part || ""); }
+            else if (data.startsWith("i:")) await aboutView(env, ch, mid, data.slice(2));
+            else await levelStep(env, cb, data);
+          }
           else if (data.startsWith("a:")) { const [, id, i, k] = data.split(":"); await onAnswer(env, cb, id, Number(i), Number(k)); }
           else await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
         }

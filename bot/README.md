@@ -25,3 +25,9 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
   Animatsiyalar: KV `wheel:<k>` (bot/wheel/prize_<k>.gif), birinchi yuborilgandan keyin `wheelfid:<k>`.
   Natija `prize:<qid>:<uid>` {prize, code}, adminlarga «🎡 Baraban» xabari. Sovg'a markazdan kod bilan olinadi.
 - Manzil tugmasi / manzil savoli — lokatsiya (sendVenue) ham yuboriladi.
+
+## Sayt bo'limlari (3-dekabr)
+- `bot/site.json` → KV `site`. Manba: registanlc-academy-branch.netlify.app (+ egasi tuzatishlari: Mr Johns IELTS 8.5 / 8 yil / 1200+, Odinaxon — rus tili).
+- Menyu: «📚 Kurslar» (10 fan: umumiy, kurs haqida, darsliklar, ustozlar, savollar), «ℹ️ Biz haqimizda» (nega Registon, tarix, Prezident tashrifi,
+  natijalar, ustozlar, 3 qadam, FAQ, manzil), «📊 Darajamni bilish» (saytdagi daraja testlari; natija adminlarga boradi — lid).
+- Sayt yangilansa: site.json ni qayta yasab KV `site` ga yuklash kifoya (kod o'zgarmaydi).
