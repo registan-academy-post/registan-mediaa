@@ -83,7 +83,7 @@ E'lon: quiz bot/quizzes/<YYYYMMDD>.json (id = bugungi sana) KV `registan-test-kv
 (opens bugun 19:30, closes ertaga 19:30, 15 savol, point 2.5, topics). Yo'q bo'lsa — bot/syllabus va oldingi quizlar uslubida yangi
 15 savol tuzing (javoblarni ikki marta tekshiring, matematikani python bilan), KV ga va repoga qo'ying.
 Rasm: card (pill fan, title "Kunlik<br>test", rows Savollar/Vaqt/Ochiq/Sovrin, foot_left "Test botda", foot_right "Bepul sinov darsi").
-Caption: queue/sent/2026-12-01-1930-test-ingliz.json shakli. Tugma "🚀 Testni boshlash" -> https://t.me/RegistanAcademyYordamchiBot?start=test_<id>
+Caption: queue/sent/2026-12-01-1930-test-ingliz.json shakli, LEKIN tugma o'rniga caption ichida havola: <a href="https://t.me/RegistanAcademyYordamchiBot?start=test_<id>"><b>🚀 TESTNI BOSHLASH</b></a>
 Natija: `python3 kit/design3/results.py <kechagi id> "<Fan>" "<FAN: MAVZU — NATIJALAR>" "Keyingi test: <Kun>, 19:30 — <Fan>" out.jpg cap.json`
 (exit 2 = qatnashchi yo'q -> post chiqarmang). Caption = cap.json + footer.
 results.py ni FAQAT test yopilgandan keyin (19:30 dan keyin) ishga tushiring: u g'oliblar (TOP-3, kamida 5 to'g'ri) sertifikatlarini
