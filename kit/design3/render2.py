@@ -5,6 +5,7 @@ Turlar:
           pill -> kichik qator (sub) -> ulkan sarlavha. {"type":"hero","emoji":"🧊","photo":null,"pill":"..","sub":"..","title":"Break<br>the ice","chips":["..",".."]}
  poster — OQ fon, chapda katta to'q sariq sarlavha, emoji bilan ro'yxat. {"type":"poster","pill":"..","title":"..","items":[["📖","matn"],...],"foot":".."}
  split  — yuqori yarmi to'q sariq + ulkan raqam/so'z, pastki yarmi oq kartochka. {"type":"split","big":"4","bigsub":"qadam","pill":"..","title":"..","rows":[["..",".."]]}
+ puzzle — oq fon, savol, katta rasm (illusion.py yoki chizma), pastda variantlar. {"type":"puzzle","pill":"..","title":"..","img":"path.png","options":["41","47","74"],"sub":"Javobni izohda yozing!"}
  quote  — och sariq fon, katta qo'shtirnoq, iqtibos va muallif. {"type":"quote","pill":"..","text":"..","author":"..","sub":".."}
 Hech qachon begona/AI odam surati ishlatilmaydi; photo faqat egasi bergan real surat (masalan kit/design2/photos/johns_cut.png)."""
 import json, sys, subprocess, pathlib, html as H
@@ -55,6 +56,14 @@ css = f'''
 .split .r{{display:flex;gap:24px;align-items:center;padding:22px 0;border-bottom:3px solid #F3E3D8;font-size:34px}} .split .r:last-child{{border:0}}
 .split .r .n{{width:70px;height:70px;border-radius:50%;background:{O};color:#fff;font-weight:900;font-size:34px;display:grid;place-items:center;flex:none}}
 .split .r b{{font-weight:800;display:block}} .split .r div span{{font-weight:600;color:#7a6a60;font-size:28px;display:block;margin-top:4px}}
+/* puzzle */
+.puzzle{{background:{s.get("bg","#fff")};color:{K}}} .puzzle .brand{{color:{O}}}
+.puzzle .pill{{position:absolute;left:64px;top:170px;background:{O};color:#fff}}
+.puzzle h1{{position:absolute;left:64px;right:64px;top:240px;font-weight:900;font-size:{s.get("title_size",72)}px;line-height:1;letter-spacing:-.02em;text-transform:uppercase}}
+.puzzle .im{{position:absolute;left:115px;top:{s.get("img_top",420)}px;width:850px;height:{s.get("img_h",640)}px;object-fit:cover;border-radius:28px;border:6px solid {K}}}
+.puzzle .ops{{position:absolute;left:64px;right:64px;bottom:140px;display:flex;gap:24px}}
+.puzzle .ops span{{flex:1;text-align:center;border:5px solid {K};border-radius:28px;padding:18px 0;font-weight:900;font-size:52px;background:#fff}}
+.puzzle .s{{position:absolute;left:0;right:0;bottom:0;height:110px;background:{O};color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:36px}}
 /* quote */
 .quote{{background:linear-gradient(160deg,#FFF3C4,#FFD86B);color:{K}}} .quote .brand{{color:{K}}}
 .quote .pill{{position:absolute;left:64px;top:210px;background:{K};color:#fff}}
@@ -76,6 +85,9 @@ elif t == 'poster':
 elif t == 'split':
     rows = ''.join(f'<div class="r"><span class="n">{i+1}</span><div><b>{e(a)}</b><span>{e(b)}</span></div></div>' for i, (a, b) in enumerate(s['rows']))
     body = f'<div class="p split" id="p">{brand()}<div class="big">{e(s["big"])}</div><div class="bigsub">{e(s.get("bigsub",""))}</div><span class="pill">{e(s["pill"])}</span><h1>{s["title"]}</h1><div class="card">{rows}</div></div>'
+elif t == 'puzzle':
+    ops = ''.join(f'<span>{e(o)}</span>' for o in s.get('options', []))
+    body = f'<div class="p puzzle" id="p">{brand()}<span class="pill">{e(s["pill"])}</span><h1>{s["title"]}</h1><img class="im" src="file://{pathlib.Path(s["img"]).resolve()}"><div class="ops">{ops}</div><div class="s">{e(s.get("sub",""))}</div></div>'
 else:
     body = f'<div class="p quote" id="p">{brand()}<span class="pill">{e(s["pill"])}</span><div class="q">“</div><div class="t">{e(s["text"])}</div><div class="a">— {e(s["author"])}</div><div class="s">{e(s.get("sub",""))}</div></div>'
 html = f'<html><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>'

@@ -62,6 +62,16 @@ Fan kun bo'yicha: Dushanba Ingliz, Seshanba Rus, Chorshanba Matematika, Payshanb
 Mavzu: "Natija to'xtadimi?", "Balingiz o'smayaptimi?", imtihon tuzoqlari, uyda mashq usullari. 3–5 aniq, foydali maslahat.
 Rasm: card, pill = fan, title = savol (2 qator), rows = qisqa maslahatlar.
 
+## 17:00 — Izoh uchun savol (egasi, 3-dekabr; har kuni)
+Maqsad: obunachilar IZOHDA javob yozsin. Kreativ, qiziqarli, mantiqiy (namuna: "yashirin raqam" illyuziyasi). Turlar navbat bilan:
+1) Yashirin raqam/so'z: `python3 kit/design3/illusion.py "<raqam>" img.png` -> render2 puzzle (3 variant, bittasi to'g'ri).
+2) Mantiqiy jumboq / topishmoq (javobini python bilan tekshiring). 3) "Qaysi so'z ortiqcha?" (ingliz/rus). 4) Matematik "faqat 1% to'g'ri topadi" misoli.
+5) "Qaysi to'g'ri yozilgan?" (inglizcha imlo). 6) Sezgi savoli: "Siz qaysi birini tanlaysiz?" (A/B).
+Caption oxirida "Javobingizni izohlarda yozing! To'g'ri javob ertangi postda". Ertasi 17:00 caption boshida kechagi TO'G'RI JAVOB:
+"✅ Kechagi javob: ...". Poll qo'yilmaydi (izoh kerak). Ixtiyoriy: tugma yo'q.
+QISH (dekabr–fevral): mavzular qishga bog'lansin (❄️ qor, Yangi yil, qishki so'zlar: snowflake, sledge, frost; ruscha снег, мороз, ёлка),
+09:15 va 15:00 da ham qishki mavzu bo'lsa yaxshi.
+
 ## 19:30 — Test
 Jadval: Seshanba Ingliz e'lon; Chorshanba Ingliz natija; Payshanba Matematika e'lon; Juma Matematika natija;
 Shanba Rus e'lon; Yakshanba Rus natija; Dushanba — yo'q.

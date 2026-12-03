@@ -20,6 +20,8 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
   EduTizim kunlari: [2,4,6] = toq kunlar (Du/Chor/Ju), [3,5,7] = juft kunlar (Se/Pay/Sha).
 - 13:30 Ustoz bilan tanishuv (sayt ma'lumoti + guruhlari vaqti). Seshanba 13:30 o'rniga viktorina (rasm + 3 so'rovnoma).
 - 15:00 Maslahat posti, kunma-kun: ingliz tili, rus tili, matematika (6 kunda har biri 2 marta).
+- 17:00 Izoh uchun savol (egasi, 3-dekabr): illyuziya, jumboq, mantiqiy savol — izohda javob; qish mavzusi (dekabr–fevral). Ertasi kuni javobi.
+- Dizayn har postda almashadi (render2: hero/poster/split/quote/puzzle) — egasi 3-dekabr: hamma post bir xil bo'lmasin.
 - 19:30 Test (25-noyabrdan, egasi tasdiqladi): Seshanba ingliz tili e'lon, Chorshanba ingliz natija+keyingi;
   Payshanba matematika e'lon, Juma matematika natija+keyingi; Shanba rus tili e'lon, Yakshanba rus natija+keyingi. Dushanba 19:30 bo'sh.
   Test e'londan 24 soat ochiq (19:30 -> ertasi 19:30). Natija formati — Farxadskiy namunasi (qatnashchilar soni, TOP-3, sertifikat, bepul sinov darsi).
