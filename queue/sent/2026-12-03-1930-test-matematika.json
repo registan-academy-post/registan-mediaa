@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-03-1930-test-matematika",
+ "not_before": "2026-12-03T19:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-03/1930_test_matematika_elon.jpg",
+    "caption": "🏆🔥 <b>KUNLIK TEST: MATEMATIKA</b> 🔥🏆\n\n📚 <b>Mavzular: Daraja, tenglama, EKUK, kasrlar, o'nli kasrlar, foizlar, ketma-ketlik, uchburchak burchaklari, perimetr va yuza, harakat va yosh masalalari</b>\n\n📝 <b>15 ta savol · Har biri 2.5 ball</b>\n\n⏱ <b>Vaqt: 15 daqiqa</b>\n\n📅 <b>Test 04.12 soat 19:30 gacha ochiq</b>\n\n🥇🥈🥉 <b>TOP-3 ga: Registon sertifikati, 🎁 BEPUL DARS va 🎡 sovg'a barabani!</b>\n\n🧠 <b>Bu safar savollar qiyinroq — o'zingizni sinab ko'ring!</b>\n\n👉 <a href=\"https://t.me/RegistanAcademyYordamchiBot?start=test_20261203\"><b>🚀 TESTNI BOSHLASH</b></a>\n\n💬 <b>Necha ball olganingizni izohda yozing!</b>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3847,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796308327,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwdrEX1nSo2PYJThfbZIQa2xSgu5FwACLBFrG7uQjFBkd4zHHnLLfAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADLBFrG7uQjFB4",
+      "file_size": 1519,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwdrEX1nSo2PYJThfbZIQa2xSgu5FwACLBFrG7uQjFBkd4zHHnLLfAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADLBFrG7uQjFBy",
+      "file_size": 17532,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwdrEX1nSo2PYJThfbZIQa2xSgu5FwACLBFrG7uQjFBkd4zHHnLLfAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADLBFrG7uQjFB9",
+      "file_size": 59835,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwdrEX1nSo2PYJThfbZIQa2xSgu5FwACLBFrG7uQjFBkd4zHHnLLfAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADLBFrG7uQjFB-",
+      "file_size": 106204,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwdrEX1nSo2PYJThfbZIQa2xSgu5FwACLBFrG7uQjFBkd4zHHnLLfAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADLBFrG7uQjFB8",
+      "file_size": 243423,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 KUNLIK TEST: MATEMATIKA 🔥🏆\n\n📚 Mavzular: Daraja, tenglama, EKUK, kasrlar, o'nli kasrlar, foizlar, ketma-ketlik, uchburchak burchaklari, perimetr va yuza, harakat va yosh masalalari\n\n📝 15 ta savol · Har biri 2.5 ball\n\n⏱ Vaqt: 15 daqiqa\n\n📅 Test 04.12 soat 19:30 gacha ochiq\n\n🥇🥈🥉 TOP-3 ga: Registon sertifikati, 🎁 BEPUL DARS va 🎡 sovg'a barabani!\n\n🧠 Bu safar savollar qiyinroq — o'zingizni sinab ko'ring!\n\n👉 🚀 TESTNI BOSHLASH\n\n💬 Necha ball olganingizni izohda yozing!\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 23,
+      "type": "bold"
+     },
+     {
+      "offset": 38,
+      "length": 149,
+      "type": "bold"
+     },
+     {
+      "offset": 192,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 227,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 247,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 289,
+      "length": 68,
+      "type": "bold"
+     },
+     {
+      "offset": 362,
+      "length": 54,
+      "type": "bold"
+     },
+     {
+      "offset": 421,
+      "length": 18,
+      "type": "text_link",
+      "url": "https://t.me/RegistanAcademyYordamchiBot?start=test_20261203"
+     },
+     {
+      "offset": 421,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 444,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 487,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 487,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 505,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 546,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 546,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 562,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 562,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 579,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 579,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T14:32:07.291047+00:00"
+}
