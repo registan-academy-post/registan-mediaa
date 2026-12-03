@@ -21,8 +21,11 @@ async function tg(env, method, body) {
   const r = await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${method}`, {
     method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
   });
-  return r.json();
+  const j = await r.json();
+  if (!j.ok && method !== "setMessageReaction") DBG.push(`${method}: ${j.description}`);
+  return j;
 }
+let DBG = [];
 const send = (env, chat_id, text, extra = {}) => tg(env, "sendMessage", { chat_id, text, parse_mode: "HTML", disable_web_page_preview: true, ...extra });
 const getJ = async (env, k) => { const v = await env.KV.get(k); return v ? JSON.parse(v) : null; };
 const putJ = (env, k, v, opt) => env.KV.put(k, JSON.stringify(v), opt);
@@ -525,7 +528,8 @@ export default {
     const url = new URL(req.url);
     if (url.pathname === "/tg" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
-      const u = await req.json();
+      const u = await req.json(); DBG = [];
+      const mm = u.message; const sum = mm ? `${mm.chat.type} ${mm.chat.id} rep=${!!mm.reply_to_message} sc=${!!mm.sender_chat} ${(mm.text || mm.caption || "[media]").slice(0, 40)}` : Object.keys(u).join(",");
       try {
         if (u.message) await onMessage(env, u.message);
         else if (u.chat_member) await onChatMember(env, u.chat_member);
@@ -537,8 +541,13 @@ export default {
           else if (data.startsWith("a:")) { const [, id, i, k] = data.split(":"); await onAnswer(env, cb, id, Number(i), Number(k)); }
           else await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
         }
-      } catch (e) { console.log("error", e.stack || e); }
+      } catch (e) { console.log("error", e.stack || e); DBG.push("EXC " + String(e.stack || e).slice(0, 300)); }
+      try { const l = (await getJ(env, "dbg")) || []; l.unshift({ t: new Date().toISOString().slice(11, 19), u: sum, e: DBG }); await env.KV.put("dbg", JSON.stringify(l.slice(0, 40)), { expirationTtl: 3 * 86400 }); } catch {}
       return new Response("ok");
+    }
+    if (url.pathname === "/dbg") {
+      if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
+      return new Response(JSON.stringify(await getJ(env, "dbg"), null, 1), { headers: { "content-type": "application/json; charset=utf-8" } });
     }
     if (url.pathname === "/diag") { // kanal va izohlar guruhi holati (faqat kalit bilan)
       if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
