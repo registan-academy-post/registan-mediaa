@@ -4,6 +4,7 @@ Avval CLAUDE.md ni to'liq o'qing. Bu fayl har bir vaqt uchun aniq ish tartibi. B
 
 ## Umumiy qoidalar (hamma postlar)
 - TELEFON RAQAM probelsiz yoziladi: +998935512700 (egasi, 3-dekabr). Matnda ham, rasmda ham.
+- GitHub cron (*/30) ISHLAMAYAPTI (3-dekabr): har bir pending post uchun vaqtida send_later (HH:01) qo'yib, gh api ... /dispatches orqali chiqaring.
 - Rasm: `python3 kit/design3/render.py spec.json out.jpg` (suratsiz uslub; spec turlari render.py boshida).
   Ustoz SURATLARI ishlatilmaydi (egasi yangilarini yuboradi). Istisno: Mr Johns (kit/design2/photos/johns_cut.png).
   Begona/AI/boshqa filial suratlari TAQIQLANGAN.
