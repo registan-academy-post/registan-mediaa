@@ -193,7 +193,7 @@ const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", cours
 const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.cert }], [{ text: BTN.enroll }, { text: BTN.courses }], [{ text: BTN.groups }, { text: BTN.addr }], [{ text: BTN.invite }], [{ text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
 // Lokatsiya (Google Maps: Uchtepa Academy)
 const LOC = { latitude: 41.2892999, longitude: 69.1696822, title: "Registon — Uchtepa Academy",
-  address: "Uchtepa tumani, 22-mavze, 20A-uy. Mo'ljal: Uchtepa prokuraturasi, 238-maktab" };
+  address: "Manzil: Uchtepa tumani, 22-mavze, 20A-uy. Mo'ljal: Uchtepa Prokuraturasi, 238-maktab yaqinida" };
 const sendLoc = (env, chat) => tg(env, "sendVenue", { chat_id: chat, ...LOC });
 const FANLAR = ["🇬🇧 Ingliz tili", "➗ Matematika", "🇷🇺 Rus tili", "🧒 Bolalar uchun (Kids)"];
 const norm = (t) => String(t || "").toLowerCase().replace(/[ʻʼ‘’`´]/g, "'").replace(/\s+/g, " ").trim();
