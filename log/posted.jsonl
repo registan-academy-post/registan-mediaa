@@ -102,3 +102,4 @@
 {"date": "2026-12-02", "slot": "15:00", "kind": "maslahat", "fan": "matematika", "topic": "masala yechish 4 qadami (kechikib 15:15 da)", "message_id": 3838}
 {"date": "2026-12-02", "slot": "09:15/12:00/13:30", "kind": "skipped", "topic": "chiqmadi: avtomatik sessiyalarda push huquqi yo'q (403) va 13:30 usage limit; vazifalar shu sessiyaga ko'chirildi"}
 {"date": "2026-12-02", "slot": "19:30", "kind": "test-natija", "topic": "Ingliz tili 20261201: 5 qatnashchi, TOP-3 sertifikat KV ga", "message_id": 3841}
+{"date": "2026-12-03", "slot": "09:15", "kind": "kun-iborasi", "fan": "ingliz", "topic": "idiom: break the ice", "message_id": 3842}
