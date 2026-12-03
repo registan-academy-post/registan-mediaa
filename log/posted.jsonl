@@ -104,3 +104,4 @@
 {"date": "2026-12-02", "slot": "19:30", "kind": "test-natija", "topic": "Ingliz tili 20261201: 5 qatnashchi, TOP-3 sertifikat KV ga", "message_id": 3841}
 {"date": "2026-12-03", "slot": "09:15", "kind": "kun-iborasi", "fan": "ingliz", "topic": "idiom: break the ice", "message_id": 3842}
 {"date":"2026-12-03","slot":"12:00","type":"qabul","file":"render2 hero: Mr Johns Beginner toq 10:00","message_id":3843,"note":"cron kechikdi, 12:10 da dispatch"}
+{"date":"2026-12-03","slot":"13:30","type":"ustoz","design":"split","topic":"Mirzohid Orziboyev, matematika, juft 14:30/16:00/18:00","message_id":3844,"note":"cron chiqarmadi, 13:32 da dispatch"}
