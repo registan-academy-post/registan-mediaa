@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-03-unbutton-3770",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3770,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3770,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1794131702,
+    "edit_date": 1796279355,
+    "text": "Elementary guruhlar, bugun oila mavzusi: my, their va 's.\n5 ta savol, bittasi o'tgan darslardan. Avval o'zingiz o'ylab ko'ring, keyin izohini o'qing 😉"
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:29:15.978164+00:00"
+}

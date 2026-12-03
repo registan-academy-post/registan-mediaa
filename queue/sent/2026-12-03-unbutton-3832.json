@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-03-unbutton-3832",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3832,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3832,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1795617040,
+    "edit_date": 1796279496,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvhrEQzCXnMVBg_wQpokkSw9wwOjDQACeRFrGxJHPVCcOn3msPPAeQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADeRFrGxJHPVB4",
+      "file_size": 1574,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvhrEQzCXnMVBg_wQpokkSw9wwOjDQACeRFrGxJHPVCcOn3msPPAeQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADeRFrGxJHPVBy",
+      "file_size": 17326,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvhrEQzCXnMVBg_wQpokkSw9wwOjDQACeRFrGxJHPVCcOn3msPPAeQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADeRFrGxJHPVB9",
+      "file_size": 56774,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvhrEQzCXnMVBg_wQpokkSw9wwOjDQACeRFrGxJHPVCcOn3msPPAeQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADeRFrGxJHPVB-",
+      "file_size": 105471,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvhrEQzCXnMVBg_wQpokkSw9wwOjDQACeRFrGxJHPVCcOn3msPPAeQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADeRFrGxJHPVB8",
+      "file_size": 237030,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 RUS TILI: KUNDALIK SO‘ZLAR — NATIJALAR 🔥🏆\n\n👥 Qatnashdi: 3 nafar\n\n🥇 Dilrabo — 37.5 ball (1:22)\n🥈 Manzuraxon — 37.5 ball (3:07)\n🥉 Yuldashev M. — 30 ball (1:14)\n\n🎓 G‘oliblarga Registon sertifikati va bepul sinov darsi botda yuboriladi!\n\n📅 Keyingi test: Payshanba, 19:30 — Matematika\n\n🙏 Barchaga rahmat! Har bir qatnashchiga xatolar tahlili botda yuborildi 📚\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 53,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 76,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 106,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 139,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 173,
+      "length": 71,
+      "type": "bold"
+     },
+     {
+      "offset": 249,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 297,
+      "length": 69,
+      "type": "bold"
+     },
+     {
+      "offset": 374,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 396,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 437,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 437,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 453,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 453,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 470,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 470,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:31:37.001850+00:00"
+}

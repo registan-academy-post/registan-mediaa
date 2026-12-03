@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-03-unbutton-3756",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3756,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3756,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1793976860,
+    "edit_date": 1796279315,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDqxrEQwOsQ0Sq9RJgohME1YSvvLYHQACUA9rG5jNdVNblQ5jO5ZOTQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADUA9rG5jNdVN4",
+      "file_size": 1109,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDqxrEQwOsQ0Sq9RJgohME1YSvvLYHQACUA9rG5jNdVNblQ5jO5ZOTQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADUA9rG5jNdVNy",
+      "file_size": 9067,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDqxrEQwOsQ0Sq9RJgohME1YSvvLYHQACUA9rG5jNdVNblQ5jO5ZOTQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADUA9rG5jNdVN9",
+      "file_size": 29722,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDqxrEQwOsQ0Sq9RJgohME1YSvvLYHQACUA9rG5jNdVNblQ5jO5ZOTQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADUA9rG5jNdVN-",
+      "file_size": 54089,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDqxrEQwOsQ0Sq9RJgohME1YSvvLYHQACUA9rG5jNdVNblQ5jO5ZOTQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADUA9rG5jNdVN8",
+      "file_size": 126768,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "Ertaga imtihon. Rus tilida gapiradigan kursdoshingiz yelkangizga qoqib: «Ни пуха ни пера!» deydi. So'zma-so'z «na tuk, na pat», ovchiga «hech narsa ovlamagin» degandek eshitiladi. Aslida bu «omad tilayman» degani: qadimda ovchilar omadni cho'chitib yubormaslik uchun teskarisini aytishgan ekan.\n\nQiziq tomoni, bu gapga «Спасибо» deb javob berish odat emas. Unda nima deyiladi? Bilsangiz izohda yozing, bilmasangiz taxmin qilib ko'ring 🙂\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📱 Follow us on social media:\n\n📱Telegram   📱Instagram   📱Location",
+    "caption_entities": [
+     {
+      "offset": 442,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 468,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 486,
+      "length": 25,
+      "type": "text_link",
+      "url": "https://t.me/Registan_LC"
+     },
+     {
+      "offset": 516,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 529,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 543,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:28:35.331129+00:00"
+}

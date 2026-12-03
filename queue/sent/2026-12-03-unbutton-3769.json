@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-03-unbutton-3769",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3769,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3769,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1794120892,
+    "edit_date": 1796279349,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDrlrEQwwLS0Kaa_mRIHxpUs3ImO4WgACkQ5rG2KrhFMe8g6axVF2nwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADkQ5rG2KrhFN4",
+      "file_size": 970,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDrlrEQwwLS0Kaa_mRIHxpUs3ImO4WgACkQ5rG2KrhFMe8g6axVF2nwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADkQ5rG2KrhFNy",
+      "file_size": 9392,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDrlrEQwwLS0Kaa_mRIHxpUs3ImO4WgACkQ5rG2KrhFMe8g6axVF2nwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADkQ5rG2KrhFN9",
+      "file_size": 36297,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDrlrEQwwLS0Kaa_mRIHxpUs3ImO4WgACkQ5rG2KrhFMe8g6axVF2nwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADkQ5rG2KrhFN-",
+      "file_size": 68340,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDrlrEQwwLS0Kaa_mRIHxpUs3ImO4WgACkQ5rG2KrhFMe8g6axVF2nwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADkQ5rG2KrhFN8",
+      "file_size": 182410,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "O'zbekchada \"xato qildim\" deymiz, shuning uchun ko'pchilik beixtiyor I did a mistake deb yuboradi. Ingliz tilida esa mistake faqat make bilan ishlatiladi: make a mistake, ya'ni xato qilmoq.\n\nI made a silly mistake in the last question. Oxirgi savolda kulgili xato qilib qo'ydim.\nEveryone makes mistakes when they start speaking. Gapirishni endi boshlaganda hamma xato qiladi.\nDon't be afraid of making mistakes. Xato qilishdan qo'rqmang.\n\nYana bitta foydali ibora bor: by mistake, ya'ni adashib, bilmasdan. I took your pen by mistake, sorry.\n\nEslab qolishning oson yo'li: do odatda ish va vazifalar bilan keladi (do homework, do the dishes), mistake esa make tomonda turadi, xuddi make progress, make a decision kabi.\n\nDarvoqe, so'nggi marta qanday xato qilganingizni inglizchada yozib ko'ring 🙂\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📱 Follow us on social media:\n\n📱Telegram   📱Instagram   📱Location",
+    "caption_entities": [
+     {
+      "offset": 69,
+      "length": 15,
+      "type": "italic"
+     },
+     {
+      "offset": 131,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 155,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 191,
+      "length": 44,
+      "type": "italic"
+     },
+     {
+      "offset": 279,
+      "length": 49,
+      "type": "italic"
+     },
+     {
+      "offset": 376,
+      "length": 35,
+      "type": "italic"
+     },
+     {
+      "offset": 469,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 507,
+      "length": 34,
+      "type": "italic"
+     },
+     {
+      "offset": 801,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 827,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 845,
+      "length": 25,
+      "type": "text_link",
+      "url": "https://t.me/Registan_LC"
+     },
+     {
+      "offset": 875,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 888,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 902,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:29:09.569634+00:00"
+}

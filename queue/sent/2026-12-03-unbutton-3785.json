@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-03-unbutton-3785",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3785,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3785,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1794236110,
+    "edit_date": 1796279379,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDslrEQxNd8Ov6w_XF2BcTs_Z8sQGXwACQw9rGy2glFMD-KtjUEOxLwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADQw9rGy2glFN4",
+      "file_size": 1314,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDslrEQxNd8Ov6w_XF2BcTs_Z8sQGXwACQw9rGy2glFMD-KtjUEOxLwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADQw9rGy2glFNy",
+      "file_size": 17152,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDslrEQxNd8Ov6w_XF2BcTs_Z8sQGXwACQw9rGy2glFMD-KtjUEOxLwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADQw9rGy2glFN9",
+      "file_size": 60188,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDslrEQxNd8Ov6w_XF2BcTs_Z8sQGXwACQw9rGy2glFMD-KtjUEOxLwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADQw9rGy2glFN-",
+      "file_size": 107331,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDslrEQxNd8Ov6w_XF2BcTs_Z8sQGXwACQw9rGy2glFMD-KtjUEOxLwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADQw9rGy2glFN8",
+      "file_size": 295207,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "Tasavvur qiling: bir xonada bir guruh odam yig'ildi va har biri qolgan hamma bilan bittadan qo'l berib ko'rishdi. Sanab chiqishsa, jami 45 ta qo'l berish bo'libdi.\n\nXonada nechta odam bo'lgan? Bitta maslahat: har bir qo'l berishda ikki kishi qatnashadi. Javobni so'rovnomada belgilang, qanday hisoblaganingizni izohlarda yozing 🤝\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📱 Follow us on social media:\n\n📱Telegram   📱Instagram   📱Location",
+    "caption_entities": [
+     {
+      "offset": 335,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 361,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 379,
+      "length": 25,
+      "type": "text_link",
+      "url": "https://t.me/Registan_LC"
+     },
+     {
+      "offset": 409,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 422,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 436,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:29:40.111883+00:00"
+}

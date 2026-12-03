@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-03-unbutton-3836",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3836,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3836,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1795962623,
+    "edit_date": 1796279520,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvxrDDb_jnUzF4-txXdu1xib7KdUYQACEBFrG9PxZFDXnpqjJbLa_gEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADEBFrG9PxZFB4",
+      "file_size": 1545,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvxrDDb_jnUzF4-txXdu1xib7KdUYQACEBFrG9PxZFDXnpqjJbLa_gEAAwIAA20AAz0E",
+      "file_unique_id": "AQADEBFrG9PxZFBy",
+      "file_size": 16689,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvxrDDb_jnUzF4-txXdu1xib7KdUYQACEBFrG9PxZFDXnpqjJbLa_gEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADEBFrG9PxZFB9",
+      "file_size": 54105,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvxrDDb_jnUzF4-txXdu1xib7KdUYQACEBFrG9PxZFDXnpqjJbLa_gEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADEBFrG9PxZFB-",
+      "file_size": 99347,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDvxrDDb_jnUzF4-txXdu1xib7KdUYQACEBFrG9PxZFDXnpqjJbLa_gEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADEBFrG9PxZFB8",
+      "file_size": 224689,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 RUS TILI: OILA, KASBLAR VA SAVOL SO‘ZLARI — NATIJALAR 🔥🏆\n\n👥 Qatnashdi: 3 nafar\n\n🥇 Jasur R. — 30 ball (1:21)\n🥈 Farrux — 27.5 ball (1:13)\n🥉 Bonu M. — 25 ball (4:37)\n\n🎓 G‘oliblarga Registon sertifikati va bepul sinov darsi botda yuboriladi!\n\n📅 Keyingi test: Seshanba, 19:30 — Ingliz tili\n\n🙏 Barchaga rahmat! Har bir qatnashchiga xatolar tahlili botda yuborildi 📚\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 53,
+      "type": "bold"
+     },
+     {
+      "offset": 68,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 91,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 120,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 149,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 178,
+      "length": 71,
+      "type": "bold"
+     },
+     {
+      "offset": 254,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 302,
+      "length": 69,
+      "type": "bold"
+     },
+     {
+      "offset": 379,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 401,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 442,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 442,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 458,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 458,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 475,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 475,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:32:00.870671+00:00"
+}

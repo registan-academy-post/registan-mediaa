@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-03-unbutton-3813",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3813,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3813,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1794495291,
+    "edit_date": 1796279467,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDuVrEQyrK3YO9ugd1XOEaxk62bgmaAACLA9rG118tVN45alJrROBVgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADLA9rG118tVN4",
+      "file_size": 1198,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDuVrEQyrK3YO9ugd1XOEaxk62bgmaAACLA9rG118tVN45alJrROBVgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADLA9rG118tVNy",
+      "file_size": 12912,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDuVrEQyrK3YO9ugd1XOEaxk62bgmaAACLA9rG118tVN45alJrROBVgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADLA9rG118tVN9",
+      "file_size": 49340,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDuVrEQyrK3YO9ugd1XOEaxk62bgmaAACLA9rG118tVN45alJrROBVgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADLA9rG118tVN-",
+      "file_size": 90699,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDuVrEQyrK3YO9ugd1XOEaxk62bgmaAACLA9rG118tVN45alJrROBVgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADLA9rG118tVN8",
+      "file_size": 272600,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "Bugungi masala bolalikdan tanish bo'lishi mumkin, lekin kattalar ham ko'pincha shu yerda adashadi.\n\nBir g'isht 1 kg va yana yarim g'isht og'irlikda. Ko'pchilik darrov \"1,5 kg\" deydi. Siz-chi? Javobni so'rovnomada belgilang, qanday o'ylaganingizni izohlarda yozing 🧱\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📱 Follow us on social media:\n\n📱Telegram   📱Instagram   📱Location",
+    "caption_entities": [
+     {
+      "offset": 271,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 297,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 315,
+      "length": 25,
+      "type": "text_link",
+      "url": "https://t.me/Registan_LC"
+     },
+     {
+      "offset": 345,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 358,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 372,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:31:07.965923+00:00"
+}

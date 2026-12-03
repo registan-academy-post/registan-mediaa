@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-03-unbutton-3842",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3842,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3842,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796271331,
+    "edit_date": 1796279544,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwJrEOzjJuPFBYL-akR9e4GzRtyQ0AACPhBrGw9cjFArcVTQUIWTKwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADPhBrGw9cjFB4",
+      "file_size": 1469,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwJrEOzjJuPFBYL-akR9e4GzRtyQ0AACPhBrGw9cjFArcVTQUIWTKwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADPhBrGw9cjFBy",
+      "file_size": 19101,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwJrEOzjJuPFBYL-akR9e4GzRtyQ0AACPhBrGw9cjFArcVTQUIWTKwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADPhBrGw9cjFB9",
+      "file_size": 62590,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwJrEOzjJuPFBYL-akR9e4GzRtyQ0AACPhBrGw9cjFArcVTQUIWTKwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADPhBrGw9cjFB-",
+      "file_size": 111587,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwJrEOzjJuPFBYL-akR9e4GzRtyQ0AACPhBrGw9cjFArcVTQUIWTKwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADPhBrGw9cjFB8",
+      "file_size": 251078,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧊🔥 KUN IBORASI: BREAK THE ICE 🔥🧊\n\n💬 Ma'nosi: tanish bo'lmagan odamlar orasida suhbatni boshlab, noqulay sukunatni «eritish»\n\n🇬🇧 He told a joke to break the ice.\n\n🇺🇿 U muhitni yumshatish uchun hazil qildi.\n\n🗣 Yana misol: Let's play a game to break the ice! — Keling, tanishib olish uchun o'yin o'ynaymiz!\n\n🎯 Qachon ishlatiladi: tanishuvda, birinchi darsda, intervyuda, yangi jamoada\n\n✍️ Siz qanday qilib «break the ice» qilasiz? Izohlarda inglizcha yozing!\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 41,
+      "length": 87,
+      "type": "bold"
+     },
+     {
+      "offset": 135,
+      "length": 32,
+      "type": "bold"
+     },
+     {
+      "offset": 174,
+      "length": 39,
+      "type": "bold"
+     },
+     {
+      "offset": 218,
+      "length": 95,
+      "type": "bold"
+     },
+     {
+      "offset": 318,
+      "length": 74,
+      "type": "bold"
+     },
+     {
+      "offset": 397,
+      "length": 69,
+      "type": "bold"
+     },
+     {
+      "offset": 471,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 493,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 534,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 534,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 550,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 550,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 567,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 567,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:32:24.999593+00:00"
+}

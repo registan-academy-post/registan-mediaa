@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-03-unbutton-3841",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3841,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3841,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796221883,
+    "edit_date": 1796279538,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwFrECu7Fmsc7YQdYLtBXKkK-IeJYwACsRBrG0_ahVDwuO5V9tk6cgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADsRBrG0_ahVB4",
+      "file_size": 1520,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwFrECu7Fmsc7YQdYLtBXKkK-IeJYwACsRBrG0_ahVDwuO5V9tk6cgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADsRBrG0_ahVBy",
+      "file_size": 17484,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwFrECu7Fmsc7YQdYLtBXKkK-IeJYwACsRBrG0_ahVDwuO5V9tk6cgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADsRBrG0_ahVB9",
+      "file_size": 57920,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwFrECu7Fmsc7YQdYLtBXKkK-IeJYwACsRBrG0_ahVDwuO5V9tk6cgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADsRBrG0_ahVB-",
+      "file_size": 107143,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwFrECu7Fmsc7YQdYLtBXKkK-IeJYwACsRBrG0_ahVDwuO5V9tk6cgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADsRBrG0_ahVB8",
+      "file_size": 240349,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 INGLIZ TILI: A1–A2 GRAMMATIKA VA LUG‘AT — NATIJALAR 🔥🏆\n\n👥 Qatnashdi: 5 nafar\n\n🥇 Jasur R. — 37.5 ball (2:31)\n🥈 Yuldashev M. — 35 ball (2:08)\n🥉 ✗︎__♛︎łmrønchłk♛︎__✗︎ — 35 ball (4:15)\n\n🎓 G‘oliblar! Botga kirib «🎓 Sertifikat olish» tugmasini bosing: sertifikat + 🎡 sovg‘a barabanini aylantirasiz!\n\n📅 Keyingi test: Payshanba, 19:30 — Matematika\n\n🙏 Barchaga rahmat! Har bir qatnashchiga xatolar tahlili botda yuborildi 📚\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 51,
+      "type": "bold"
+     },
+     {
+      "offset": 66,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 89,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 120,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 153,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 196,
+      "length": 110,
+      "type": "bold"
+     },
+     {
+      "offset": 311,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 359,
+      "length": 69,
+      "type": "bold"
+     },
+     {
+      "offset": 436,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 458,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 499,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 499,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 515,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 515,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 532,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 532,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:32:18.496622+00:00"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-03-unbutton-3788",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3788,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": false,
+   "error_code": 400,
+   "description": "Bad Request: message to edit not found"
+  }
+ ],
+ "posted_at": "2026-12-03T06:30:01.402813+00:00"
+}

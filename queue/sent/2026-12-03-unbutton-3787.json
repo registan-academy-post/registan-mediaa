@@ -1,0 +1,149 @@
+{
+ "id": "2026-12-03-unbutton-3787",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3787,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3787,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1794279282,
+    "edit_date": 1796279385,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDstrEQxUbPGry2k-jVKgHxOoAAF3fOYAAvMOaxvc551T2ivjd-4Dux4BAAMCAANzAAM9BA",
+      "file_unique_id": "AQAD8w5rG9znnVN4",
+      "file_size": 995,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDstrEQxUbPGry2k-jVKgHxOoAAF3fOYAAvMOaxvc551T2ivjd-4Dux4BAAMCAANtAAM9BA",
+      "file_unique_id": "AQAD8w5rG9znnVNy",
+      "file_size": 9056,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDstrEQxUbPGry2k-jVKgHxOoAAF3fOYAAvMOaxvc551T2ivjd-4Dux4BAAMCAAN4AAM9BA",
+      "file_unique_id": "AQAD8w5rG9znnVN9",
+      "file_size": 30526,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDstrEQxUbPGry2k-jVKgHxOoAAF3fOYAAvMOaxvc551T2ivjd-4Dux4BAAMCAAN5AAM9BA",
+      "file_unique_id": "AQAD8w5rG9znnVN-",
+      "file_size": 53494,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDstrEQxUbPGry2k-jVKgHxOoAAF3fOYAAvMOaxvc551T2ivjd-4Dux4BAAMCAAN3AAM9BA",
+      "file_unique_id": "AQAD8w5rG9znnVN8",
+      "file_size": 199001,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧠 Yangi so'zlarni unutmaslikning oddiy siri\nKecha 20 ta so'z yodladingiz, bugun yarmi esdan chiqdimi? Bu mutlaqo normal holat.\n✅ Unutish egri chizig'i: nemis psixologi Hermann Ebbinghaus 1885-yilda yangi ma'lumot o'rganilgandan keyingi dastlabki vaqtda eng tez unutilishini ko'rsatib bergan.\n✅ Oraliq bilan takrorlang: yangi so'zni 1 kundan, keyin 3 kundan, so'ng bir haftadan keyin qayta ko'ring, har safar u xotirada uzoqroq saqlanadi.\n✅ O'zingizni tekshiring: ro'yxatni shunchaki qayta o'qimang, tarjimasini yopib, so'zni eslashga harakat qiling.\n✅ Gap ichida yodlang: har bir so'z bilan o'zingiz haqingizda bitta gap tuzing, shunda u tezroq o'zingizniki bo'lib qoladi.\nManba\n\nSiz yangi so'zlarni qanday yodlaysiz: daftardami, ilovadami yoki kartochkalardami?\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📱 Follow us on social media:\n\n📱Telegram   📱Instagram   📱Location",
+    "caption_entities": [
+     {
+      "offset": 0,
+      "length": 44,
+      "type": "bold"
+     },
+     {
+      "offset": 45,
+      "length": 82,
+      "type": "blockquote"
+     },
+     {
+      "offset": 130,
+      "length": 22,
+      "type": "bold"
+     },
+     {
+      "offset": 295,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 441,
+      "length": 22,
+      "type": "bold"
+     },
+     {
+      "offset": 553,
+      "length": 19,
+      "type": "bold"
+     },
+     {
+      "offset": 674,
+      "length": 5,
+      "type": "text_link",
+      "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+     },
+     {
+      "offset": 768,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 794,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 812,
+      "length": 25,
+      "type": "text_link",
+      "url": "https://t.me/Registan_LC"
+     },
+     {
+      "offset": 842,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 855,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 869,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:29:45.566979+00:00"
+}

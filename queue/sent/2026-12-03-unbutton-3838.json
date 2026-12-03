@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-03-unbutton-3838",
+ "steps": [
+  {
+   "method": "editMessageReplyMarkup",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "message_id": 3838,
+    "reply_markup": {
+     "inline_keyboard": []
+    }
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3838,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796206394,
+    "edit_date": 1796279532,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB4",
+      "file_size": 1559,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFBy",
+      "file_size": 19577,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB9",
+      "file_size": 64103,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB-",
+      "file_size": 114478,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDv5rD-86KSv6JmRXw-81nGLPy74biAAC5xBrG8DvhFCabdG6iLNy7AEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD5xBrG8DvhFB8",
+      "file_size": 259082,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧠🔥 MATEMATIK MASALADA ADASHASIZMI? 🔥🧠\n\n📖 1-qadam: Shartni 2 marta o‘qing — birinchisida tushunish, ikkinchisida raqamlarni belgilash uchun\n\n✍️ 2-qadam: «Berilgan» va «Topish kerak» ni alohida yozing — nima so‘ralayotgani aniq bo‘ladi\n\n📐 3-qadam: Sxema yoki chizma chizing — harakat, yosh va geometriya masalalari ancha osonlashadi\n\n✅ 4-qadam: Javobni shartga qo‘yib tekshiring — xatoning ko‘pi shu yerda ushlanadi\n\n💡 Masalan: «Ota 40, o‘g‘li 12 yoshda. Necha yildan keyin ota 3 marta katta bo‘ladi?» — javobingizni izohlarda yozing!\n\n📝 Payshanba, 19:30 da matematika testi — bilimingizni sinab ko‘ring!\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 46,
+      "length": 97,
+      "type": "bold"
+     },
+     {
+      "offset": 148,
+      "length": 90,
+      "type": "bold"
+     },
+     {
+      "offset": 243,
+      "length": 93,
+      "type": "bold"
+     },
+     {
+      "offset": 340,
+      "length": 79,
+      "type": "bold"
+     },
+     {
+      "offset": 424,
+      "length": 115,
+      "type": "bold"
+     },
+     {
+      "offset": 544,
+      "length": 66,
+      "type": "bold"
+     },
+     {
+      "offset": 615,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 637,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 678,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 678,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 694,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 694,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 711,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 711,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T06:32:12.922999+00:00"
+}
