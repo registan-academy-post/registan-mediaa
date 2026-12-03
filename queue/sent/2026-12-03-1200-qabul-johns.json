@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-03-1200-qabul-johns",
+ "not_before": "2026-12-03T12:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-03/1200_qabul_johns_beginner.jpg",
+    "caption": "🎉🔥 <b>INGLIZ TILI BEGINNER GURUHIGA QABUL OCHIQ!</b> 🔥🎉\n\n👨‍🏫 <b>Ustoz: Mr Johns</b>\n\n🏅 <b>Tajriba: 8 yil · IELTS 8.5 · 1200+ o‘quvchi</b>\n\n📅 <b>Dars kunlari: Toq kunlar (Dushanba, Chorshanba, Juma)</b>\n\n⏰ <b>Soati: 10:00–11:30</b>\n\n✨ <b>Ingliz tilini noldan boshlamoqchi bo‘lganlar uchun!</b>\n\n🎁 <b>Birinchi dars mutlaqo bepul!</b>\n\n⚡️ <b>Guruhda joylar soni cheklangan, shoshiling!</b>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998 93 551 27 00</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3843,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796281829,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwNrERXlOIYsWWSI3Yd2RU5dO5FsbwAChhBrG2_BjFBv87NYVBmXNwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADhhBrG2_BjFB4",
+      "file_size": 1458,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwNrERXlOIYsWWSI3Yd2RU5dO5FsbwAChhBrG2_BjFBv87NYVBmXNwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADhhBrG2_BjFBy",
+      "file_size": 17790,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwNrERXlOIYsWWSI3Yd2RU5dO5FsbwAChhBrG2_BjFBv87NYVBmXNwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADhhBrG2_BjFB9",
+      "file_size": 68728,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwNrERXlOIYsWWSI3Yd2RU5dO5FsbwAChhBrG2_BjFBv87NYVBmXNwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADhhBrG2_BjFB-",
+      "file_size": 136710,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwNrERXlOIYsWWSI3Yd2RU5dO5FsbwAChhBrG2_BjFBv87NYVBmXNwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADhhBrG2_BjFB8",
+      "file_size": 357626,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🎉🔥 INGLIZ TILI BEGINNER GURUHIGA QABUL OCHIQ! 🔥🎉\n\n👨‍🏫 Ustoz: Mr Johns\n\n🏅 Tajriba: 8 yil · IELTS 8.5 · 1200+ o‘quvchi\n\n📅 Dars kunlari: Toq kunlar (Dushanba, Chorshanba, Juma)\n\n⏰ Soati: 10:00–11:30\n\n✨ Ingliz tilini noldan boshlamoqchi bo‘lganlar uchun!\n\n🎁 Birinchi dars mutlaqo bepul!\n\n⚡️ Guruhda joylar soni cheklangan, shoshiling!\n\n📌 Bepul darsga yozilish\n\n📞 +998 93 551 27 00\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 42,
+      "type": "bold"
+     },
+     {
+      "offset": 60,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 80,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 128,
+      "length": 53,
+      "type": "bold"
+     },
+     {
+      "offset": 185,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 207,
+      "length": 51,
+      "type": "bold"
+     },
+     {
+      "offset": 263,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 296,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 344,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 344,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 370,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 392,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 433,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 433,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 449,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 449,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 466,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 466,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T07:10:29.348807+00:00"
+}
