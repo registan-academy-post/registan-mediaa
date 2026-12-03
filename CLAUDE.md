@@ -41,6 +41,7 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
 - Ko'p ko'riladigan postlar: real suratlar (g'oliblar, darslar, ustozlar), natija kartalari, test natijalari TOP-3.
 - Odam (ustoz, o'quvchi) bor postlar YORUG' fonda: oq / och to'q sariq fon, orqada to'q sariq doira, yozuvlar pastdagi to'q sariq blokda. Qora/to'q fon ishlatilmaydi, odam aniq ko'rinishi kerak.
 - Post rasmlarida pastda hech qanday username (@RegistanLC_Academy va h.k.) yozilmaydi. Telefon raqam mumkin.
+- Telefon raqam BO'SHLIQSIZ: +998935512700 (egasi, 3-dekabr).
 - Testlar kanalda 5 ta poll emas: botda o'tadi, kanalga e'lon va natija chiqadi.
 
 ## Test boti

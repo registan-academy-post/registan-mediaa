@@ -2,7 +2,7 @@
 Ishlatish:  python3 kit/design3/render.py spec.json out.jpg
 spec turlari:
   {"type":"card","pill":"Ingliz tili · Beginner","title":"Qabul<br>ochiq","rows":[["Ustoz","..."],["Soati","14:00–15:30"]],
-   "foot_left":"Birinchi dars bepul","foot_right":"+998 93 551 27 00"}
+   "foot_left":"Birinchi dars bepul","foot_right":"+998935512700"}
   {"type":"results","pill":"Rus tili","title":"Test<br>natijalari","count":3,
    "rows":[["Karimova A.","37.5 ball","1:22"],...], "foot":"Keyingi test: Payshanba, 19:30 — Matematika"}
 """

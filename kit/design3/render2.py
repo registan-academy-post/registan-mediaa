@@ -81,7 +81,7 @@ if t == 'hero':
     body = f'<div class="p hero" id="p">{brand()}<div class="ring"></div><div class="circ"></div>{vis}<div class="blk"><span class="pill">{e(s["pill"])}</span><div class="sub">{e(s.get("sub",""))}</div><h1>{s["title"]}</h1><div class="chips">{chips}</div></div></div>'
 elif t == 'poster':
     items = ''.join(f'<li><span class="em">{e(a)}</span><span>{e(b)}</span></li>' for a, b in s['items'])
-    body = f'<div class="p poster" id="p">{brand()}<span class="pill">{e(s["pill"])}</span><h1>{s["title"]}</h1><ul>{items}</ul><div class="ft"><span>{e(s.get("foot","Birinchi dars bepul"))}</span><span>+998 93 551 27 00</span></div></div>'
+    body = f'<div class="p poster" id="p">{brand()}<span class="pill">{e(s["pill"])}</span><h1>{s["title"]}</h1><ul>{items}</ul><div class="ft"><span>{e(s.get("foot","Birinchi dars bepul"))}</span><span>+998935512700</span></div></div>'
 elif t == 'split':
     rows = ''.join(f'<div class="r"><span class="n">{i+1}</span><div><b>{e(a)}</b><span>{e(b)}</span></div></div>' for i, (a, b) in enumerate(s['rows']))
     body = f'<div class="p split" id="p">{brand()}<div class="big">{e(s["big"])}</div><div class="bigsub">{e(s.get("bigsub",""))}</div><span class="pill">{e(s["pill"])}</span><h1>{s["title"]}</h1><div class="card">{rows}</div></div>'

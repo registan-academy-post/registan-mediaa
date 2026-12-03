@@ -16,7 +16,7 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
 - Egasi botni izohlar guruhiga ADMIN qilib qo'shishi kerak (Xabarlarni o'chirish + Foydalanuvchilarni bloklash huquqi).
 - Guruh adminlari, kanal postlari tegilmaydi. Firibgarlik so'zlari (kompensatsiya, hisobimga ... tushdi, vplt, daromad, kripto, kazino ...)
   yoki pul summasi -> o'chirish + BAN. Faqat havola -> o'chirish. Havola + forward -> BAN. Har holatda ADMINS ga xabar.
-- Narx AYTILMAYDI (egasi): menejer +998 93 551 27 00, @UchtepaAcademyManager. Noma'lum savol: samimiy javob + telefon, Telegram, manzil.
+- Narx AYTILMAYDI (egasi): menejer +998935512700, @UchtepaAcademyManager. Noma'lum savol: samimiy javob + telefon, Telegram, manzil.
 
 ## Sertifikat va sovg'a barabani (2-dekabr)
 - Menyu «🎓 Sertifikat olish» (yoki /sertifikat): oxirgi yopilgan testda TOP-3 bo'lsa — sertifikat (KV `cert:<qid>:<uid>`, kit/design3/results.py yasaydi)

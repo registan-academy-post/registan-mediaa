@@ -69,7 +69,7 @@ duration/width/height, used) and the files in `inbox/photos/`, `inbox/videos/`. 
 ## Caption footer (append to every post caption, parse_mode HTML, exactly this) — o'zbekcha, egasi 24-noyabr
 ```
 📌 <a href="https://registan.edutizim.uz/order/entry/?survey=s33"><b>Bepul darsga yozilish</b></a>
-📞 <b>+998 93 551 27 00</b>
+📞 <b>+998935512700</b>
 
 📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>
 ✈️ <a href="https://t.me/RegistanLC_Academy"><b>Telegram</b></a> | 📸 <a href="https://instagram.com/registanlc_academy"><b>Instagram</b></a> | 📍 <a href="https://goo.gl/maps/ziHA5ukgVtbGmwwR6"><b>Manzil</b></a>

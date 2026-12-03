@@ -3,6 +3,7 @@
 Avval CLAUDE.md ni to'liq o'qing. Bu fayl har bir vaqt uchun aniq ish tartibi. Barcha vaqtlar Toshkent (UTC+5).
 
 ## Umumiy qoidalar (hamma postlar)
+- TELEFON RAQAM probelsiz yoziladi: +998935512700 (egasi, 3-dekabr). Matnda ham, rasmda ham.
 - Rasm: `python3 kit/design3/render.py spec.json out.jpg` (suratsiz uslub; spec turlari render.py boshida).
   Ustoz SURATLARI ishlatilmaydi (egasi yangilarini yuboradi). Istisno: Mr Johns (kit/design2/photos/johns_cut.png).
   Begona/AI/boshqa filial suratlari TAQIQLANGAN.
@@ -44,7 +45,7 @@ Seshanba 19:30 Ingliz tili, Payshanba 19:30 Matematika, Shanba 19:30 Rus tili (T
 3) haftalik maqsad yoki kichik maslahat (masalan "har kuni 15 daqiqa takrorlash"); 4) "Bepul darsga yozilish" chaqirig'i.
 Rasm: card turi, pill "Yangi hafta", title "Yangi<br>hafta", rows = [["Seshanba","Ingliz tili testi · 19:30"],
 ["Payshanba","Matematika testi · 19:30"],["Shanba","Rus tili testi · 19:30"],["Sovrin","TOP-3 ga sertifikat"]],
-foot_left "Yangi energiya!", foot_right "+998 93 551 27 00". Har hafta motivatsiya matni boshqacha bo'lsin (log dan tekshiring).
+foot_left "Yangi energiya!", foot_right "+998935512700". Har hafta motivatsiya matni boshqacha bo'lsin (log dan tekshiring).
 
 ## 12:00 — Qabul ochiq
 EduTizim `edutizim_groups_list` (state active) — Registon_Academy konnektori. Konnektor YO'Q bo'lsa: kit/design3/groups_snapshot.json

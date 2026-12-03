@@ -91,7 +91,7 @@ POSTS['3_natija'] = f'''
   <div style="position:absolute;left:64px;right:64px;top:930px;display:flex;gap:20px">{stat('7.5','OVERALL',True)}{stat('B2','CEFR',False)}{stat('8.0','LISTENING',False)}</div>
   <div style="position:absolute;left:64px;right:64px;top:1130px;font-weight:600;font-size:28px;text-align:center;opacity:.9">Tabriklaymiz! Navbatdagi marra sari olg‘a!</div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:110px;background:rgba(60,15,0,.55);display:flex;align-items:center;justify-content:center;padding:0 64px;font-weight:800;font-size:30px">
-    <span>93 551 27 00</span></div>
+    <span>+998935512700</span></div>
 </div>'''
 
 # 4. KUNLIK TEST — photo top, black block, orange pill

@@ -196,13 +196,13 @@ const BTN = { test: "📝 Test ishlash", enroll: "✍️ Darsga yozilish", cours
 const MENU_KB = { keyboard: [[{ text: BTN.test }, { text: BTN.cert }], [{ text: BTN.enroll }, { text: BTN.courses }], [{ text: BTN.groups }, { text: BTN.addr }], [{ text: BTN.invite }], [{ text: BTN.ask }]], resize_keyboard: true, is_persistent: true };
 // Lokatsiya (Google Maps: Uchtepa Academy)
 const LOC = { latitude: 41.2892999, longitude: 69.1696822, title: "Registon — Uchtepa Academy",
-  address: "Manzil: Uchtepa tumani, 22-mavze, 20A-uy. Mo'ljal: Uchtepa Prokuraturasi, 238-maktab yaqinida" };
+  address: "Manzil: Uchtepa tumani, 22-mavze, 20A-uy.\nMo'ljal: Uchtepa Prokuraturasi, 238-maktab yaqinida" };
 const sendLoc = (env, chat) => tg(env, "sendVenue", { chat_id: chat, ...LOC });
 const FANLAR = ["🇬🇧 Ingliz tili", "➗ Matematika", "🇷🇺 Rus tili", "🧒 Bolalar uchun (Kids)"];
 const norm = (t) => String(t || "").toLowerCase().replace(/[ʻʼ‘’`´]/g, "'").replace(/\s+/g, " ").trim();
 const UNKNOWN_REPLY = (name) => `🤝 <b>Hurmatli ${esc(String(name || "").split(" ")[0] || "mehmon")}, savolingiz uchun katta rahmat!</b>\n\n` +
   "Bu savol bo'yicha menejerlarimiz sizga aniq va batafsil javob berishadi 😊\n\n" +
-  "📞 <b>Telefon:</b> +998 93 551 27 00\n\n✈️ <b>Telegram:</b> @UchtepaAcademyManager\n\n" +
+  "📞 <b>Telefon:</b> +998935512700\n\n✈️ <b>Telegram:</b> @UchtepaAcademyManager\n\n" +
   "📍 <b>Yoki markazimizga keling:</b> Uchtepa tumani, 22-mavze, 20A-uy (mo'ljal: Uchtepa tumani prokuraturasi, 238-maktab)\n\n" +
   "🕗 Har kuni 8:00 dan 22:00 gacha sizni kutamiz! Savolingizni menejerga ham yetkazdim 💬";
 const admins = (env) => String(env.ADMINS || "").split(",").map(s => s.trim()).filter(Boolean);
@@ -219,7 +219,7 @@ async function kbAnswer(env, text) {
 }
 async function groupsText(env) {
   const g = await getJ(env, "groups");
-  if (!g || !g.groups?.length) return "🕒 Guruhlar ro'yxati hozircha yangilanmoqda. 📞 +998 93 551 27 00";
+  if (!g || !g.groups?.length) return "🕒 Guruhlar ro'yxati hozircha yangilanmoqda. 📞 +998935512700";
   const by = {};
   for (const x of g.groups) (by[x.fan] ||= []).push(x);
   const parts = Object.entries(by).map(([fan, xs]) => `<b>${esc(fan)}</b>\n` + xs.map(x =>
@@ -356,7 +356,7 @@ async function commentReply(env, m, text) {
   await env.KV.put(key, String(n + 1), { expirationTtl: 86400 });
   const it = await kbAnswer(env, text), first = esc(String(m.from.first_name || "").split(" ")[0]), name = esc(m.from.first_name || "");
   const hi = `Assalomu alaykum${first ? ", hurmatli <b>" + first + "</b>" : ""}! 😊\nSavolingiz uchun katta rahmat 🤝\n\n`;
-  const body = it ? it.answer : "Bu savol bo'yicha menejerlarimiz sizga aniq va batafsil javob berishadi:\n📞 +998 93 551 27 00\n✈️ @UchtepaAcademyManager";
+  const body = it ? it.answer : "Bu savol bo'yicha menejerlarimiz sizga aniq va batafsil javob berishadi:\n📞 +998935512700\n✈️ @UchtepaAcademyManager";
   const bye = "\n\n🧡 Sizni Registon — Uchtepa Academy'da kutib qolamiz! Yana savollar bo'lsa, bemalol yozing.\n🤖 Batafsil: @RegistanAcademyYordamchiBot";
   await send(env, m.chat.id, hi + body + bye, { reply_parameters: { message_id: m.message_id } });
   if (it?.id === "manzil" || /qayer|manzil|lokats|joylash|где|адрес/.test(t))
@@ -428,7 +428,7 @@ async function sendFile(env, method, field, chat, bytes, name, type, extra = {})
   return (await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/${method}`, { method: "POST", body: fd })).json();
 }
 const prizeText = (p, quiz) => `🎁 <b>Sovg'angiz: ${esc(p.prize)}</b>\n\n📚 <b>+ BEPUL DARS</b> — TOP-3 uchun qo'shimcha sovg'a! Menejerimiz vaqtini siz bilan kelishadi.\n\n🔖 Kod: <code>${p.code}</code>\n🧪 ${esc(quiz.title)}\n\n` +
-  `📍 Sovg'ani <b>markazimizdan olib keting</b> — administratorga shu kodni ko'rsating.\n🕗 Har kuni 8:00–22:00 · 📞 +998 93 551 27 00`;
+  `📍 Sovg'ani <b>markazimizdan olib keting</b> — administratorga shu kodni ko'rsating.\n🕗 Har kuni 8:00–22:00 · 📞 +998935512700`;
 async function certFlow(env, from, chat) {
   const now = Date.now(), uid = String(from.id);
   const ids = (await allQuizzes(env)).reverse();
