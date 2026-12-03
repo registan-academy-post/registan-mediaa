@@ -36,7 +36,7 @@ h1{{position:absolute;left:72px;top:320px;font-weight:900;font-size:{spec.get("t
 .w b{{font-weight:800;flex:1}} .w em{{font-style:normal;font-weight:900;color:#EA5A0C}} .w i{{font-style:normal;font-weight:600;color:#8a7a70;font-size:30px;width:90px;text-align:right}}
 .ctr{{position:absolute;left:72px;right:72px;bottom:66px;font-weight:800;font-size:34px;text-align:center}}
 '''
-head = f'<div class="brand"><span>{logo}</span><span><b>REGISTON</b><i>ACADEMY FILIALI</i></span></div><div class="pill">{e(spec["pill"])}</div><h1>{spec["title"]}</h1>'
+head = f'<div class="brand"><span>{logo}</span><span><b>REGISTON</b><i>UCHTEPA ACADEMY</i></span></div><div class="pill">{e(spec["pill"])}</div><h1>{spec["title"]}</h1>'
 if spec['type'] == 'card':
     rows = ''.join(f'<div class="r"><span>{e(a)}</span><b>{e(b)}</b></div>' for a, b in spec['rows'])
     body = f'<div class="card">{rows}</div><div class="foot"><em>{e(spec.get("foot_left",""))}</em><span>{e(spec.get("foot_right",""))}</span></div>'

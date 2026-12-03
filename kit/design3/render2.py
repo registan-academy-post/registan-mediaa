@@ -72,7 +72,7 @@ css = f'''
 .quote .a{{position:absolute;left:64px;bottom:250px;font-weight:800;font-size:38px;color:{O2}}}
 .quote .s{{position:absolute;left:0;right:0;bottom:0;height:190px;background:{O};color:#fff;padding:40px 64px;font-weight:800;font-size:34px;line-height:1.3}}
 '''
-def brand(): return f'<div class="brand"><span>{logo}</span><span><b>REGISTON</b><i>ACADEMY FILIALI</i></span></div>'
+def brand(): return f'<div class="brand"><span>{logo}</span><span><b>REGISTON</b><i>UCHTEPA ACADEMY</i></span></div>'
 t = s['type']
 if t == 'hero':
     vis = (f'<img class="ph" src="file://{(ROOT.parent.parent / s["photo"]).resolve()}">' if s.get('photo')

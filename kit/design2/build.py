@@ -10,7 +10,7 @@ def img(name):
 
 def brand(color='#fff'):
     return f'''<div class="brand" style="color:{color}"><span class="mark">{LOGO}</span>
-      <span class="wm"><b>REGISTON</b><i>ACADEMY FILIALI</i></span></div>'''
+      <span class="wm"><b>REGISTON</b><i>UCHTEPA ACADEMY</i></span></div>'''
 
 CSS = f'''
 @font-face{{font-family:I;font-weight:500;src:url(file://{F}Inter-Medium.otf)}}
@@ -63,7 +63,7 @@ POSTS['2_ustoz'] = f'''
   <svg style="position:absolute;left:0;top:1010px" width="1080" height="70" viewBox="0 0 1080 70"><path d="M0 46 L1080 0 L1080 70 L0 70Z" fill="#EA5A0C"/></svg>
   <div class="block" style="top:1078px;background:var(--o);padding:6px 64px 44px">
     <span class="pill" style="background:#fff;color:var(--o);font-size:24px;padding:8px 22px">Ingliz tili · IELTS</span>
-    <div class="sub" style="margin-top:12px;font-size:30px">Academy filiali ustozi</div>
+    <div class="sub" style="margin-top:12px;font-size:30px">Uchtepa Academy ustozi</div>
     <h1 style="font-size:116px;margin-top:8px">Mr Johns</h1>
   </div>
   {brand('#EA5A0C')}
