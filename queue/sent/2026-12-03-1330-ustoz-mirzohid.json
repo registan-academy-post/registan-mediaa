@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-03-1330-ustoz-mirzohid",
+ "not_before": "2026-12-03T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-03/1330_ustoz_mirzohid.jpg",
+    "caption": "👨‍🏫 <b>USTOZ BILAN TANISHUV: MIRZOHID ORZIBOYEV</b> ➗\n\n📚 <b>Fan: Matematika</b>\n\n🏅 <b>Tajriba: 5 yil · Milliy sertifikat A+ · 300+ natija</b>\n\n🧠 <b>Formulalarni yodlatmaydi: mavzuni tushunish va masalani mustaqil yechishga o'rgatadi</b>\n\n📅 <b>Dars kunlari: Juft kunlar (Seshanba, Payshanba, Shanba)</b>\n\n⏰ <b>Soatlari: 14:30 · 16:00 · 18:00</b>\n\n🎯 <b>Milliy sertifikat, ixtisoslashgan va Prezident maktablariga tayyorlov</b>\n\n🎁 <b>Birinchi dars mutlaqo bepul!</b>\n\n💬 <b>Matematikadan qaysi mavzu sizga eng qiyin? Izohda yozing</b> 👇\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3844,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796286746,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwRrESka_GBxli8TxWAbpIZSm1C2mwACRhBrGz4IjVCrHU8yK-TjjAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADRhBrGz4IjVB4",
+      "file_size": 1359,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwRrESka_GBxli8TxWAbpIZSm1C2mwACRhBrGz4IjVCrHU8yK-TjjAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADRhBrGz4IjVBy",
+      "file_size": 14657,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwRrESka_GBxli8TxWAbpIZSm1C2mwACRhBrGz4IjVCrHU8yK-TjjAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADRhBrGz4IjVB9",
+      "file_size": 48240,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwRrESka_GBxli8TxWAbpIZSm1C2mwACRhBrGz4IjVCrHU8yK-TjjAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADRhBrGz4IjVB-",
+      "file_size": 84275,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwRrESka_GBxli8TxWAbpIZSm1C2mwACRhBrGz4IjVCrHU8yK-TjjAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADRhBrGz4IjVB8",
+      "file_size": 196955,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "👨‍🏫 USTOZ BILAN TANISHUV: MIRZOHID ORZIBOYEV ➗\n\n📚 Fan: Matematika\n\n🏅 Tajriba: 5 yil · Milliy sertifikat A+ · 300+ natija\n\n🧠 Formulalarni yodlatmaydi: mavzuni tushunish va masalani mustaqil yechishga o'rgatadi\n\n📅 Dars kunlari: Juft kunlar (Seshanba, Payshanba, Shanba)\n\n⏰ Soatlari: 14:30 · 16:00 · 18:00\n\n🎯 Milliy sertifikat, ixtisoslashgan va Prezident maktablariga tayyorlov\n\n🎁 Birinchi dars mutlaqo bepul!\n\n💬 Matematikadan qaysi mavzu sizga eng qiyin? Izohda yozing 👇\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 6,
+      "length": 40,
+      "type": "bold"
+     },
+     {
+      "offset": 53,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 73,
+      "length": 51,
+      "type": "bold"
+     },
+     {
+      "offset": 129,
+      "length": 84,
+      "type": "bold"
+     },
+     {
+      "offset": 218,
+      "length": 55,
+      "type": "bold"
+     },
+     {
+      "offset": 277,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 313,
+      "length": 69,
+      "type": "bold"
+     },
+     {
+      "offset": 387,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 420,
+      "length": 56,
+      "type": "bold"
+     },
+     {
+      "offset": 484,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 484,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 510,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 510,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 528,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 569,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 569,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 585,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 585,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 602,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 602,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-03T08:32:26.681338+00:00"
+}
