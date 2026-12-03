@@ -351,9 +351,13 @@ async function commentReply(env, m, text) {
   const key = `cr:${m.from.id}:${new Date().toISOString().slice(0, 10)}`;
   const n = Number(await env.KV.get(key) || 0); if (n >= 3) return;  // bir kishiga kuniga ko'pi bilan 3 javob
   await env.KV.put(key, String(n + 1), { expirationTtl: 86400 });
-  const it = await kbAnswer(env, text), name = esc(m.from.first_name || "");
-  const body = it ? it.answer : "Savolingiz uchun rahmat! 😊 Menejerimiz aniq javob beradi:\n📞 +998 93 551 27 00 · ✈️ @UchtepaAcademyManager";
-  await send(env, m.chat.id, `${name ? "<b>" + name + "</b>, " : ""}${body}\n\n🤖 Batafsil: @RegistanAcademyYordamchiBot`, { reply_parameters: { message_id: m.message_id } });
+  const it = await kbAnswer(env, text), first = esc(String(m.from.first_name || "").split(" ")[0]), name = esc(m.from.first_name || "");
+  const hi = `Assalomu alaykum${first ? ", hurmatli <b>" + first + "</b>" : ""}! 😊\nSavolingiz uchun katta rahmat 🤝\n\n`;
+  const body = it ? it.answer : "Bu savol bo'yicha menejerlarimiz sizga aniq va batafsil javob berishadi:\n📞 +998 93 551 27 00\n✈️ @UchtepaAcademyManager";
+  const bye = "\n\n🧡 Sizni Registon — Uchtepa Academy'da kutib qolamiz! Yana savollar bo'lsa, bemalol yozing.\n🤖 Batafsil: @RegistanAcademyYordamchiBot";
+  await send(env, m.chat.id, hi + body + bye, { reply_parameters: { message_id: m.message_id } });
+  if (it?.id === "manzil" || /qayer|manzil|lokats|joylash|где|адрес/.test(t))
+    await tg(env, "sendVenue", { chat_id: m.chat.id, ...LOC, reply_parameters: { message_id: m.message_id } });
   if (!it || it.notify) for (const a of admins(env)) await send(env, a, `💬 <b>Izohda savol</b> (${name}${m.from.username ? " @" + esc(m.from.username) : ""}):\n\n${esc(text.slice(0, 400))}`);
 }
 
