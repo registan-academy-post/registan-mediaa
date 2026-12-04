@@ -31,13 +31,13 @@ h1{{font-weight:900;font-size:92px;letter-spacing:-.03em;line-height:.95;margin-
 '''
 place = int(s['place'])
 html = f'''<html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="c" id="p">
-<div class="band"><div class="logo">{logo}<b>REGISTON</b><i>UCHTEPA ACADEMY</i></div>
+<div class="band"><div class="logo">{logo}<b>REGISTON</b><i>ACADEMY FILIALI</i></div>
 <div class="medal"><div><b>{place}</b><span>O‘RIN</span></div></div></div>
 <div class="frame"></div>
-<div class="body"><div class="k">REGISTON · UCHTEPA ACADEMY</div><h1>SERTIFIKAT</h1>
+<div class="body"><div class="k">REGISTON · ACADEMY FILIALI</div><h1>SERTIFIKAT</h1>
 <div class="to">Ushbu sertifikat taqdim etiladi:</div><div class="n">{e(s["name"])}</div>
 <div class="t"><b>{e(s["test"])}</b> haftalik testida <b>{place}-o‘rinni</b> egallagani uchun.<br>Natija: <b>{e(s["score"])}</b></div></div>
-<div class="f"><div><span>Sana</span><b>{e(s["date"])}</b></div><div style="text-align:right"><span>Registon o‘quv markazi</span><b>Uchtepa Academy</b></div></div>
+<div class="f"><div><span>Sana</span><b>{e(s["date"])}</b></div><div style="text-align:right"><span>Registon o‘quv markazi</span><b>Academy filiali</b></div></div>
 </div></body></html>'''
 tmp = out.with_suffix('.html'); tmp.write_text(html)
 subprocess.run(['node', str(ROOT / 'shot.js'), str(tmp), str(out)], check=True); tmp.unlink()

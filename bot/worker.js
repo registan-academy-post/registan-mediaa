@@ -265,7 +265,9 @@ async function helpdesk(env, m) {
     if (!phone) { await send(env, chat, "Iltimos, telefon raqamingizni yuboring 📱"); return true; }
     u.state = null; u.phone = phone; await putJ(env, `user:${uid}`, u);
     await env.KV.put(`lead:${Date.now()}:${uid}`, JSON.stringify({ uid, name: u.name, username: m.from.username || null, phone, fan: u.enroll_fan, at: new Date().toISOString() }), TTL);
-    await forwardToAdmins(env, m, `Fan: ${u.enroll_fan}\nTelefon: ${phone}`, "🆕 <b>YANGI ARIZA — bepul sinov darsi</b>");
+    const refBy = await env.KV.get(`ref:j:${uid}`), refU = refBy ? await getJ(env, `user:${refBy}`) : null;
+    const refLine = refBy ? `\n🎁 Taklif qilgan: ${esc(refU?.name || "")}${refU?.username ? " @" + esc(refU.username) : ""} (ID ${refBy}) — o'qishni boshlasa 100 000 so'm bonus` : "";
+    await forwardToAdmins(env, m, `Fan: ${u.enroll_fan}\nTelefon: ${phone}${refLine}`, "🆕 <b>YANGI ARIZA — bepul sinov darsi</b>");
     await menu(env, chat, "✅ <b>Rahmat! Arizangiz qabul qilindi.</b>\n\n📞 Menejerimiz tez orada siz bilan bog'lanadi va bepul sinov darsi vaqtini kelishadi.\n\n🎁 Birinchi dars bepul!");
     return true;
   }
@@ -477,8 +479,8 @@ async function inviteFlow(env, from, chat) {
   }
   const c = await getJ(env, "ref:contest"), board = await refBoard(env), me = board.findIndex(x => x.uid === uid), mine = me >= 0 ? board[me].n : 0;
   const top = board.slice(0, 5).map((x, i) => `${medal(i)} ${esc(shortName(x.name))} — ${x.n} ta`).join("\n") || "Hali hech kim yo'q — birinchi bo'ling! 🚀";
-  const rules = c ? `🏆 <b>${esc(c.title)}</b>\n📅 Tugaydi: ${esc(c.ends)}\n🎁 ${c.prizes.map(esc).join("\n🎁 ")}` : "🏆 Eng ko'p do'st taklif qilganlar sovrin oladi — sovrinlar kanalda e'lon qilinadi!";
-  return menu(env, chat, `🎁 <b>DO'ST TAKLIF QIL — SOVG'A YUT!</b>\n\n${rules}\n\n🔗 <b>Sizning shaxsiy havolangiz:</b>\n${link}\n\nShu havolani do'stlaringizga yuboring. Kim shu havola orqali kanalga qo'shilsa, sizga +1 ball 🔥\n\n👥 Siz taklif qilganlar: <b>${mine}</b> ta${me >= 0 ? ` (${me + 1}-o'rin)` : ""}\n\n📊 <b>Reyting:</b>\n${top}`);
+  const rules = c ? `🏆 <b>${esc(c.title)}</b>${c.ends ? `\n📅 Tugaydi: ${esc(c.ends)}` : ""}\n\n🎁 ${c.prizes.map(esc).join("\n\n🎁 ")}` : "🏆 Eng ko'p do'st taklif qilganlar sovrin oladi — sovrinlar kanalda e'lon qilinadi!";
+  return menu(env, chat, `🎁 <b>DO'ST TAKLIF QIL — SOVG'A YUT!</b>\n\n${rules}\n\n🔗 <b>Kanalga taklif havolangiz:</b>\n${link}\n\n✍️ <b>Darsga yozilish havolangiz:</b>\nhttps://t.me/RegistanAcademyYordamchiBot?start=ref_${uid}\n\nHavolalarni do'stlaringizga yuboring 🔥 Do'stingiz markazga kelganda <b>sizning ismingizni aytsin</b> — bonus sizga yoziladi!\n\n👥 Siz taklif qilganlar: <b>${mine}</b> ta${me >= 0 ? ` (${me + 1}-o'rin)` : ""}\n\n📊 <b>Reyting:</b>\n${top}`);
 }
 async function onChatMember(env, u) {
   const ch = await env.KV.get("ref:chid") || (await tg(env, "getChat", { chat_id: CHANNEL })).result?.id;
@@ -585,6 +587,11 @@ async function onMessage(env, m) {
     if (p === "kurs" || p === "yozilish") return startEnroll(env, uid, chat);
     if (p === "sertifikat") return certFlow(env, m.from, chat);
     if (p === "dost" || p === "taklif") return inviteFlow(env, m.from, chat);
+    if (p.startsWith("ref_")) {
+      const by = p.slice(4);
+      if (by !== String(uid) && !(await env.KV.get(`ref:j:${uid}`))) await env.KV.put(`ref:j:${uid}`, by);
+      return startEnroll(env, uid, chat);
+    }
     return menu(env, chat, "👋 <b>Assalomu alaykum! Registan Academy (Uchtepa) yordamchi botiga xush kelibsiz!</b>\n\n📝 Haftalik testlar · ✍️ Bepul sinov darsiga yozilish · 📚 Kurslar · 🕒 Guruhlar va vaqtlar · 📍 Manzil\n\n💬 Istalgan savolingizni yozing — javob beraman!");
   }
   if (text === "/menu") return menu(env, chat, "Asosiy menyu 👇");
