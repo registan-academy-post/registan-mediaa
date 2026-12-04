@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-04-1700-ortiqcha-soz",
+ "not_before": "2026-12-04T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-04/1700_ortiqcha_soz.jpg",
+    "caption": "✅ <b>Kechagi javob: 47!</b> Topganlarga rahmat 👏\n\n❄️🇬🇧 <b>QAYSI SO'Z ORTIQCHA?</b> 🇬🇧❄️\n\n🧠 <b>To'rtta inglizcha so'zdan bittasi qolganlariga to'g'ri kelmaydi. Qaysi biri?</b>\n\nA) <b>snowflake</b>\nB) <b>frost</b>\nC) <b>sunburn</b>\nD) <b>sledge</b>\n\n💡 <b>Bonus: javobingiz yoniga NIMA UCHUN ortiqchaligini ham yozing!</b>\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3852,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796385730,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwxrEqvC6CPyBY3uzMLseIzmNKTdaQACphBrG-GJnVBGcr9_2OIoCwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADphBrG-GJnVB4",
+      "file_size": 1472,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwxrEqvC6CPyBY3uzMLseIzmNKTdaQACphBrG-GJnVBGcr9_2OIoCwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADphBrG-GJnVBy",
+      "file_size": 16848,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwxrEqvC6CPyBY3uzMLseIzmNKTdaQACphBrG-GJnVBGcr9_2OIoCwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADphBrG-GJnVB9",
+      "file_size": 55737,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwxrEqvC6CPyBY3uzMLseIzmNKTdaQACphBrG-GJnVBGcr9_2OIoCwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADphBrG-GJnVB-",
+      "file_size": 97735,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwxrEqvC6CPyBY3uzMLseIzmNKTdaQACphBrG-GJnVBGcr9_2OIoCwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADphBrG-GJnVB8",
+      "file_size": 224209,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: 47! Topganlarga rahmat 👏\n\n❄️🇬🇧 QAYSI SO'Z ORTIQCHA? 🇬🇧❄️\n\n🧠 To'rtta inglizcha so'zdan bittasi qolganlariga to'g'ri kelmaydi. Qaysi biri?\n\nA) snowflake\nB) frost\nC) sunburn\nD) sledge\n\n💡 Bonus: javobingiz yoniga NIMA UCHUN ortiqchaligini ham yozing!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 51,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 83,
+      "length": 76,
+      "type": "bold"
+     },
+     {
+      "offset": 164,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 177,
+      "length": 5,
+      "type": "bold"
+     },
+     {
+      "offset": 186,
+      "length": 7,
+      "type": "bold"
+     },
+     {
+      "offset": 197,
+      "length": 6,
+      "type": "bold"
+     },
+     {
+      "offset": 208,
+      "length": 62,
+      "type": "bold"
+     },
+     {
+      "offset": 275,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 342,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 342,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 360,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 401,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 401,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 417,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 417,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 434,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 434,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-04T12:02:10.407007+00:00"
+}
