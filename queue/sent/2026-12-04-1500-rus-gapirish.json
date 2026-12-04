@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-04-1500-rus-gapirish",
+ "not_before": "2026-12-04T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-04/1500_rus_gapirish.jpg",
+    "caption": "🇷🇺 <b>RUSCHA GAPIRISHGA UYALASIZMI?</b> 😳\n\nGrammatikani bilasiz, lekin gap kelganda so'z topolmay qolasizmi? Bu — mashq yetishmasligi. Mana 4 ta oddiy usul 👇\n\n🗣 <b>Ovoz chiqarib o'qing.</b> Har kuni 5 daqiqa ruscha matnni baland ovozda o'qing — til va og'iz talaffuzga o'rganadi.\n\n🎧 <b>Shadowing qiling.</b> 1 daqiqalik ruscha video oling, gapni eshiting va darhol xuddi shunday takrorlang.\n\n📝 <b>Tayyor iboralarni yodlang.</b> <i>«Можно…?»</i>, <i>«Скажите, пожалуйста…»</i>, <i>«Я хотел(а) бы…»</i> — bular bilan istalgan suhbatni boshlash mumkin.\n\n🛒 <b>Kuniga 1 ta gap.</b> Do'kon, taksi yoki telefonda kamida bitta gapni ruscha ayting. Xato qilishdan qo'rqmang!\n\n💬 <b>Ruscha birinchi gapingizni izohda yozing</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3851,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796378500,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwtrEo-EaCIJbJW8d_RCjw1cuUPgQAACghBrG6sXnVBK1Y1AAzMa-QEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADghBrG6sXnVB4",
+      "file_size": 1441,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwtrEo-EaCIJbJW8d_RCjw1cuUPgQAACghBrG6sXnVBK1Y1AAzMa-QEAAwIAA20AAz0E",
+      "file_unique_id": "AQADghBrG6sXnVBy",
+      "file_size": 16091,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwtrEo-EaCIJbJW8d_RCjw1cuUPgQAACghBrG6sXnVBK1Y1AAzMa-QEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADghBrG6sXnVB9",
+      "file_size": 55554,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwtrEo-EaCIJbJW8d_RCjw1cuUPgQAACghBrG6sXnVBK1Y1AAzMa-QEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADghBrG6sXnVB-",
+      "file_size": 97477,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDwtrEo-EaCIJbJW8d_RCjw1cuUPgQAACghBrG6sXnVBK1Y1AAzMa-QEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADghBrG6sXnVB8",
+      "file_size": 231243,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🇷🇺 RUSCHA GAPIRISHGA UYALASIZMI? 😳\n\nGrammatikani bilasiz, lekin gap kelganda so'z topolmay qolasizmi? Bu — mashq yetishmasligi. Mana 4 ta oddiy usul 👇\n\n🗣 Ovoz chiqarib o'qing. Har kuni 5 daqiqa ruscha matnni baland ovozda o'qing — til va og'iz talaffuzga o'rganadi.\n\n🎧 Shadowing qiling. 1 daqiqalik ruscha video oling, gapni eshiting va darhol xuddi shunday takrorlang.\n\n📝 Tayyor iboralarni yodlang. «Можно…?», «Скажите, пожалуйста…», «Я хотел(а) бы…» — bular bilan istalgan suhbatni boshlash mumkin.\n\n🛒 Kuniga 1 ta gap. Do'kon, taksi yoki telefonda kamida bitta gapni ruscha ayting. Xato qilishdan qo'rqmang!\n\n💬 Ruscha birinchi gapingizni izohda yozing 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 159,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 275,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 380,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 407,
+      "length": 9,
+      "type": "italic"
+     },
+     {
+      "offset": 418,
+      "length": 22,
+      "type": "italic"
+     },
+     {
+      "offset": 442,
+      "length": 16,
+      "type": "italic"
+     },
+     {
+      "offset": 512,
+      "length": 16,
+      "type": "bold"
+     },
+     {
+      "offset": 622,
+      "length": 40,
+      "type": "bold"
+     },
+     {
+      "offset": 670,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 670,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 688,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 729,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 729,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 745,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 745,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 762,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 762,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-04T10:01:40.395819+00:00"
+}
