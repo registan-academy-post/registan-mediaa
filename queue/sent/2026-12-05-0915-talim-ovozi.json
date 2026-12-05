@@ -1,0 +1,215 @@
+{
+ "id": "2026-12-05-0915-talim-ovozi",
+ "not_before": "2026-12-05T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-05/0915_talim_ovozi.jpg",
+    "caption": "📱 <b>«TA'LIM OVOZI»: ENDI MUAMMONI TO'G'RIDAN VAZIRLIKKA YETKAZISH MUMKIN</b>\n\nO'zbekistonda <b>«Ta'lim ovozi»</b> tizimi ishga tushirildi. Endi har bir maktab, bog'cha, kollej va OTM kirish qismida <b>o'z QR-kodi</b> bo'ladi 👇\n\n📷 <b>QR-kodni skanerlang</b> — shu muassasa sahifasi ochiladi\n✍️ <b>Shikoyat yoki taklif yozing</b> — rasm, video, hujjat ham biriktirish mumkin\n📞 <b>Javob olish uchun</b> ism va telefon raqamingizni qoldiring\n🌐 <b>Tillar:</b> o'zbek, rus, qoraqalpoq\n\n💡 Binoda QR-kod bo'lmasa — muassasa rahbariyatidan uni osib qo'yishni so'rash mumkin.\n\n👨‍👩‍👧 Ota-onalar, o'quvchilar va o'qituvchilar uchun foydali — <b>yaqinlaringizga ham ulashing!</b>\n\n<i>Manba: zamin.uz, nuz.uz, tafs.uz (1–3-dekabr)</i>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3855,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796444203,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDw9rE5Arsu4Nsbr1WrU4UrQxtGLEdwAC9Q9rGyT2pVAyluRa5e-76QEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD9Q9rGyT2pVB4",
+      "file_size": 1473,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDw9rE5Arsu4Nsbr1WrU4UrQxtGLEdwAC9Q9rGyT2pVAyluRa5e-76QEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD9Q9rGyT2pVBy",
+      "file_size": 15574,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDw9rE5Arsu4Nsbr1WrU4UrQxtGLEdwAC9Q9rGyT2pVAyluRa5e-76QEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD9Q9rGyT2pVB9",
+      "file_size": 52908,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDw9rE5Arsu4Nsbr1WrU4UrQxtGLEdwAC9Q9rGyT2pVAyluRa5e-76QEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD9Q9rGyT2pVB-",
+      "file_size": 93227,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDw9rE5Arsu4Nsbr1WrU4UrQxtGLEdwAC9Q9rGyT2pVAyluRa5e-76QEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD9Q9rGyT2pVB8",
+      "file_size": 215451,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "📱 «TA'LIM OVOZI»: ENDI MUAMMONI TO'G'RIDAN VAZIRLIKKA YETKAZISH MUMKIN\n\nO'zbekistonda «Ta'lim ovozi» tizimi ishga tushirildi. Endi har bir maktab, bog'cha, kollej va OTM kirish qismida o'z QR-kodi bo'ladi 👇\n\n📷 QR-kodni skanerlang — shu muassasa sahifasi ochiladi\n✍️ Shikoyat yoki taklif yozing — rasm, video, hujjat ham biriktirish mumkin\n📞 Javob olish uchun ism va telefon raqamingizni qoldiring\n🌐 Tillar: o'zbek, rus, qoraqalpoq\n\n💡 Binoda QR-kod bo'lmasa — muassasa rahbariyatidan uni osib qo'yishni so'rash mumkin.\n\n👨‍👩‍👧 Ota-onalar, o'quvchilar va o'qituvchilar uchun foydali — yaqinlaringizga ham ulashing!\n\nManba: zamin.uz, nuz.uz, tafs.uz (1–3-dekabr)\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 68,
+      "type": "bold"
+     },
+     {
+      "offset": 87,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 186,
+      "length": 11,
+      "type": "bold"
+     },
+     {
+      "offset": 213,
+      "length": 19,
+      "type": "bold"
+     },
+     {
+      "offset": 269,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 345,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 404,
+      "length": 7,
+      "type": "bold"
+     },
+     {
+      "offset": 591,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 622,
+      "length": 7,
+      "type": "italic"
+     },
+     {
+      "offset": 629,
+      "length": 8,
+      "type": "url"
+     },
+     {
+      "offset": 629,
+      "length": 8,
+      "type": "italic"
+     },
+     {
+      "offset": 637,
+      "length": 2,
+      "type": "italic"
+     },
+     {
+      "offset": 639,
+      "length": 6,
+      "type": "url"
+     },
+     {
+      "offset": 639,
+      "length": 6,
+      "type": "italic"
+     },
+     {
+      "offset": 645,
+      "length": 2,
+      "type": "italic"
+     },
+     {
+      "offset": 647,
+      "length": 7,
+      "type": "url"
+     },
+     {
+      "offset": 647,
+      "length": 7,
+      "type": "italic"
+     },
+     {
+      "offset": 654,
+      "length": 13,
+      "type": "italic"
+     },
+     {
+      "offset": 672,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 672,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 690,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 731,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 731,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 747,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 747,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 764,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 764,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-05T04:16:43.458330+00:00"
+}
