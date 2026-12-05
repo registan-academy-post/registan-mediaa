@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-05-1500-matematika-foiz",
+ "not_before": "2026-12-05T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-05/1500_matematika_foiz.jpg?v=1",
+    "caption": "🧮 <b>FOIZNI KALKULYATORSIZ, 5 SONIYADA HISOBLANG!</b> ⚡️\n\nImtihonda ham, do'konda chegirmada ham foiz kerak bo'ladi. Mana 4 ta sir 👇\n\n1️⃣ <b>10% — vergulni 1 xona chapga suring.</b> 240 ning 10% i = 24\n\n2️⃣ <b>5% — 10% ning yarmi.</b> 240 ning 5% i = 12\n\n3️⃣ <b>15% = 10% + 5%.</b> 240 ning 15% i = 24 + 12 = 36\n\n4️⃣ <b>Joyini almashtiring!</b> a ning b% i = b ning a% i. 25 ning 8% i qiyinmi? 8 ning 25% i (ya'ni choragi) = <b>2</b>\n\n🎯 <b>Sinab ko'ring: 360 ning 25% i nechchi? Javobni izohda yozing</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3858,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796464908,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxJrE-EMoeeFXnuc4gbXnYyz0An0WgACbRBrG4ONpVCvUYMeTTtgugEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADbRBrG4ONpVB4",
+      "file_size": 1435,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxJrE-EMoeeFXnuc4gbXnYyz0An0WgACbRBrG4ONpVCvUYMeTTtgugEAAwIAA20AAz0E",
+      "file_unique_id": "AQADbRBrG4ONpVBy",
+      "file_size": 16283,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxJrE-EMoeeFXnuc4gbXnYyz0An0WgACbRBrG4ONpVCvUYMeTTtgugEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADbRBrG4ONpVB9",
+      "file_size": 52341,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxJrE-EMoeeFXnuc4gbXnYyz0An0WgACbRBrG4ONpVCvUYMeTTtgugEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADbRBrG4ONpVB-",
+      "file_size": 91886,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxJrE-EMoeeFXnuc4gbXnYyz0An0WgACbRBrG4ONpVCvUYMeTTtgugEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADbRBrG4ONpVB8",
+      "file_size": 212339,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧮 FOIZNI KALKULYATORSIZ, 5 SONIYADA HISOBLANG! ⚡️\n\nImtihonda ham, do'konda chegirmada ham foiz kerak bo'ladi. Mana 4 ta sir 👇\n\n1️⃣ 10% — vergulni 1 xona chapga suring. 240 ning 10% i = 24\n\n2️⃣ 5% — 10% ning yarmi. 240 ning 5% i = 12\n\n3️⃣ 15% = 10% + 5%. 240 ning 15% i = 24 + 12 = 36\n\n4️⃣ Joyini almashtiring! a ning b% i = b ning a% i. 25 ning 8% i qiyinmi? 8 ning 25% i (ya'ni choragi) = 2\n\n🎯 Sinab ko'ring: 360 ning 25% i nechchi? Javobni izohda yozing 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 44,
+      "type": "bold"
+     },
+     {
+      "offset": 133,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 195,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 240,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 291,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 392,
+      "length": 1,
+      "type": "bold"
+     },
+     {
+      "offset": 398,
+      "length": 60,
+      "type": "bold"
+     },
+     {
+      "offset": 466,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 466,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 484,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 525,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 525,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 541,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 541,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 558,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 558,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-05T10:01:48.164990+00:00"
+}
