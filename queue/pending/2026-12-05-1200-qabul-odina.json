@@ -12,12 +12,5 @@
    }
   }
  ],
- "results": [
-  {
-   "ok": false,
-   "error_code": 400,
-   "description": "Bad Request: failed to get HTTP URL content"
-  }
- ],
  "posted_at": "2026-12-05T07:02:10.772041+00:00"
 }
