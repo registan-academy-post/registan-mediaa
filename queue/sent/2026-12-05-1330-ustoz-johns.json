@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-05-1330-ustoz-johns",
+ "not_before": "2026-12-05T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-05/1330_ustoz_johns.jpg?v=1",
+    "caption": "👋 <b>USTOZ BILAN TANISHUV: MR JOHNS</b> 🇬🇧\n\n🎓 <b>IELTS / CEFR Instructor</b>\n🏅 <b>IELTS 8.5 · CEFR C1</b>\n⏳ <b>Tajriba: 8 yil</b>\n👥 <b>1200+ o'quvchi</b>\n\n📚 <b>Guruhlari:</b>\n• <b>Beginner</b> — toq kunlar (Du/Chor/Ju), 10:00–11:30\n• <b>Elementary</b> — juft kunlar (Se/Pay/Sha), 19:00–20:30\n• <b>Pre-Intermediate</b> — juft kunlar, 10:00–11:30 va 17:30–19:00\n• <b>Intermediate</b> — juft kunlar, 08:30–10:00\n• <b>IELTS</b> — toq kunlar, 08:30–10:00 va 19:00–20:30\n• <b>Kids Level 1</b> — toq kunlar, 17:30–19:00\n\n💬 <b>Mr Johns bilan o'qiganmisiz? Izohda fikringizni yozing</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3857,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796459521,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxFrE8wAAddWNwZ7L2eb9IAdG0RWhNwAApARaxuPEZ1QBlnXiHYdNT8BAAMCAANzAAM9BA",
+      "file_unique_id": "AQADkBFrG48RnVB4",
+      "file_size": 1401,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxFrE8wAAddWNwZ7L2eb9IAdG0RWhNwAApARaxuPEZ1QBlnXiHYdNT8BAAMCAANtAAM9BA",
+      "file_unique_id": "AQADkBFrG48RnVBy",
+      "file_size": 16817,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxFrE8wAAddWNwZ7L2eb9IAdG0RWhNwAApARaxuPEZ1QBlnXiHYdNT8BAAMCAAN4AAM9BA",
+      "file_unique_id": "AQADkBFrG48RnVB9",
+      "file_size": 65156,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxFrE8wAAddWNwZ7L2eb9IAdG0RWhNwAApARaxuPEZ1QBlnXiHYdNT8BAAMCAAN5AAM9BA",
+      "file_unique_id": "AQADkBFrG48RnVB-",
+      "file_size": 130343,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxFrE8wAAddWNwZ7L2eb9IAdG0RWhNwAApARaxuPEZ1QBlnXiHYdNT8BAAMCAAN3AAM9BA",
+      "file_unique_id": "AQADkBFrG48RnVB8",
+      "file_size": 343335,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "👋 USTOZ BILAN TANISHUV: MR JOHNS 🇬🇧\n\n🎓 IELTS / CEFR Instructor\n🏅 IELTS 8.5 · CEFR C1\n⏳ Tajriba: 8 yil\n👥 1200+ o'quvchi\n\n📚 Guruhlari:\n• Beginner — toq kunlar (Du/Chor/Ju), 10:00–11:30\n• Elementary — juft kunlar (Se/Pay/Sha), 19:00–20:30\n• Pre-Intermediate — juft kunlar, 10:00–11:30 va 17:30–19:00\n• Intermediate — juft kunlar, 08:30–10:00\n• IELTS — toq kunlar, 08:30–10:00 va 19:00–20:30\n• Kids Level 1 — toq kunlar, 17:30–19:00\n\n💬 Mr Johns bilan o'qiganmisiz? Izohda fikringizni yozing 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 30,
+      "type": "bold"
+     },
+     {
+      "offset": 43,
+      "length": 23,
+      "type": "bold"
+     },
+     {
+      "offset": 70,
+      "length": 19,
+      "type": "bold"
+     },
+     {
+      "offset": 92,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 110,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 129,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 142,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 192,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 245,
+      "length": 16,
+      "type": "bold"
+     },
+     {
+      "offset": 306,
+      "length": 12,
+      "type": "bold"
+     },
+     {
+      "offset": 348,
+      "length": 5,
+      "type": "bold"
+     },
+     {
+      "offset": 397,
+      "length": 12,
+      "type": "bold"
+     },
+     {
+      "offset": 440,
+      "length": 54,
+      "type": "bold"
+     },
+     {
+      "offset": 502,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 502,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 520,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 561,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 561,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 577,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 577,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 594,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 594,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-05T08:32:01.147230+00:00"
+}
