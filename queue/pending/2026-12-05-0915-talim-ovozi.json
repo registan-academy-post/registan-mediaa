@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-05-0915-talim-ovozi",
+ "not_before": "2026-12-05T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-05/0915_talim_ovozi.jpg",
+    "caption": "📱 <b>«TA'LIM OVOZI»: ENDI MUAMMONI TO'G'RIDAN VAZIRLIKKA YETKAZISH MUMKIN</b>\n\nO'zbekistonda <b>«Ta'lim ovozi»</b> tizimi ishga tushirildi. Endi har bir maktab, bog'cha, kollej va OTM kirish qismida <b>o'z QR-kodi</b> bo'ladi 👇\n\n📷 <b>QR-kodni skanerlang</b> — shu muassasa sahifasi ochiladi\n✍️ <b>Shikoyat yoki taklif yozing</b> — rasm, video, hujjat ham biriktirish mumkin\n📞 <b>Javob olish uchun</b> ism va telefon raqamingizni qoldiring\n🌐 <b>Tillar:</b> o'zbek, rus, qoraqalpoq\n\n💡 Binoda QR-kod bo'lmasa — muassasa rahbariyatidan uni osib qo'yishni so'rash mumkin.\n\n👨‍👩‍👧 Ota-onalar, o'quvchilar va o'qituvchilar uchun foydali — <b>yaqinlaringizga ham ulashing!</b>\n\n<i>Manba: zamin.uz, nuz.uz, tafs.uz (1–3-dekabr)</i>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}

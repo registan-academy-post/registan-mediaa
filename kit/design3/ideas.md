@@ -5,9 +5,10 @@ Qoidalar: faqat haqiqiy, manbasi bor yangilik (rasmiy manba yoki 2 ta mustaqil O
 Ishlatilganini [x] qiling va sanasini yozing.
 
 ## Yangiliklar navbati (eng yangisi tepada)
+- [ ] Hisob palatasi (gazeta.uz, 4-dekabr): maktablarning 23,7% (2427 ta) 1,5 baravardan ko'p yuklama bilan; bog'chaga 1,7 mln bola navbatda.
 - [x] (4-dekabr 09:15: "oxirgi hafta rejasi", sanasiz — rasmiy sana topilmadi) Milliy sertifikat (CEFR) ingliz tili: 12–14-dekabr sessiyasi (ro'yxat 27-noyabrda yopilgan). B1/B2/C1; IELTS 5.5+ = B2.
       Manba: testmakon.uz, 5ball.uz (norasmiy) — post oldidan uzbmb.uz / my.gov.uz da tekshiring. G'oya: "CEFR ga 9 kun qoldi: oxirgi hafta rejasi" (3–4-dekabr).
-- [ ] "Ta'lim ovozi": maktab/OTM kirishidagi QR-kod orqali shikoyat va taklif to'g'ridan vazirlikka (o'zbek, rus, qoraqalpoq). Manba: zamin.uz, 3-dekabr. Tekshirish: uzedu.uz.
+- [x] (5-dekabr 09:15) "Ta'lim ovozi": maktab/OTM kirishidagi QR-kod orqali shikoyat va taklif to'g'ridan vazirlikka (o'zbek, rus, qoraqalpoq). Manba: zamin.uz, 3-dekabr. Tekshirish: uzedu.uz.
 - [ ] Qishki ta'til 28-dekabrdan (infoedu.uz). G'oya: "Ta'tilda 14 kunlik ingliz tili challenge" (20-dekabr atrofida).
 - [ ] 5–11-sinflar uchun 5 kunlik hafta ko'rib chiqilmayapti; parlamentda 12 yillik ta'lim muhokamasi (gazeta.uz, 3-dekabr).
 - [ ] 1-dekabrdan: har tumanda kamida 1 maktabda voleybol klubi (VMQ 641, talimxabarlari.uz).
