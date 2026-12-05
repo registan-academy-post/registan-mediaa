@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-05-1500-matematika-foiz",
+ "not_before": "2026-12-05T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-05/1500_matematika_foiz.jpg?v=1",
+    "caption": "🧮 <b>FOIZNI KALKULYATORSIZ, 5 SONIYADA HISOBLANG!</b> ⚡️\n\nImtihonda ham, do'konda chegirmada ham foiz kerak bo'ladi. Mana 4 ta sir 👇\n\n1️⃣ <b>10% — vergulni 1 xona chapga suring.</b> 240 ning 10% i = 24\n\n2️⃣ <b>5% — 10% ning yarmi.</b> 240 ning 5% i = 12\n\n3️⃣ <b>15% = 10% + 5%.</b> 240 ning 15% i = 24 + 12 = 36\n\n4️⃣ <b>Joyini almashtiring!</b> a ning b% i = b ning a% i. 25 ning 8% i qiyinmi? 8 ning 25% i (ya'ni choragi) = <b>2</b>\n\n🎯 <b>Sinab ko'ring: 360 ning 25% i nechchi? Javobni izohda yozing</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
