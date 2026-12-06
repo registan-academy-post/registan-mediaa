@@ -5,6 +5,11 @@ Qoidalar: faqat haqiqiy, manbasi bor yangilik (rasmiy manba yoki 2 ta mustaqil O
 Ishlatilganini [x] qiling va sanasini yozing.
 
 ## Yangiliklar navbati (eng yangisi tepada)
+- [ ] (6-dekabr trend) Milliy sertifikat dekabr sessiyasi: chet tillari (multilevel) 12–14-dekabr; huquqshunoslik 23-dek (birinchi marta, VMQ 411, 29-iyul);
+      geografiya 25-dek; ona tili/rus tili va adabiyot 26–28-dek; tarix 29-dek. Manba: infoedu.uz, uzexam.uz (norasmiy, sanalar biroz farq qiladi) — uzbmb.uz da tekshiring.
+      G'oya: "Imtihon kuni: 5 ta qoida" (11-dekabr 09:15) va "Natija kutayotganlarga" (15-dekabr).
+- [ ] Toshkentda dekabrda STEAM AHEAD Global Finals 2026 xalqaro olimpiadasi: 40+ davlatdan 3000+ ishtirokchi kutilmoqda (uzdaily.uz, avgust). Sanani tekshirib post.
+- [ ] Nukusda Abu Rayhon Beruniy xalqaro olimpiadasi (ARBIÇO 2026) noyabrda ochildi (gov.uz/edu). G'oya: "Beruniy kim bo'lgan? 3 fakt" (matematika/fan tarixi).
 - [ ] Hisob palatasi (gazeta.uz, 4-dekabr): maktablarning 23,7% (2427 ta) 1,5 baravardan ko'p yuklama bilan; bog'chaga 1,7 mln bola navbatda.
 - [x] (4-dekabr 09:15: "oxirgi hafta rejasi", sanasiz — rasmiy sana topilmadi) Milliy sertifikat (CEFR) ingliz tili: 12–14-dekabr sessiyasi (ro'yxat 27-noyabrda yopilgan). B1/B2/C1; IELTS 5.5+ = B2.
       Manba: testmakon.uz, 5ball.uz (norasmiy) — post oldidan uzbmb.uz / my.gov.uz da tekshiring. G'oya: "CEFR ga 9 kun qoldi: oxirgi hafta rejasi" (3–4-dekabr).
@@ -20,3 +25,14 @@ Ishlatilganini [x] qiling va sanasini yozing.
 - "Qaysi so'z ortiqcha?" · "Qaysi to'g'ri yozilgan: recieve / receive?" · Emoji topishmoq (🌧🐱🐶 = raining cats and dogs)
 - Qishki: "Qor parchasi inglizcha?" · ruscha "Мороз и солнце" · Yangi yil oldidan "2027 maqsadlaringizni inglizcha yozing"
 - Haftalik "IQ chempion": eng ko'p to'g'ri javob yozganlar (faqat haqiqiy izohlardan, soxta ism yo'q)
+
+## Keyingi hafta rejasi (7–13-dekabr) — 6-dekabr trend tahlili
+O'tgan hafta (30-noy–6-dek): hero 8, split 5, poster 4, results 2, quote 1, puzzle 1 — hero ko'p; quote/puzzle ko'proq ishlatilsin.
+Kind: maslahat 4, izoh-savol 4, test e'lon/natija 6, qabul 3, ustoz 3, yangilik/foydali 2, kun iborasi 2. Natija postlari eng jonli (rus testida 6 qatnashchi).
+- Du 7: 08:00 Yangi hafta (test jadvali: Se ingliz, Pay matematika, Sha rus) · 09:15 Hisob palatasi: maktablar yuklamasi (quote yoki poster).
+- Se 8: 09:15 "CEFR imtihoniga 4 kun: oxirgi tayyorgarlik" · 13:30 viktorina · 19:30 ingliz testi e'loni.
+- Chor 9: 09:15 Dunyo: AI va maktab (Nyu-York pauzasi) — ota-onalarga 3 qoida.
+- Pay 10: 09:15 "Beruniy kim bo'lgan? 3 fakt" (puzzle/quote) · 19:30 matematika e'loni.
+- Ju 11: 09:15 "Imtihon kuni: 5 ta qoida" (12–14-dek multilevel oldidan).
+- Sha 12: 09:15 Qishki kun iborasi (quote) · 19:30 rus e'loni.
+- Ya 13: 09:15 Milliy sertifikat dekabr jadvali (huquqshunoslik birinchi marta) · 19:30 rus natija.
