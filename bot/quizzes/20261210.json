@@ -1,0 +1,176 @@
+{
+ "id": "20261210",
+ "title": "Matematika: mantiq va hisob",
+ "opens": "2026-12-10 19:30",
+ "closes": "2026-12-11 19:30",
+ "limit_min": 15,
+ "point": 2.5,
+ "topics": "Foiz, EKUB va EKUK, tenglama, ketma-ket foiz o'zgarishi, yig'indi formulasi, qisqa ko'paytirish, harakat masalasi, amallar tartibi, daraja, kombinatorika, perimetr va yuz, kasrlar, yosh masalasi",
+ "questions": [
+  {
+   "q": "360 ning 25% i nechaga teng?",
+   "o": [
+    "80",
+    "90",
+    "72",
+    "100"
+   ],
+   "c": 1,
+   "e": "25% = 1/4. 360 : 4 = 90."
+  },
+  {
+   "q": "84 va 126 sonlarining EKUB i nechaga teng?",
+   "o": [
+    "21",
+    "14",
+    "42",
+    "28"
+   ],
+   "c": 2,
+   "e": "84 = 2·42, 126 = 3·42. EKUB = 42."
+  },
+  {
+   "q": "84 va 126 sonlarining EKUK i nechaga teng?",
+   "o": [
+    "252",
+    "504",
+    "378",
+    "168"
+   ],
+   "c": 0,
+   "e": "EKUK = 84·126 : EKUB = 10584 : 42 = 252."
+  },
+  {
+   "q": "3x + 5 = 35 bo'lsa, x = ?",
+   "o": [
+    "12",
+    "10",
+    "8",
+    "15"
+   ],
+   "c": 1,
+   "e": "3x = 30, x = 10."
+  },
+  {
+   "q": "Narx avval 10% oshdi, keyin 10% kamaydi. 1200 so'mlik mahsulot oxirida necha so'm bo'ladi?",
+   "o": [
+    "1200",
+    "1188",
+    "1212",
+    "1080"
+   ],
+   "c": 1,
+   "e": "1200·1,1 = 1320; 1320·0,9 = 1188. Narx 1% ga arzonlashadi."
+  },
+  {
+   "q": "1 dan 50 gacha bo'lgan barcha natural sonlar yig'indisi?",
+   "o": [
+    "1250",
+    "1275",
+    "1300",
+    "2550"
+   ],
+   "c": 1,
+   "e": "n(n+1)/2 = 50·51/2 = 1275."
+  },
+  {
+   "q": "17² − 13² = ?",
+   "o": [
+    "16",
+    "120",
+    "100",
+    "140"
+   ],
+   "c": 1,
+   "e": "a² − b² = (a−b)(a+b) = 4·30 = 120."
+  },
+  {
+   "q": "Avtomobil 60 km/soat tezlikda 2,5 soat yurdi. Necha km yo'l bosdi?",
+   "o": [
+    "120",
+    "150",
+    "140",
+    "160"
+   ],
+   "c": 1,
+   "e": "S = v·t = 60·2,5 = 150 km."
+  },
+  {
+   "q": "7·8 − 3·(4 + 2) = ?",
+   "o": [
+    "38",
+    "282",
+    "48",
+    "32"
+   ],
+   "c": 0,
+   "e": "Avval qavs: 4+2=6; 7·8=56, 3·6=18; 56−18 = 38."
+  },
+  {
+   "q": "2¹⁰ = ?",
+   "o": [
+    "512",
+    "1000",
+    "1024",
+    "2048"
+   ],
+   "c": 2,
+   "e": "2¹⁰ = 1024."
+  },
+  {
+   "q": "5 kishidan 3 kishilik navbat (tartib muhim) necha xil usulda tuziladi?",
+   "o": [
+    "10",
+    "15",
+    "60",
+    "125"
+   ],
+   "c": 2,
+   "e": "Joylashtirish: 5·4·3 = 60."
+  },
+  {
+   "q": "To'g'ri to'rtburchakning bo'yi 12 sm, perimetri 40 sm. Yuzi necha sm²?",
+   "o": [
+    "96",
+    "80",
+    "48",
+    "120"
+   ],
+   "c": 0,
+   "e": "Eni = 40:2 − 12 = 8 sm. Yuzi = 12·8 = 96 sm²."
+  },
+  {
+   "q": "Sinfda 30 o'quvchi bor, qizlar o'g'il bolalardan 6 ta ko'p. Qizlar nechta?",
+   "o": [
+    "12",
+    "15",
+    "18",
+    "24"
+   ],
+   "c": 2,
+   "e": "o' + (o'+6) = 30, o' = 12; qizlar = 18."
+  },
+  {
+   "q": "3/4 + 5/6 = ?",
+   "o": [
+    "8/10",
+    "19/12",
+    "15/24",
+    "4/5"
+   ],
+   "c": 1,
+   "e": "Umumiy maxraj 12: 9/12 + 10/12 = 19/12."
+  },
+  {
+   "q": "Ota 40 yoshda, o'g'li 10 yoshda. Necha yildan keyin ota o'g'lidan 3 marta katta bo'ladi?",
+   "o": [
+    "3",
+    "5",
+    "10",
+    "15"
+   ],
+   "c": 1,
+   "e": "40+x = 3(10+x) → 40+x = 30+3x → x = 5. Tekshiruv: 45 = 3·15."
+  }
+ ]
+}

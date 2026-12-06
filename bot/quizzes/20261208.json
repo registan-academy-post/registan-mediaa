@@ -1,0 +1,176 @@
+{
+ "id": "20261208",
+ "title": "Ingliz tili: A2–B1 grammatika",
+ "opens": "2026-12-08 19:30",
+ "closes": "2026-12-09 19:30",
+ "limit_min": 15,
+ "point": 2.5,
+ "topics": "Present Perfect va Past Simple, First Conditional, qiyosiy va orttirma daraja, Passive, who/which, used to / be used to, much/many, have to, to-infinitive, since/for, Past Continuous, ko'chirma gap",
+ "questions": [
+  {
+   "q": "I ___ to London twice, but I want to go again.",
+   "o": [
+    "went",
+    "have been",
+    "was",
+    "have gone"
+   ],
+   "c": 1,
+   "e": "Tajriba (necha marta) — Present Perfect: have been. «have gone» = ketgan va hali qaytmagan."
+  },
+  {
+   "q": "We ___ the film yesterday evening.",
+   "o": [
+    "have watched",
+    "watch",
+    "watched",
+    "had watch"
+   ],
+   "c": 2,
+   "e": "«yesterday» — aniq o'tgan vaqt: Past Simple (watched)."
+  },
+  {
+   "q": "If it ___ tomorrow, we will stay at home.",
+   "o": [
+    "will snow",
+    "snows",
+    "snowed",
+    "is snow"
+   ],
+   "c": 1,
+   "e": "First Conditional: If + Present Simple, will + fe'l. If it snows..."
+  },
+  {
+   "q": "This is ___ book I have ever read.",
+   "o": [
+    "the most interesting",
+    "more interesting",
+    "most interesting",
+    "the more interesting"
+   ],
+   "c": 0,
+   "e": "«ever» bilan orttirma daraja: the most interesting."
+  },
+  {
+   "q": "My brother is two years ___ than me.",
+   "o": [
+    "old",
+    "oldest",
+    "older",
+    "more old"
+   ],
+   "c": 2,
+   "e": "Qiyosiy daraja + than: older than."
+  },
+  {
+   "q": "The bridge ___ in 1995.",
+   "o": [
+    "built",
+    "was built",
+    "has built",
+    "is building"
+   ],
+   "c": 1,
+   "e": "Majhul nisbat (Passive), o'tgan zamon: was built."
+  },
+  {
+   "q": "The woman ___ lives next door is a doctor.",
+   "o": [
+    "which",
+    "who",
+    "whose",
+    "what"
+   ],
+   "c": 1,
+   "e": "Odam haqida relative clause: who."
+  },
+  {
+   "q": "I'm not used to ___ up so early.",
+   "o": [
+    "get",
+    "got",
+    "getting",
+    "to get"
+   ],
+   "c": 2,
+   "e": "«be used to» dan keyin -ing: used to getting up."
+  },
+  {
+   "q": "When I was a child, I ___ play football every day.",
+   "o": [
+    "used to",
+    "use to",
+    "was used to",
+    "am used to"
+   ],
+   "c": 0,
+   "e": "O'tmishdagi odat: used to + fe'l."
+  },
+  {
+   "q": "There isn't ___ milk in the fridge.",
+   "o": [
+    "many",
+    "some",
+    "a few",
+    "much"
+   ],
+   "c": 3,
+   "e": "Sanalmaydigan ot (milk) + inkor: much."
+  },
+  {
+   "q": "You ___ wear a uniform at our school — it's a rule.",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "have to",
+    "needn't"
+   ],
+   "c": 2,
+   "e": "Qoida/majburiyat: have to (yoki must)."
+  },
+  {
+   "q": "She decided ___ a new language this winter.",
+   "o": [
+    "learning",
+    "to learn",
+    "learn",
+    "learned"
+   ],
+   "c": 1,
+   "e": "decide + to-infinitive: decided to learn."
+  },
+  {
+   "q": "I have lived here ___ 2020.",
+   "o": [
+    "for",
+    "since",
+    "from",
+    "during"
+   ],
+   "c": 1,
+   "e": "Aniq boshlanish nuqtasi bilan since: since 2020."
+  },
+  {
+   "q": "While I ___ home, it started to snow.",
+   "o": [
+    "walked",
+    "was walking",
+    "am walking",
+    "have walked"
+   ],
+   "c": 1,
+   "e": "Davom etayotgan o'tgan ish + to'satdan voqea: was walking (Past Continuous)."
+  },
+  {
+   "q": "He asked me where ___.",
+   "o": [
+    "do I live",
+    "I lived",
+    "did I live",
+    "I am live"
+   ],
+   "c": 1,
+   "e": "Ko'chirma gapda so'z tartibi oddiy: where I lived."
+  }
+ ]
+}
