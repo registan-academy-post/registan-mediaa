@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-06-0915-snowed-under",
+ "not_before": "2026-12-06T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-06/0915_snowed_under.jpg?v=1",
+    "caption": "❄️🇬🇧 <b>KUN IBORASI: SNOWED UNDER</b> 🇬🇧❄️\n\n📖 <b>Ma'nosi:</b> ishi (yoki vazifasi) shunchalik ko'pki, xuddi qor ostida qolgandek — <b>ishi boshidan oshib ketgan</b>.\n\n✍️ <b>Misollar:</b>\n• <i>I'm snowed under with homework this week.</i> — Bu hafta uy vazifam boshimdan oshib ketgan.\n• <i>Sorry, I can't come — I'm snowed under at work.</i> — Kechirasiz, kela olmayman, ishim juda ko'p.\n\n💡 <b>Eslab qoling:</b> odatda <b>be snowed under (with something)</b> shaklida ishlatiladi. Speaking'da juda tabiiy eshitiladi.\n\n💬 <b>Siz bugun nima bilan «snowed under»siz? Izohda inglizcha bitta gap yozing</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3861,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796530607,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxVrFOGvsLxduYrZLGMi2yPYbqg_TgACAxJrG4yxrVD0jDAGS_RIFgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADAxJrG4yxrVB4",
+      "file_size": 1236,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxVrFOGvsLxduYrZLGMi2yPYbqg_TgACAxJrG4yxrVD0jDAGS_RIFgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADAxJrG4yxrVBy",
+      "file_size": 13053,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxVrFOGvsLxduYrZLGMi2yPYbqg_TgACAxJrG4yxrVD0jDAGS_RIFgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADAxJrG4yxrVB9",
+      "file_size": 43053,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxVrFOGvsLxduYrZLGMi2yPYbqg_TgACAxJrG4yxrVD0jDAGS_RIFgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADAxJrG4yxrVB-",
+      "file_size": 79703,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxVrFOGvsLxduYrZLGMi2yPYbqg_TgACAxJrG4yxrVD0jDAGS_RIFgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADAxJrG4yxrVB8",
+      "file_size": 179437,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🇬🇧 KUN IBORASI: SNOWED UNDER 🇬🇧❄️\n\n📖 Ma'nosi: ishi (yoki vazifasi) shunchalik ko'pki, xuddi qor ostida qolgandek — ishi boshidan oshib ketgan.\n\n✍️ Misollar:\n• I'm snowed under with homework this week. — Bu hafta uy vazifam boshimdan oshib ketgan.\n• Sorry, I can't come — I'm snowed under at work. — Kechirasiz, kela olmayman, ishim juda ko'p.\n\n💡 Eslab qoling: odatda be snowed under (with something) shaklida ishlatiladi. Speaking'da juda tabiiy eshitiladi.\n\n💬 Siz bugun nima bilan «snowed under»siz? Izohda inglizcha bitta gap yozing 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 44,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 122,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 154,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 166,
+      "length": 41,
+      "type": "italic"
+     },
+     {
+      "offset": 256,
+      "length": 47,
+      "type": "italic"
+     },
+     {
+      "offset": 354,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 375,
+      "length": 32,
+      "type": "bold"
+     },
+     {
+      "offset": 470,
+      "length": 73,
+      "type": "bold"
+     },
+     {
+      "offset": 551,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 551,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 569,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 610,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 610,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 626,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 626,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 643,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 643,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-06T04:16:47.501408+00:00"
+}
