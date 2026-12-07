@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-07-1330-ustoz-odinaxon",
+ "not_before": "2026-12-07T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-07/1330_ustoz_odinaxon.jpg?v=1",
+    "caption": "👩‍🏫 <b>USTOZ BILAN TANISHUV</b>\n\n🇷🇺 <b>Odinaxon Akromxo'jayeva — rus tili ustozi</b>\n\n🏅 <b>Tajriba: 3 yil</b>\n\n📚 <b>Guruhlari (juft kunlar: Seshanba, Payshanba, Shanba):</b>\n• Russkiy razgovor — 09:00–10:30\n• Pochemuchka — 10:30–12:00\n• Russkiy razgovor — 17:00–18:30\n\n🗣 <b>Ruscha erkin gapirishni darsning birinchi kunidan boshlaymiz!</b>\n\n🎁 <b>Birinchi dars mutlaqo bepul!</b>\n\n⚡️ <b>Guruhda joylar soni cheklangan, shoshiling!</b>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3869,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796632311,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDx1rFm73pVdM7Qf4gu0oosEk18xMywACoxBrG6jttFCw-vpjETvPhAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADoxBrG6jttFB4",
+      "file_size": 1320,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDx1rFm73pVdM7Qf4gu0oosEk18xMywACoxBrG6jttFCw-vpjETvPhAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADoxBrG6jttFBy",
+      "file_size": 14085,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDx1rFm73pVdM7Qf4gu0oosEk18xMywACoxBrG6jttFCw-vpjETvPhAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADoxBrG6jttFB9",
+      "file_size": 47484,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDx1rFm73pVdM7Qf4gu0oosEk18xMywACoxBrG6jttFCw-vpjETvPhAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADoxBrG6jttFB-",
+      "file_size": 83972,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDx1rFm73pVdM7Qf4gu0oosEk18xMywACoxBrG6jttFCw-vpjETvPhAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADoxBrG6jttFB8",
+      "file_size": 196987,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "👩‍🏫 USTOZ BILAN TANISHUV\n\n🇷🇺 Odinaxon Akromxo'jayeva — rus tili ustozi\n\n🏅 Tajriba: 3 yil\n\n📚 Guruhlari (juft kunlar: Seshanba, Payshanba, Shanba):\n• Russkiy razgovor — 09:00–10:30\n• Pochemuchka — 10:30–12:00\n• Russkiy razgovor — 17:00–18:30\n\n🗣 Ruscha erkin gapirishni darsning birinchi kunidan boshlaymiz!\n\n🎁 Birinchi dars mutlaqo bepul!\n\n⚡️ Guruhda joylar soni cheklangan, shoshiling!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 6,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 33,
+      "length": 41,
+      "type": "bold"
+     },
+     {
+      "offset": 79,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 98,
+      "length": 53,
+      "type": "bold"
+     },
+     {
+      "offset": 250,
+      "length": 61,
+      "type": "bold"
+     },
+     {
+      "offset": 316,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 349,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 397,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 397,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 423,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 423,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 441,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 482,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 482,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 498,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 498,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 515,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 515,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-07T08:31:51.895012+00:00"
+}
