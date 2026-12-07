@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-07-0915-hisob-palatasi",
+ "not_before": "2026-12-07T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-07/0915_hisob_palatasi.jpg?v=1",
+    "caption": "🏫 <b>Har 4-maktabda sinflar to'lib ketgan</b>\n\nHisob palatasi ma'lumotlari:\n\n📌 <b>2427 ta maktabda (23,7%)</b> o'quvchilar soni maktab quvvatidan 1,5 baravardan ko'p.\n📌 Andijon shahridagi ayrim maktablarda bu ko'rsatkich <b>2,5 baravardan</b> ham oshgan.\n📌 <b>1,7 mln ga yaqin bola</b> bog'chaga navbat kutmoqda.\n\n💬 Kichik guruhda har bir o'quvchiga e'tibor yetarli bo'ladi.\n\nFarzandingiz sinfida nechta o'quvchi bor? Izohda yozing 👇\n\nManba: <a href=\"https://www.gazeta.uz/oz/2026/12/04/schools/\">Gazeta.uz</a>, <a href=\"https://kun.uz/news/2026/12/05/har-tortinchi-maktabda-oquvchilar-soni-meyordan-15-baravar-kop-63593\">Kun.uz</a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3867,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796617004,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxtrFjMsaRsfiNS6LcKMcAeodFcEfgACeBFrG5CQtVCkM1EKDI55CgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADeBFrG5CQtVB4",
+      "file_size": 1530,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxtrFjMsaRsfiNS6LcKMcAeodFcEfgACeBFrG5CQtVCkM1EKDI55CgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADeBFrG5CQtVBy",
+      "file_size": 17289,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxtrFjMsaRsfiNS6LcKMcAeodFcEfgACeBFrG5CQtVCkM1EKDI55CgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADeBFrG5CQtVB9",
+      "file_size": 57706,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxtrFjMsaRsfiNS6LcKMcAeodFcEfgACeBFrG5CQtVCkM1EKDI55CgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADeBFrG5CQtVB-",
+      "file_size": 101714,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxtrFjMsaRsfiNS6LcKMcAeodFcEfgACeBFrG5CQtVCkM1EKDI55CgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADeBFrG5CQtVB8",
+      "file_size": 234700,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏫 Har 4-maktabda sinflar to'lib ketgan\n\nHisob palatasi ma'lumotlari:\n\n📌 2427 ta maktabda (23,7%) o'quvchilar soni maktab quvvatidan 1,5 baravardan ko'p.\n📌 Andijon shahridagi ayrim maktablarda bu ko'rsatkich 2,5 baravardan ham oshgan.\n📌 1,7 mln ga yaqin bola bog'chaga navbat kutmoqda.\n\n💬 Kichik guruhda har bir o'quvchiga e'tibor yetarli bo'ladi.\n\nFarzandingiz sinfida nechta o'quvchi bor? Izohda yozing 👇\n\nManba: Gazeta.uz, Kun.uz\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 74,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 210,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 240,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 420,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://www.gazeta.uz/oz/2026/12/04/schools/"
+     },
+     {
+      "offset": 431,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://kun.uz/news/2026/12/05/har-tortinchi-maktabda-oquvchilar-soni-meyordan-15-baravar-kop-63593"
+     },
+     {
+      "offset": 442,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 442,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 468,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 468,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 486,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 527,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 527,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 543,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 543,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 560,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 560,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-07T04:16:44.490519+00:00"
+}
