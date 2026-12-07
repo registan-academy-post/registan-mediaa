@@ -10,7 +10,7 @@ Ishlatilganini [x] qiling va sanasini yozing.
       G'oya: "Imtihon kuni: 5 ta qoida" (11-dekabr 09:15) va "Natija kutayotganlarga" (15-dekabr).
 - [ ] Toshkentda dekabrda STEAM AHEAD Global Finals 2026 xalqaro olimpiadasi: 40+ davlatdan 3000+ ishtirokchi kutilmoqda (uzdaily.uz, avgust). Sanani tekshirib post.
 - [ ] Nukusda Abu Rayhon Beruniy xalqaro olimpiadasi (ARBIÇO 2026) noyabrda ochildi (gov.uz/edu). G'oya: "Beruniy kim bo'lgan? 3 fakt" (matematika/fan tarixi).
-- [ ] Hisob palatasi (gazeta.uz, 4-dekabr): maktablarning 23,7% (2427 ta) 1,5 baravardan ko'p yuklama bilan; bog'chaga 1,7 mln bola navbatda.
+- [x] (7-dekabr 09:15) Hisob palatasi (gazeta.uz, 4-dekabr): maktablarning 23,7% (2427 ta) 1,5 baravardan ko'p yuklama bilan; bog'chaga 1,7 mln bola navbatda.
 - [x] (4-dekabr 09:15: "oxirgi hafta rejasi", sanasiz — rasmiy sana topilmadi) Milliy sertifikat (CEFR) ingliz tili: 12–14-dekabr sessiyasi (ro'yxat 27-noyabrda yopilgan). B1/B2/C1; IELTS 5.5+ = B2.
       Manba: testmakon.uz, 5ball.uz (norasmiy) — post oldidan uzbmb.uz / my.gov.uz da tekshiring. G'oya: "CEFR ga 9 kun qoldi: oxirgi hafta rejasi" (3–4-dekabr).
 - [x] (5-dekabr 09:15) "Ta'lim ovozi": maktab/OTM kirishidagi QR-kod orqali shikoyat va taklif to'g'ridan vazirlikka (o'zbek, rus, qoraqalpoq). Manba: zamin.uz, 3-dekabr. Tekshirish: uzedu.uz.
