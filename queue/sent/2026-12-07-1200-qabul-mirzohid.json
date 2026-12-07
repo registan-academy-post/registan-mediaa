@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-07-1200-qabul-mirzohid",
+ "not_before": "2026-12-07T12:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-07/1200_qabul_mirzohid.jpg?v=1",
+    "caption": "🎉🔥 <b>MATEMATIKA GURUHIGA QABUL OCHIQ!</b> 🔥🎉\n\n👨‍🏫 <b>Ustoz: Mirzohid Orziboyev</b>\n\n🏅 <b>Tajriba: 5 yil · Milliy sertifikat A+ · 300+ natija</b>\n\n📅 <b>Dars kunlari: Juft kunlar (Seshanba, Payshanba, Shanba)</b>\n\n⏰ <b>Soati: 16:00–18:00</b>\n\n🧮 <b>Mantiqiy fikrlash va masala yechish ko'nikmasini bosqichma-bosqich rivojlantiramiz!</b>\n\n🎁 <b>Birinchi dars mutlaqo bepul!</b>\n\n⚡️ <b>Guruhda joylar soni cheklangan, shoshiling!</b>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3868,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796626935,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxxrFln3aP6UN7z1C2xoKft8tw8K_gACehBrG6wLvVASRirbi1GhmQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADehBrG6wLvVB4",
+      "file_size": 1420,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxxrFln3aP6UN7z1C2xoKft8tw8K_gACehBrG6wLvVASRirbi1GhmQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADehBrG6wLvVBy",
+      "file_size": 16730,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxxrFln3aP6UN7z1C2xoKft8tw8K_gACehBrG6wLvVASRirbi1GhmQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADehBrG6wLvVB9",
+      "file_size": 54962,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxxrFln3aP6UN7z1C2xoKft8tw8K_gACehBrG6wLvVASRirbi1GhmQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADehBrG6wLvVB-",
+      "file_size": 100901,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDxxrFln3aP6UN7z1C2xoKft8tw8K_gACehBrG6wLvVASRirbi1GhmQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADehBrG6wLvVB8",
+      "file_size": 227932,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🎉🔥 MATEMATIKA GURUHIGA QABUL OCHIQ! 🔥🎉\n\n👨‍🏫 Ustoz: Mirzohid Orziboyev\n\n🏅 Tajriba: 5 yil · Milliy sertifikat A+ · 300+ natija\n\n📅 Dars kunlari: Juft kunlar (Seshanba, Payshanba, Shanba)\n\n⏰ Soati: 16:00–18:00\n\n🧮 Mantiqiy fikrlash va masala yechish ko'nikmasini bosqichma-bosqich rivojlantiramiz!\n\n🎁 Birinchi dars mutlaqo bepul!\n\n⚡️ Guruhda joylar soni cheklangan, shoshiling!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 32,
+      "type": "bold"
+     },
+     {
+      "offset": 50,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 80,
+      "length": 51,
+      "type": "bold"
+     },
+     {
+      "offset": 136,
+      "length": 55,
+      "type": "bold"
+     },
+     {
+      "offset": 195,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 218,
+      "length": 83,
+      "type": "bold"
+     },
+     {
+      "offset": 306,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 339,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 387,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 387,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 413,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 413,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 431,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 472,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 472,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 488,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 488,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 505,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 505,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-07T07:02:15.348415+00:00"
+}
