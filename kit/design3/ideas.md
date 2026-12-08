@@ -17,7 +17,7 @@ Ishlatilganini [x] qiling va sanasini yozing.
 - [ ] Qishki ta'til 28-dekabrdan (infoedu.uz). G'oya: "Ta'tilda 14 kunlik ingliz tili challenge" (20-dekabr atrofida).
 - [ ] 5–11-sinflar uchun 5 kunlik hafta ko'rib chiqilmayapti; parlamentda 12 yillik ta'lim muhokamasi (gazeta.uz, 3-dekabr).
 - [ ] 1-dekabrdan: har tumanda kamida 1 maktabda voleybol klubi (VMQ 641, talimxabarlari.uz).
-- [ ] Dunyo: AQShda ota-onalar Google ni maktablarga AI majburlagani uchun sudga berdi (Bloomberg, 1-dekabr); Nyu-York 0–8-sinflarda
+- [x] (8-dekabr 09:15, NY AI pauza qismi) Dunyo: AQShda ota-onalar Google ni maktablarga AI majburlagani uchun sudga berdi (Bloomberg, 1-dekabr); Nyu-York 0–8-sinflarda
       o'quvchilar AI vositalariga 1 yillik pauza. G'oya: "Farzandingiz AI dan qanday foydalansin? 3 qoida" (ota-onalar uchun).
 
 ## Kreativ formatlar (17:00 va boshqa slotlar)
