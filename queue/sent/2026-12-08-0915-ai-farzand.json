@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-08-0915-ai-farzand",
+ "not_before": "2026-12-08T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-08/0915_ai_farzand.jpg?v=1",
+    "caption": "🤖 <b>Nyu-York maktablarida AI ga pauza</b>\n\nNyu-York shahri davlat maktablari 2026–27 o'quv yilida <b>8-sinfgacha</b> o'quvchilar uchun sun'iy intellekt (generativ AI) vositalarini 1 yilga to'xtatdi. Bu qaror taxminan <b>600 000 o'quvchiga</b> taalluqli. O'qituvchilar esa AI dan dars rejalashtirishda foydalanishi mumkin.\n\n👨‍👩‍👧 <b>Ota-onalarga 3 qoida:</b>\n1️⃣ Avval o'zi yechsin — AI faqat tekshirish uchun.\n2️⃣ «Javobni ber» emas, «tushuntirib ber» deb so'rasin.\n3️⃣ Vaqtni chegaralang: ekran — dam olish emas, vosita.\n\n💬 Farzandingiz AI dan foydalanadimi? Izohda yozing!\n\nManba: <a href=\"https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence\">NYC Public Schools</a>, <a href=\"https://abc7ny.com/post/new-york-city-public-schools-banning-ai-use-middle-school-year/19778716/\">ABC7</a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3872,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796703401,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyBrF4SpjvWxhR-JapBSCO2oXEk5xwACGBBrG31JxFDgQSY6K0bIwQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADGBBrG31JxFB4",
+      "file_size": 1531,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyBrF4SpjvWxhR-JapBSCO2oXEk5xwACGBBrG31JxFDgQSY6K0bIwQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADGBBrG31JxFBy",
+      "file_size": 17077,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyBrF4SpjvWxhR-JapBSCO2oXEk5xwACGBBrG31JxFDgQSY6K0bIwQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADGBBrG31JxFB9",
+      "file_size": 56113,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyBrF4SpjvWxhR-JapBSCO2oXEk5xwACGBBrG31JxFDgQSY6K0bIwQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADGBBrG31JxFB-",
+      "file_size": 98491,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyBrF4SpjvWxhR-JapBSCO2oXEk5xwACGBBrG31JxFDgQSY6K0bIwQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADGBBrG31JxFB8",
+      "file_size": 226868,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🤖 Nyu-York maktablarida AI ga pauza\n\nNyu-York shahri davlat maktablari 2026–27 o'quv yilida 8-sinfgacha o'quvchilar uchun sun'iy intellekt (generativ AI) vositalarini 1 yilga to'xtatdi. Bu qaror taxminan 600 000 o'quvchiga taalluqli. O'qituvchilar esa AI dan dars rejalashtirishda foydalanishi mumkin.\n\n👨‍👩‍👧 Ota-onalarga 3 qoida:\n1️⃣ Avval o'zi yechsin — AI faqat tekshirish uchun.\n2️⃣ «Javobni ber» emas, «tushuntirib ber» deb so'rasin.\n3️⃣ Vaqtni chegaralang: ekran — dam olish emas, vosita.\n\n💬 Farzandingiz AI dan foydalanadimi? Izohda yozing!\n\nManba: NYC Public Schools, ABC7\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 93,
+      "length": 11,
+      "type": "bold"
+     },
+     {
+      "offset": 205,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 313,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 561,
+      "length": 18,
+      "type": "text_link",
+      "url": "https://www.schools.nyc.gov/about-us/policies/guidance-on-artificial-intelligence"
+     },
+     {
+      "offset": 581,
+      "length": 4,
+      "type": "text_link",
+      "url": "https://abc7ny.com/post/new-york-city-public-schools-banning-ai-use-middle-school-year/19778716/"
+     },
+     {
+      "offset": 590,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 590,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 616,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 616,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 634,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 675,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 675,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 691,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 691,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 708,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 708,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-08T04:16:41.950131+00:00"
+}
