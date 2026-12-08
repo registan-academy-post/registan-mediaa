@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-08-1930-test-ingliz",
+ "not_before": "2026-12-08T19:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-08/1930_test_ingliz_elon.jpg?v=1",
+    "caption": "🏆🔥 <b>KUNLIK TEST: INGLIZ TILI</b> 🔥🏆\n\n📚 <b>Mavzular: Present Perfect va Past Simple, First Conditional, qiyosiy va orttirma daraja, Passive, who/which, used to / be used to, much/many, have to, to-infinitive, since/for, Past Continuous, ko'chirma gap</b>\n\n📝 <b>15 ta savol · Har biri 2.5 ball</b>\n\n⏱ <b>Vaqt: 15 daqiqa</b>\n\n📅 <b>Test 09.12 soat 19:30 gacha ochiq</b>\n\n🥇🥈🥉 <b>TOP-3 ga: Registon sertifikati, 🎁 BEPUL DARS va 🎡 sovg'a barabani!</b>\n\n🧠 <b>Bu safar savollar qiyinroq — o'zingizni sinab ko'ring!</b>\n\n👉 <a href=\"https://t.me/RegistanAcademyYordamchiBot?start=test_20261208\"><b>🚀 TESTNI BOSHLASH</b></a>\n\n💬 <b>Necha ball olganingizni izohda yozing!</b>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3881,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796740313,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDylrGBTZ15hfhMftFjeBjRHec07shgACChFrG02rxFDr-fLz3HfexAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADChFrG02rxFB4",
+      "file_size": 1386,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDylrGBTZ15hfhMftFjeBjRHec07shgACChFrG02rxFDr-fLz3HfexAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADChFrG02rxFBy",
+      "file_size": 14144,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDylrGBTZ15hfhMftFjeBjRHec07shgACChFrG02rxFDr-fLz3HfexAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADChFrG02rxFB9",
+      "file_size": 44984,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDylrGBTZ15hfhMftFjeBjRHec07shgACChFrG02rxFDr-fLz3HfexAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADChFrG02rxFB-",
+      "file_size": 78611,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDylrGBTZ15hfhMftFjeBjRHec07shgACChFrG02rxFDr-fLz3HfexAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADChFrG02rxFB8",
+      "file_size": 185222,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 KUNLIK TEST: INGLIZ TILI 🔥🏆\n\n📚 Mavzular: Present Perfect va Past Simple, First Conditional, qiyosiy va orttirma daraja, Passive, who/which, used to / be used to, much/many, have to, to-infinitive, since/for, Past Continuous, ko'chirma gap\n\n📝 15 ta savol · Har biri 2.5 ball\n\n⏱ Vaqt: 15 daqiqa\n\n📅 Test 09.12 soat 19:30 gacha ochiq\n\n🥇🥈🥉 TOP-3 ga: Registon sertifikati, 🎁 BEPUL DARS va 🎡 sovg'a barabani!\n\n🧠 Bu safar savollar qiyinroq — o'zingizni sinab ko'ring!\n\n👉 🚀 TESTNI BOSHLASH\n\n💬 Necha ball olganingizni izohda yozing!\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 39,
+      "length": 207,
+      "type": "bold"
+     },
+     {
+      "offset": 251,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 286,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 306,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 348,
+      "length": 68,
+      "type": "bold"
+     },
+     {
+      "offset": 421,
+      "length": 54,
+      "type": "bold"
+     },
+     {
+      "offset": 480,
+      "length": 18,
+      "type": "text_link",
+      "url": "https://t.me/RegistanAcademyYordamchiBot?start=test_20261208"
+     },
+     {
+      "offset": 480,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 503,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 546,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 546,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 564,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 605,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 605,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 621,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 621,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 638,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 638,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-08T14:31:53.251929+00:00"
+}
