@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-08-1700-paypoq",
+ "not_before": "2026-12-08T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-08/1700_paypoq.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: B) 30!</b> Avval ko'paytirish: ❄️ + ⛄ × 🧤 = 10 + 5·4 = 30 👏\n\n🧦 <b>Bugungi jumboq — qishki paypoqlar</b>\n\nJavonda 10 ta qora va 10 ta oq paypoq bor. Xona qorong'i, rangini ko'rmaysiz.\n\n❓ <b>Kamida nechta paypoq olsangiz, ichida albatta bir juft bir xil rangli paypoq bo'ladi?</b>\n\nA) 2\nB) 3\nC) 11\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3880,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796731317,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyhrF_G1PamAc-PJnp3vVDq8KJzYtQACehFrG11fvVCf4-UHiT231wEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADehFrG11fvVB4",
+      "file_size": 1495,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyhrF_G1PamAc-PJnp3vVDq8KJzYtQACehFrG11fvVCf4-UHiT231wEAAwIAA20AAz0E",
+      "file_unique_id": "AQADehFrG11fvVBy",
+      "file_size": 16587,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyhrF_G1PamAc-PJnp3vVDq8KJzYtQACehFrG11fvVCf4-UHiT231wEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADehFrG11fvVB9",
+      "file_size": 54798,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyhrF_G1PamAc-PJnp3vVDq8KJzYtQACehFrG11fvVCf4-UHiT231wEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADehFrG11fvVB-",
+      "file_size": 96542,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyhrF_G1PamAc-PJnp3vVDq8KJzYtQACehFrG11fvVCf4-UHiT231wEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADehFrG11fvVB8",
+      "file_size": 217660,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: B) 30! Avval ko'paytirish: ❄️ + ⛄ × 🧤 = 10 + 5·4 = 30 👏\n\n🧦 Bugungi jumboq — qishki paypoqlar\n\nJavonda 10 ta qora va 10 ta oq paypoq bor. Xona qorong'i, rangini ko'rmaysiz.\n\n❓ Kamida nechta paypoq olsangiz, ichida albatta bir juft bir xil rangli paypoq bo'ladi?\n\nA) 2\nB) 3\nC) 11\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 79,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 195,
+      "length": 85,
+      "type": "bold"
+     },
+     {
+      "offset": 369,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 369,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 387,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 428,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 428,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 444,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 444,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 461,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 461,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-08T12:01:57.437071+00:00"
+}
