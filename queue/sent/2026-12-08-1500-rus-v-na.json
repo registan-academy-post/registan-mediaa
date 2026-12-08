@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-08-1500-rus-v-na",
+ "not_before": "2026-12-08T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-08/1500_rus_v_na.jpg?v=1",
+    "caption": "🇷🇺 <b>«В» mi yoki «НА» mi? Ruschada eng ko'p adashtiradigan predloglar</b>\n\n1️⃣ <b>Yopiq joy, bino ichi → В</b>\n<i>в школе, в магазине, в комнате</i>\n\n2️⃣ <b>Ochiq joy, sirt → НА</b>\n<i>на улице, на площади, на столе</i>\n\n3️⃣ <b>Tadbir, mashg'ulot → НА</b>\n<i>на уроке, на концерте, на работе</i>\n\n4️⃣ <b>Istisnolarni yodlab oling:</b>\n<i>на почте, на вокзале, на заводе</i>\n\n💬 Sinab ko'ring: «Я был ___ кино» — В yoki НА? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3879,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796724108,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDydrF9WMssD8_j4tP7E5d7LxxKJ3jAACKhFrG52ZxFCeJJqD8uXisAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADKhFrG52ZxFB4",
+      "file_size": 1365,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDydrF9WMssD8_j4tP7E5d7LxxKJ3jAACKhFrG52ZxFCeJJqD8uXisAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADKhFrG52ZxFBy",
+      "file_size": 16472,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDydrF9WMssD8_j4tP7E5d7LxxKJ3jAACKhFrG52ZxFCeJJqD8uXisAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADKhFrG52ZxFB9",
+      "file_size": 53745,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDydrF9WMssD8_j4tP7E5d7LxxKJ3jAACKhFrG52ZxFCeJJqD8uXisAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADKhFrG52ZxFB-",
+      "file_size": 96481,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDydrF9WMssD8_j4tP7E5d7LxxKJ3jAACKhFrG52ZxFCeJJqD8uXisAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADKhFrG52ZxFB8",
+      "file_size": 218893,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🇷🇺 «В» mi yoki «НА» mi? Ruschada eng ko'p adashtiradigan predloglar\n\n1️⃣ Yopiq joy, bino ichi → В\nв школе, в магазине, в комнате\n\n2️⃣ Ochiq joy, sirt → НА\nна улице, на площади, на столе\n\n3️⃣ Tadbir, mashg'ulot → НА\nна уроке, на концерте, на работе\n\n4️⃣ Istisnolarni yodlab oling:\nна почте, на вокзале, на заводе\n\n💬 Sinab ko'ring: «Я был ___ кино» — В yoki НА? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 64,
+      "type": "bold"
+     },
+     {
+      "offset": 75,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 100,
+      "length": 30,
+      "type": "italic"
+     },
+     {
+      "offset": 136,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 157,
+      "length": 30,
+      "type": "italic"
+     },
+     {
+      "offset": 193,
+      "length": 23,
+      "type": "bold"
+     },
+     {
+      "offset": 217,
+      "length": 32,
+      "type": "italic"
+     },
+     {
+      "offset": 255,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 282,
+      "length": 31,
+      "type": "italic"
+     },
+     {
+      "offset": 390,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 390,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 416,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 416,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 434,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 475,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 475,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 491,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 491,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 508,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 508,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-08T10:01:48.403069+00:00"
+}
