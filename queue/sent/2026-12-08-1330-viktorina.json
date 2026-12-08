@@ -1,0 +1,366 @@
+{
+ "id": "2026-12-08-1330-viktorina",
+ "not_before": "2026-12-08T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-08/1330_viktorina.jpg?v=1",
+    "caption": "❄️🧮 <b>QISHKI MATEMATIKA VIKTORINASI!</b> 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📅 Bugun 19:30 da ingliz tili testi — bot orqali!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) 80 ning 15% i nechaga teng?",
+    "options": [
+     "10",
+     "12",
+     "15",
+     "8"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "10% = 8, 5% = 4. Demak 15% = 8 + 4 = 12."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) Ertalab −7°C edi, kunduzi harorat 12° ko'tarildi. Necha gradus bo'ldi?",
+    "options": [
+     "+5°C",
+     "−19°C",
+     "+19°C",
+     "−5°C"
+    ],
+    "type": "quiz",
+    "correct_option_id": 0,
+    "is_anonymous": true,
+    "explanation": "−7 + 12 = 5. Harorat +5°C bo'ldi."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) Yangi yilgacha 24 kun qoldi. Bu necha soat?",
+    "options": [
+     "480",
+     "576",
+     "600",
+     "624"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "1 kun = 24 soat. 24 × 24 = 576 soat."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3875,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796718714,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyNrF8B6lo50-L8tWAhOuj_RHzggnAACShJrG1vCvFCLsMw_HtsmEwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADShJrG1vCvFB4",
+      "file_size": 1275,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyNrF8B6lo50-L8tWAhOuj_RHzggnAACShJrG1vCvFCLsMw_HtsmEwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADShJrG1vCvFBy",
+      "file_size": 12825,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyNrF8B6lo50-L8tWAhOuj_RHzggnAACShJrG1vCvFCLsMw_HtsmEwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADShJrG1vCvFB9",
+      "file_size": 42396,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyNrF8B6lo50-L8tWAhOuj_RHzggnAACShJrG1vCvFCLsMw_HtsmEwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADShJrG1vCvFB-",
+      "file_size": 74836,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDyNrF8B6lo50-L8tWAhOuj_RHzggnAACShJrG1vCvFCLsMw_HtsmEwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADShJrG1vCvFB8",
+      "file_size": 172819,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🧮 QISHKI MATEMATIKA VIKTORINASI! 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📅 Bugun 19:30 da ingliz tili testi — bot orqali!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 30,
+      "type": "bold"
+     },
+     {
+      "offset": 259,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 259,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 285,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 285,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 303,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 344,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 344,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 360,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 360,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 377,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 377,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3876,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796718715,
+    "poll": {
+     "id": "5242322551899692558",
+     "question": "1) 80 ning 15% i nechaga teng?",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "10",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "12",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "15",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "8",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "10% = 8, 5% = 4. Demak 15% = 8 + 4 = 12.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3877,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796718715,
+    "poll": {
+     "id": "5242322551899692559",
+     "question": "2) Ertalab −7°C edi, kunduzi harorat 12° ko'tarildi. Necha gradus bo'ldi?",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "+5°C",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "−19°C",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "+19°C",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "−5°C",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 0,
+     "correct_option_ids": [
+      0
+     ],
+     "explanation": "−7 + 12 = 5. Harorat +5°C bo'ldi.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3878,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796718716,
+    "poll": {
+     "id": "5242322551899692560",
+     "question": "3) Yangi yilgacha 24 kun qoldi. Bu necha soat?",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "480",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "576",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "600",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "624",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "1 kun = 24 soat. 24 × 24 = 576 soat.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-08T08:31:56.382040+00:00"
+}
