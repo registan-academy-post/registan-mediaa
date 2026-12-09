@@ -1,0 +1,191 @@
+{
+ "id": "2026-12-09-1500-bolinish",
+ "not_before": "2026-12-09T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-09/1500_bolinish.jpg?v=1",
+    "caption": "🧮 <b>Bo'lmasdan turib bilish mumkin! Bo'linish belgilari</b>\n\n1️⃣ <b>2 ga</b> — oxirgi raqam juft bo'lsa (0, 2, 4, 6, 8)\n<i>348 ✓ · 351 ✗</i>\n\n2️⃣ <b>3 ga</b> — raqamlar yig'indisi 3 ga bo'linsa\n<i>471 → 4+7+1 = 12 ✓</i>\n\n3️⃣ <b>4 ga</b> — oxirgi ikki raqami 4 ga bo'linsa\n<i>1316 → 16 ✓</i>\n\n4️⃣ <b>9 ga</b> — raqamlar yig'indisi 9 ga bo'linsa\n<i>2718 → 2+7+1+8 = 18 ✓</i>\n\n💡 <b>Bonus:</b> 5 ga — oxirgi raqam 0 yoki 5; 10 ga — oxirgi raqam 0.\n\n💬 Sinab ko'ring: <b>5421</b> soni 3 ga bo'linadimi? 9 ga-chi? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3889,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796810448,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzFrGSbQqgJAcjMTOUIp4x9zHZj69QACnBBrG9TZzFDPQuBkwWLfRQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADnBBrG9TZzFB4",
+      "file_size": 1334,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzFrGSbQqgJAcjMTOUIp4x9zHZj69QACnBBrG9TZzFDPQuBkwWLfRQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADnBBrG9TZzFBy",
+      "file_size": 15101,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzFrGSbQqgJAcjMTOUIp4x9zHZj69QACnBBrG9TZzFDPQuBkwWLfRQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADnBBrG9TZzFB9",
+      "file_size": 49731,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzFrGSbQqgJAcjMTOUIp4x9zHZj69QACnBBrG9TZzFDPQuBkwWLfRQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADnBBrG9TZzFB-",
+      "file_size": 87085,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzFrGSbQqgJAcjMTOUIp4x9zHZj69QACnBBrG9TZzFDPQuBkwWLfRQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADnBBrG9TZzFB8",
+      "file_size": 208603,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧮 Bo'lmasdan turib bilish mumkin! Bo'linish belgilari\n\n1️⃣ 2 ga — oxirgi raqam juft bo'lsa (0, 2, 4, 6, 8)\n348 ✓ · 351 ✗\n\n2️⃣ 3 ga — raqamlar yig'indisi 3 ga bo'linsa\n471 → 4+7+1 = 12 ✓\n\n3️⃣ 4 ga — oxirgi ikki raqami 4 ga bo'linsa\n1316 → 16 ✓\n\n4️⃣ 9 ga — raqamlar yig'indisi 9 ga bo'linsa\n2718 → 2+7+1+8 = 18 ✓\n\n💡 Bonus: 5 ga — oxirgi raqam 0 yoki 5; 10 ga — oxirgi raqam 0.\n\n💬 Sinab ko'ring: 5421 soni 3 ga bo'linadimi? 9 ga-chi? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 51,
+      "type": "bold"
+     },
+     {
+      "offset": 60,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 108,
+      "length": 13,
+      "type": "italic"
+     },
+     {
+      "offset": 127,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 168,
+      "length": 18,
+      "type": "italic"
+     },
+     {
+      "offset": 192,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 232,
+      "length": 11,
+      "type": "italic"
+     },
+     {
+      "offset": 249,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 290,
+      "length": 21,
+      "type": "italic"
+     },
+     {
+      "offset": 316,
+      "length": 6,
+      "type": "bold"
+     },
+     {
+      "offset": 396,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 461,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 461,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 487,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 487,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 505,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 546,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 546,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 562,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 562,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 579,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 579,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-09T10:00:48.746116+00:00"
+}
