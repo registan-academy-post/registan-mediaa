@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-09-1700-yashirin-soz",
+ "not_before": "2026-12-09T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-09/1700_yashirin_soz.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: B) 3!</b> Rang faqat 2 xil (qora va oq), shuning uchun 3 ta paypoqdan kamida 2 tasi albatta bir xil rangda bo'ladi 🧦👏\n\n👀❄️ <b>DIQQAT TESTI: QAYSI SO'ZNI KO'RYAPSIZ?</b> ❄️👀\n\n🧠 Chiziqlar orasiga qishki so'z yashiringan.\n\n💡 Maslahat: telefonni sal uzoqroq tuting yoki ko'zingizni qisib qarang.\n\n🔤 <b>MUZ, QOR yoki QISH — qaysi biri?</b>\n⭐ Bonus: shu so'zni inglizcha ham yozing!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3890,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796817653,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzJrGUL1Q8_J6WqnCbG0RwReMqpLxQAC2hBrG9AM1VCocfUNaDhJ1gEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD2hBrG9AM1VB4",
+      "file_size": 1288,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzJrGUL1Q8_J6WqnCbG0RwReMqpLxQAC2hBrG9AM1VCocfUNaDhJ1gEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD2hBrG9AM1VBy",
+      "file_size": 28346,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzJrGUL1Q8_J6WqnCbG0RwReMqpLxQAC2hBrG9AM1VCocfUNaDhJ1gEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD2hBrG9AM1VB9",
+      "file_size": 153188,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzJrGUL1Q8_J6WqnCbG0RwReMqpLxQAC2hBrG9AM1VCocfUNaDhJ1gEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD2hBrG9AM1VB-",
+      "file_size": 352326,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzJrGUL1Q8_J6WqnCbG0RwReMqpLxQAC2hBrG9AM1VCocfUNaDhJ1gEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD2hBrG9AM1VB8",
+      "file_size": 1006144,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: B) 3! Rang faqat 2 xil (qora va oq), shuning uchun 3 ta paypoqdan kamida 2 tasi albatta bir xil rangda bo'ladi 🧦👏\n\n👀❄️ DIQQAT TESTI: QAYSI SO'ZNI KO'RYAPSIZ? ❄️👀\n\n🧠 Chiziqlar orasiga qishki so'z yashiringan.\n\n💡 Maslahat: telefonni sal uzoqroq tuting yoki ko'zingizni qisib qarang.\n\n🔤 MUZ, QOR yoki QISH — qaysi biri?\n⭐ Bonus: shu so'zni inglizcha ham yozing!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 139,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 308,
+      "length": 32,
+      "type": "bold"
+     },
+     {
+      "offset": 387,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 454,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 454,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 472,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 513,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 513,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 529,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 529,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 546,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 546,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-09T12:00:53.648789+00:00"
+}
