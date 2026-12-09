@@ -1,0 +1,366 @@
+{
+ "id": "2026-12-09-1330-viktorina-ingliz",
+ "not_before": "2026-12-09T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-09/1330_viktorina_ingliz.jpg?v=1",
+    "caption": "❄️🇬🇧 <b>QISHKI INGLIZ TILI VIKTORINASI!</b> 🇬🇧❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📅 Bugun 19:30 da ingliz tili testi natijalari va TOP-3!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) It ___ since morning. ❄️",
+    "options": [
+     "has been snowing",
+     "snows",
+     "is snowing",
+     "snowed"
+    ],
+    "type": "quiz",
+    "correct_option_id": 0,
+    "is_anonymous": true,
+    "explanation": "«since morning» — ertalabdan hozirgacha davom etmoqda → Present Perfect Continuous: has been snowing."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) «Freezing» (qattiq sovuq) so'zining zid ma'nolisi qaysi?",
+    "options": [
+     "chilly",
+     "boiling",
+     "frozen",
+     "icy"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "freezing — muzlatadigan sovuq; boiling — qaynoq, juda issiq. chilly, frozen, icy — hammasi sovuqqa oid."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) If it snows tomorrow, we ___ a snowman. ⛄",
+    "options": [
+     "would make",
+     "made",
+     "will make",
+     "make"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "First Conditional: If + Present Simple, ... will + fe'l. → we will make a snowman."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3885,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796805044,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDy1rGRG0ucGN3AI0dmbnqh4_5ZgbnQACcRBrGwHtzVAAAXE98D43UW4BAAMCAANzAAM9BA",
+      "file_unique_id": "AQADcRBrGwHtzVB4",
+      "file_size": 1442,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDy1rGRG0ucGN3AI0dmbnqh4_5ZgbnQACcRBrGwHtzVAAAXE98D43UW4BAAMCAANtAAM9BA",
+      "file_unique_id": "AQADcRBrGwHtzVBy",
+      "file_size": 17786,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDy1rGRG0ucGN3AI0dmbnqh4_5ZgbnQACcRBrGwHtzVAAAXE98D43UW4BAAMCAAN4AAM9BA",
+      "file_unique_id": "AQADcRBrGwHtzVB9",
+      "file_size": 57809,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDy1rGRG0ucGN3AI0dmbnqh4_5ZgbnQACcRBrGwHtzVAAAXE98D43UW4BAAMCAAN5AAM9BA",
+      "file_unique_id": "AQADcRBrGwHtzVB-",
+      "file_size": 103534,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDy1rGRG0ucGN3AI0dmbnqh4_5ZgbnQACcRBrGwHtzVAAAXE98D43UW4BAAMCAAN3AAM9BA",
+      "file_unique_id": "AQADcRBrGwHtzVB8",
+      "file_size": 236633,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🇬🇧 QISHKI INGLIZ TILI VIKTORINASI! 🇬🇧❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📅 Bugun 19:30 da ingliz tili testi natijalari va TOP-3!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 271,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 271,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 297,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 297,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 315,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 356,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 356,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 372,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 372,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 389,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 389,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3886,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796805044,
+    "poll": {
+     "id": "5244467054840388705",
+     "question": "1) It ___ since morning. ❄️",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "has been snowing",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "snows",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "is snowing",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "snowed",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 0,
+     "correct_option_ids": [
+      0
+     ],
+     "explanation": "«since morning» — ertalabdan hozirgacha davom etmoqda → Present Perfect Continuous: has been snowing.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3887,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796805045,
+    "poll": {
+     "id": "5244467054840388706",
+     "question": "2) «Freezing» (qattiq sovuq) so'zining zid ma'nolisi qaysi?",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "chilly",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "boiling",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "frozen",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "icy",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "freezing — muzlatadigan sovuq; boiling — qaynoq, juda issiq. chilly, frozen, icy — hammasi sovuqqa oid.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3888,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796805045,
+    "poll": {
+     "id": "5244467054840388707",
+     "question": "3) If it snows tomorrow, we ___ a snowman. ⛄",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "would make",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "made",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "will make",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "make",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "First Conditional: If + Present Simple, ... will + fe'l. → we will make a snowman.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-09T08:30:45.746431+00:00"
+}
