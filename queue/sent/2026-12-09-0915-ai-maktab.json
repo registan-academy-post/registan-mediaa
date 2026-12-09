@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-09-0915-ai-maktab",
+ "not_before": "2026-12-09T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-09/0915_ai_maktab.jpg?v=1",
+    "caption": "🤖 <b>O'zbekistonda sun'iy intellekt 1-sinfdan o'qitiladi</b>\n\nPrezident 3-dekabr kuni «maktab — texnikum — universitet» bo'ylab uzluksiz AI ta'limi tizimini e'lon qildi. Keyingi o'quv yilidan:\n\n📚 Maktab va texnikumlarda sinflar bo'yicha <b>4–8 soatlik AI modullari</b>\n💰 Milliy sertifikatga ega informatika o'qituvchilariga <b>+50% ustama</b>\n🏫 «AI Teacher» platformasi chekka hududlardagi <b>100 ta maktabda</b> sinovdan o'tkaziladi\n🔬 Yangi O'zbekiston universitetida AI instituti tashkil etiladi\n\n💡 <b>Ota-onalarga:</b> AI bilan ishlash uchun eng kerakli 2 asos — <b>ingliz tili</b> va <b>matematik fikrlash</b>. Ikkalasiga hozirdan tayyorlaning!\n\n💬 Farzandingiz AI darslariga tayyormi? Izohda yozing!\n\nManba: <a href=\"https://tafs.uz/en/2026/12/03/from-the-new-academic-year-schoolchildren-will-be-systematically-taught-artificial-intelligence-starting-from-grade-1\">tafs.uz</a>, <a href=\"https://akipress.com/news:934551\">AKIpress</a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3883,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796789743,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDytrGNXvf-PLyumcETJLkd3XdEzvqQACLhJrG9wxzVD8SBhPNPtkkwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADLhJrG9wxzVB4",
+      "file_size": 1485,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDytrGNXvf-PLyumcETJLkd3XdEzvqQACLhJrG9wxzVD8SBhPNPtkkwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADLhJrG9wxzVBy",
+      "file_size": 18932,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDytrGNXvf-PLyumcETJLkd3XdEzvqQACLhJrG9wxzVD8SBhPNPtkkwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADLhJrG9wxzVB9",
+      "file_size": 61903,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDytrGNXvf-PLyumcETJLkd3XdEzvqQACLhJrG9wxzVD8SBhPNPtkkwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADLhJrG9wxzVB-",
+      "file_size": 113072,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDytrGNXvf-PLyumcETJLkd3XdEzvqQACLhJrG9wxzVD8SBhPNPtkkwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADLhJrG9wxzVB8",
+      "file_size": 255642,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🤖 O'zbekistonda sun'iy intellekt 1-sinfdan o'qitiladi\n\nPrezident 3-dekabr kuni «maktab — texnikum — universitet» bo'ylab uzluksiz AI ta'limi tizimini e'lon qildi. Keyingi o'quv yilidan:\n\n📚 Maktab va texnikumlarda sinflar bo'yicha 4–8 soatlik AI modullari\n💰 Milliy sertifikatga ega informatika o'qituvchilariga +50% ustama\n🏫 «AI Teacher» platformasi chekka hududlardagi 100 ta maktabda sinovdan o'tkaziladi\n🔬 Yangi O'zbekiston universitetida AI instituti tashkil etiladi\n\n💡 Ota-onalarga: AI bilan ishlash uchun eng kerakli 2 asos — ingliz tili va matematik fikrlash. Ikkalasiga hozirdan tayyorlaning!\n\n💬 Farzandingiz AI darslariga tayyormi? Izohda yozing!\n\nManba: tafs.uz, AKIpress\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 51,
+      "type": "bold"
+     },
+     {
+      "offset": 232,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 313,
+      "length": 11,
+      "type": "bold"
+     },
+     {
+      "offset": 373,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 479,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 537,
+      "length": 11,
+      "type": "bold"
+     },
+     {
+      "offset": 552,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 670,
+      "length": 7,
+      "type": "text_link",
+      "url": "https://tafs.uz/en/2026/12/03/from-the-new-academic-year-schoolchildren-will-be-systematically-taught-artificial-intelligence-starting-from-grade-1"
+     },
+     {
+      "offset": 679,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://akipress.com/news:934551"
+     },
+     {
+      "offset": 692,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 692,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 718,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 718,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 736,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 777,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 777,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 793,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 793,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 810,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 810,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-09T04:15:43.578152+00:00"
+}
