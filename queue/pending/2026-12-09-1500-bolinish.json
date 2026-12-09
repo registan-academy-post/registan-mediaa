@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-09-1500-bolinish",
+ "not_before": "2026-12-09T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-09/1500_bolinish.jpg?v=1",
+    "caption": "🧮 <b>Bo'lmasdan turib bilish mumkin! Bo'linish belgilari</b>\n\n1️⃣ <b>2 ga</b> — oxirgi raqam juft bo'lsa (0, 2, 4, 6, 8)\n<i>348 ✓ · 351 ✗</i>\n\n2️⃣ <b>3 ga</b> — raqamlar yig'indisi 3 ga bo'linsa\n<i>471 → 4+7+1 = 12 ✓</i>\n\n3️⃣ <b>4 ga</b> — oxirgi ikki raqami 4 ga bo'linsa\n<i>1316 → 16 ✓</i>\n\n4️⃣ <b>9 ga</b> — raqamlar yig'indisi 9 ga bo'linsa\n<i>2718 → 2+7+1+8 = 18 ✓</i>\n\n💡 <b>Bonus:</b> 5 ga — oxirgi raqam 0 yoki 5; 10 ga — oxirgi raqam 0.\n\n💬 Sinab ko'ring: <b>5421</b> soni 3 ga bo'linadimi? 9 ga-chi? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
