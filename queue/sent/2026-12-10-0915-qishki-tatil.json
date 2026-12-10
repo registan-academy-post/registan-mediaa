@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-10-0915-qishki-tatil",
+ "not_before": "2026-12-10T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-10/0915_qishki_tatil.jpg?v=1",
+    "caption": "☃️ <b>Maktablarda qishki ta'til: 28-dekabr — 10-yanvar</b>\n\nUmumiy o'rta ta'lim nizomiga ko'ra (Vazirlar Mahkamasining 140-son qarori, 26-band), qishki ta'til har yili <b>28-dekabrdan</b> boshlanadi va <b>14 kun</b> davom etadi.\n\n📅 <b>28-dekabr (Dushanba)</b> — ta'til boshlanadi\n🎄 <b>10-yanvar (Yakshanba)</b> — ta'tilning oxirgi kuni\n🏫 <b>11-yanvar (Dushanba)</b> — 3-chorak darslari\n\n👨‍👩‍👧 <b>Ta'tilni foydali o'tkazish uchun 3 maslahat:</b>\n1️⃣ Kuniga 20–30 daqiqa takrorlash — bilim «muzlab» qolmaydi.\n2️⃣ Haftada 1–2 ta ingliz tilida multfilm yoki kitob.\n3️⃣ Uyqu tartibini buzmang — 11-yanvar oson boshlanadi.\n\n💬 Farzandingiz ta'tilda nima bilan shug'ullanadi? Izohda yozing!\n\nManba: <a href=\"https://anhor.uz/uzl/news/maktablarda-qishki-tatil-2\">anhor.uz</a>, <a href=\"https://zamin.uz/uz/jamiyat/229332-maktab-oquvchilari-yangi-yilda-14-kun-dam-oladi-tatil-sanasi-malum-qilindi.html\">zamin.uz</a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3892,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796876143,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzRrGidvgz1H0vP9pgZ3f1Yww2U7TAACGRBrGz2B3FAitxk-lk8etwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADGRBrGz2B3FB4",
+      "file_size": 1562,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzRrGidvgz1H0vP9pgZ3f1Yww2U7TAACGRBrGz2B3FAitxk-lk8etwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADGRBrGz2B3FBy",
+      "file_size": 17674,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzRrGidvgz1H0vP9pgZ3f1Yww2U7TAACGRBrGz2B3FAitxk-lk8etwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADGRBrGz2B3FB9",
+      "file_size": 58632,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzRrGidvgz1H0vP9pgZ3f1Yww2U7TAACGRBrGz2B3FAitxk-lk8etwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADGRBrGz2B3FB-",
+      "file_size": 102761,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzRrGidvgz1H0vP9pgZ3f1Yww2U7TAACGRBrGz2B3FAitxk-lk8etwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADGRBrGz2B3FB8",
+      "file_size": 231062,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "☃️ Maktablarda qishki ta'til: 28-dekabr — 10-yanvar\n\nUmumiy o'rta ta'lim nizomiga ko'ra (Vazirlar Mahkamasining 140-son qarori, 26-band), qishki ta'til har yili 28-dekabrdan boshlanadi va 14 kun davom etadi.\n\n📅 28-dekabr (Dushanba) — ta'til boshlanadi\n🎄 10-yanvar (Yakshanba) — ta'tilning oxirgi kuni\n🏫 11-yanvar (Dushanba) — 3-chorak darslari\n\n👨‍👩‍👧 Ta'tilni foydali o'tkazish uchun 3 maslahat:\n1️⃣ Kuniga 20–30 daqiqa takrorlash — bilim «muzlab» qolmaydi.\n2️⃣ Haftada 1–2 ta ingliz tilida multfilm yoki kitob.\n3️⃣ Uyqu tartibini buzmang — 11-yanvar oson boshlanadi.\n\n💬 Farzandingiz ta'tilda nima bilan shug'ullanadi? Izohda yozing!\n\nManba: anhor.uz, zamin.uz\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 48,
+      "type": "bold"
+     },
+     {
+      "offset": 161,
+      "length": 12,
+      "type": "bold"
+     },
+     {
+      "offset": 188,
+      "length": 6,
+      "type": "bold"
+     },
+     {
+      "offset": 212,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 256,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 306,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 357,
+      "length": 44,
+      "type": "bold"
+     },
+     {
+      "offset": 649,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://anhor.uz/uzl/news/maktablarda-qishki-tatil-2"
+     },
+     {
+      "offset": 659,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://zamin.uz/uz/jamiyat/229332-maktab-oquvchilari-yangi-yilda-14-kun-dam-oladi-tatil-sanasi-malum-qilindi.html"
+     },
+     {
+      "offset": 672,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 672,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 698,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 698,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 716,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 757,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 757,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 773,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 773,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 790,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 790,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-10T04:15:43.853363+00:00"
+}
