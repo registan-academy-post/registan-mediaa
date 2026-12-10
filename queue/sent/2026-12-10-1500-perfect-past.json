@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-10-1500-perfect-past",
+ "not_before": "2026-12-10T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-10/1500_perfect_past.jpg?v=1",
+    "caption": "⏳ <b>«Have done» yoki «did»? Present Perfect va Past Simple farqi</b>\n\n1️⃣ <b>Aniq o'tgan vaqt bo'lsa → Past Simple</b>\n<i>I saw this film yesterday / last week / in 2020.</i>\n\n2️⃣ <b>Vaqt aytilmasa, natija muhim bo'lsa → Present Perfect</b>\n<i>I have seen this film. (ko'rganman — hozir bilaman)</i>\n\n3️⃣ <b>already, yet, just, ever, never → Present Perfect</b>\n<i>Have you ever been to Samarkand?</i>\n\n4️⃣ <b>since / for + hozirgacha davom etsa → Present Perfect</b>\n<i>I have lived here since 2020 / for 6 years.</i>\n\n⚠️ <b>Ko'p xato:</b> <s>I have seen him yesterday</s> → I <b>saw</b> him yesterday.\n\n💬 Sinab ko'ring: «I ___ (lose) my keys. I can't open the door.» — lost yoki have lost? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3899,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796896861,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDztrGnhde98jE4ZMH9VRhxiRdSPEqwAC-hBrG9lR3FB86-lMpj2VugEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD-hBrG9lR3FB4",
+      "file_size": 1525,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDztrGnhde98jE4ZMH9VRhxiRdSPEqwAC-hBrG9lR3FB86-lMpj2VugEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD-hBrG9lR3FBy",
+      "file_size": 17236,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDztrGnhde98jE4ZMH9VRhxiRdSPEqwAC-hBrG9lR3FB86-lMpj2VugEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD-hBrG9lR3FB9",
+      "file_size": 58394,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDztrGnhde98jE4ZMH9VRhxiRdSPEqwAC-hBrG9lR3FB86-lMpj2VugEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD-hBrG9lR3FB-",
+      "file_size": 102681,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDztrGnhde98jE4ZMH9VRhxiRdSPEqwAC-hBrG9lR3FB86-lMpj2VugEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD-hBrG9lR3FB8",
+      "file_size": 233710,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "⏳ «Have done» yoki «did»? Present Perfect va Past Simple farqi\n\n1️⃣ Aniq o'tgan vaqt bo'lsa → Past Simple\nI saw this film yesterday / last week / in 2020.\n\n2️⃣ Vaqt aytilmasa, natija muhim bo'lsa → Present Perfect\nI have seen this film. (ko'rganman — hozir bilaman)\n\n3️⃣ already, yet, just, ever, never → Present Perfect\nHave you ever been to Samarkand?\n\n4️⃣ since / for + hozirgacha davom etsa → Present Perfect\nI have lived here since 2020 / for 6 years.\n\n⚠️ Ko'p xato: I have seen him yesterday → I saw him yesterday.\n\n💬 Sinab ko'ring: «I ___ (lose) my keys. I can't open the door.» — lost yoki have lost? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 60,
+      "type": "bold"
+     },
+     {
+      "offset": 68,
+      "length": 37,
+      "type": "bold"
+     },
+     {
+      "offset": 106,
+      "length": 48,
+      "type": "italic"
+     },
+     {
+      "offset": 160,
+      "length": 53,
+      "type": "bold"
+     },
+     {
+      "offset": 214,
+      "length": 51,
+      "type": "italic"
+     },
+     {
+      "offset": 271,
+      "length": 49,
+      "type": "bold"
+     },
+     {
+      "offset": 321,
+      "length": 32,
+      "type": "italic"
+     },
+     {
+      "offset": 359,
+      "length": 53,
+      "type": "bold"
+     },
+     {
+      "offset": 413,
+      "length": 43,
+      "type": "italic"
+     },
+     {
+      "offset": 461,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 472,
+      "length": 25,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 502,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 637,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 637,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 663,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 663,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 681,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 722,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 722,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 738,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 738,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 755,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 755,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-10T10:01:01.333527+00:00"
+}
