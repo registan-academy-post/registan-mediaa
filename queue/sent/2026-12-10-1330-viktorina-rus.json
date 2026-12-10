@@ -1,0 +1,366 @@
+{
+ "id": "2026-12-10-1330-viktorina-rus",
+ "not_before": "2026-12-10T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-10/1330_viktorina_rus.jpg?v=1",
+    "caption": "❄️🇷🇺 <b>QISHKI RUS TILI VIKTORINASI!</b> 🇷🇺❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📅 Bugun 19:30 da matematika testi — bot orqali!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) Зимой часто идёт ___. ❄️",
+    "options": [
+     "дождь",
+     "снег",
+     "жара",
+     "солнце"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "Qishda ko'pincha qor yog'adi: «идёт снег». Жара — issiqlik, дождь — yomg'ir."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) «Ёлка» so'zining ko'plik shakli qaysi?",
+    "options": [
+     "ёлкы",
+     "ёлков",
+     "ёлки",
+     "ёлкаи"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "к dan keyin ы yozilmaydi, и yoziladi: ёлка → ёлки (книга → книги kabi)."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) Я люблю кататься на ___. 🛷",
+    "options": [
+     "санки",
+     "санок",
+     "санками",
+     "санках"
+    ],
+    "type": "quiz",
+    "correct_option_id": 3,
+    "is_anonymous": true,
+    "explanation": "«на» + qayerda/nimada? → предложный падеж: на санках."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3894,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796891446,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzZrGmM2wT8WF8nSb7iV6TfOiZnTOQACDRJrGxtR1FBb9v6X2QjwRwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADDRJrGxtR1FB4",
+      "file_size": 1356,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzZrGmM2wT8WF8nSb7iV6TfOiZnTOQACDRJrGxtR1FBb9v6X2QjwRwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADDRJrGxtR1FBy",
+      "file_size": 14384,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzZrGmM2wT8WF8nSb7iV6TfOiZnTOQACDRJrGxtR1FBb9v6X2QjwRwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADDRJrGxtR1FB9",
+      "file_size": 47427,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzZrGmM2wT8WF8nSb7iV6TfOiZnTOQACDRJrGxtR1FBb9v6X2QjwRwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADDRJrGxtR1FB-",
+      "file_size": 83375,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACDzZrGmM2wT8WF8nSb7iV6TfOiZnTOQACDRJrGxtR1FBb9v6X2QjwRwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADDRJrGxtR1FB8",
+      "file_size": 196622,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🇷🇺 QISHKI RUS TILI VIKTORINASI! 🇷🇺❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📅 Bugun 19:30 da matematika testi — bot orqali!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 260,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 260,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 286,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 286,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 304,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 345,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 345,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 361,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 361,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 378,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 378,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3895,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796891446,
+    "poll": {
+     "id": "5246769780081302252",
+     "question": "1) Зимой часто идёт ___. ❄️",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "дождь",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "снег",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "жара",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "солнце",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "Qishda ko'pincha qor yog'adi: «идёт снег». Жара — issiqlik, дождь — yomg'ir.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3896,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796891447,
+    "poll": {
+     "id": "5246769780081302253",
+     "question": "2) «Ёлка» so'zining ko'plik shakli qaysi?",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "ёлкы",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "ёлков",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "ёлки",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "ёлкаи",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "к dan keyin ы yozilmaydi, и yoziladi: ёлка → ёлки (книга → книги kabi).",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3897,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796891447,
+    "poll": {
+     "id": "5246769780081302254",
+     "question": "3) Я люблю кататься на ___. 🛷",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "санки",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "санок",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "санками",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "санках",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 3,
+     "correct_option_ids": [
+      3
+     ],
+     "explanation": "«на» + qayerda/nimada? → предложный падеж: на санках.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-10T08:30:47.590611+00:00"
+}
