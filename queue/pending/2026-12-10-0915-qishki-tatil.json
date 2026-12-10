@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-10-0915-qishki-tatil",
+ "not_before": "2026-12-10T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-10/0915_qishki_tatil.jpg?v=1",
+    "caption": "☃️ <b>Maktablarda qishki ta'til: 28-dekabr — 10-yanvar</b>\n\nUmumiy o'rta ta'lim nizomiga ko'ra (Vazirlar Mahkamasining 140-son qarori, 26-band), qishki ta'til har yili <b>28-dekabrdan</b> boshlanadi va <b>14 kun</b> davom etadi.\n\n📅 <b>28-dekabr (Dushanba)</b> — ta'til boshlanadi\n🎄 <b>10-yanvar (Yakshanba)</b> — ta'tilning oxirgi kuni\n🏫 <b>11-yanvar (Dushanba)</b> — 3-chorak darslari\n\n👨‍👩‍👧 <b>Ta'tilni foydali o'tkazish uchun 3 maslahat:</b>\n1️⃣ Kuniga 20–30 daqiqa takrorlash — bilim «muzlab» qolmaydi.\n2️⃣ Haftada 1–2 ta ingliz tilida multfilm yoki kitob.\n3️⃣ Uyqu tartibini buzmang — 11-yanvar oson boshlanadi.\n\n💬 Farzandingiz ta'tilda nima bilan shug'ullanadi? Izohda yozing!\n\nManba: <a href=\"https://anhor.uz/uzl/news/maktablarda-qishki-tatil-2\">anhor.uz</a>, <a href=\"https://zamin.uz/uz/jamiyat/229332-maktab-oquvchilari-yangi-yilda-14-kun-dam-oladi-tatil-sanasi-malum-qilindi.html\">zamin.uz</a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}

@@ -36,4 +36,4 @@ Kind: maslahat 4, izoh-savol 4, test e'lon/natija 6, qabul 3, ustoz 3, yangilik/
 - Ju 11: 09:15 "Imtihon kuni: 5 ta qoida" (12–14-dek multilevel oldidan).
 - Sha 12: 09:15 Qishki kun iborasi (quote) · 19:30 rus e'loni.
 - Ya 13: 09:15 Milliy sertifikat dekabr jadvali (huquqshunoslik birinchi marta) · 19:30 rus natija.
-- [ ] Qishki ta'til 2026/27 sanalari — rasmiy buyruq chiqqach (9-dek holatida faqat taxmin: 28-dek–10-yan; tasdiqlanmagan, POSTLAMA).
+- [x] Qishki ta'til 28-dek–10-yan (nizom 140-son, 26-band; anhor.uz, zamin.uz) — 10-dek 09:15 da chiqdi.
