@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-11-1700-qor-odam",
+ "not_before": "2026-12-11T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-11/1700_qor_odam.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: 4) радуга (kamalak)!</b> Qolganlari qish hodisalari: снежинка — qor parchasi, сосулька — sumalak (muz), метель — bo'ron ❄️ To'g'ri topganlarga rahmat 👏\n\n⛄🧠 <b>QOR ODAM JUMBOG'I</b>\n\n3 ta bola 3 soatda 3 ta qor odam yasaydi.\n6 ta bola xuddi shunday tezlikda 6 soatda nechta qor odam yasaydi?\n\nA) 6\nB) 12\nC) 18\nD) 36\n\n💡 Shoshilmang — birinchi kelgan javob ko'pincha xato bo'ladi!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
