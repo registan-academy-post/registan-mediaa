@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-11-1700-qor-odam",
+ "not_before": "2026-12-11T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-11/1700_qor_odam.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: 4) радуга (kamalak)!</b> Qolganlari qish hodisalari: снежинка — qor parchasi, сосулька — sumalak (muz), метель — bo'ron ❄️ To'g'ri topganlarga rahmat 👏\n\n⛄🧠 <b>QOR ODAM JUMBOG'I</b>\n\n3 ta bola 3 soatda 3 ta qor odam yasaydi.\n6 ta bola xuddi shunday tezlikda 6 soatda nechta qor odam yasaydi?\n\nA) 6\nB) 12\nC) 18\nD) 36\n\n💡 Shoshilmang — birinchi kelgan javob ko'pincha xato bo'ladi!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3910,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796990455,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0ZrG-X3mj_FvEQDYjUK7VzroFwq1gACiRBrGwdX5VBZSL7lz5T81AEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADiRBrGwdX5VB4",
+      "file_size": 1512,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0ZrG-X3mj_FvEQDYjUK7VzroFwq1gACiRBrGwdX5VBZSL7lz5T81AEAAwIAA20AAz0E",
+      "file_unique_id": "AQADiRBrGwdX5VBy",
+      "file_size": 17581,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0ZrG-X3mj_FvEQDYjUK7VzroFwq1gACiRBrGwdX5VBZSL7lz5T81AEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADiRBrGwdX5VB9",
+      "file_size": 58722,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0ZrG-X3mj_FvEQDYjUK7VzroFwq1gACiRBrGwdX5VBZSL7lz5T81AEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADiRBrGwdX5VB-",
+      "file_size": 102963,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0ZrG-X3mj_FvEQDYjUK7VzroFwq1gACiRBrGwdX5VBZSL7lz5T81AEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADiRBrGwdX5VB8",
+      "file_size": 236431,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: 4) радуга (kamalak)! Qolganlari qish hodisalari: снежинка — qor parchasi, сосулька — sumalak (muz), метель — bo'ron ❄️ To'g'ri topganlarga rahmat 👏\n\n⛄🧠 QOR ODAM JUMBOG'I\n\n3 ta bola 3 soatda 3 ta qor odam yasaydi.\n6 ta bola xuddi shunday tezlikda 6 soatda nechta qor odam yasaydi?\n\nA) 6\nB) 12\nC) 18\nD) 36\n\n💡 Shoshilmang — birinchi kelgan javob ko'pincha xato bo'ladi!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 35,
+      "type": "bold"
+     },
+     {
+      "offset": 171,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 391,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 458,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 458,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 476,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 517,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 517,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 533,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 533,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 550,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 550,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-11T12:00:55.872696+00:00"
+}
