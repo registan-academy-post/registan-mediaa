@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-11-0915-imtihon-kuni",
+ "not_before": "2026-12-11T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-11/0915_imtihon_kuni.jpg?v=1",
+    "caption": "📝 <b>Multilevel imtihoni: 12–14-dekabr</b>\n\nChet tillaridan Milliy sertifikat (multilevel) imtihonlarining dekabr sessiyasi <b>12–14-dekabr</b> kunlari bo'lib o'tadi. Imtihonga boradiganlar uchun 4 ta oddiy, lekin muhim maslahat:\n\n1️⃣ <b>Kecha:</b> erta yoting. Pasport/ID va ruxsatnomani oldindan tayyorlab qo'ying.\n2️⃣ <b>Ertalab:</b> ertaroq yo'lga chiqing — kechikish stressi natijani tushiradi. Nonushtani tashlab ketmang.\n3️⃣ <b>Zalda:</b> har bir bo'lim ko'rsatmasini oxirigacha o'qing — xatolarning ko'pi topshiriqni noto'g'ri tushunishdan.\n4️⃣ <b>Vaqt:</b> qiyin savolda to'xtab qolmang, keyinroq qayting. Oxirida javoblarni qayta ko'zdan kechiring.\n\n🍀 Imtihon topshiradigan barcha o'quvchilarga omad! Natijalar my.gov.uz va uzbmb.uz da e'lon qilinadi.\n\n💬 Kim 12–14-dekabrda imtihon topshiryapti? Izohda yozing!\n\nManba: <a href=\"https://infoedu.uz/chet-tilidan-milliy-sertifikat-imtihonlari-avgust-dekabr-2026-sanalari\">infoedu.uz</a>, <a href=\"https://talimxabarlari.uz/83119/\">talimxabarlari.uz</a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
