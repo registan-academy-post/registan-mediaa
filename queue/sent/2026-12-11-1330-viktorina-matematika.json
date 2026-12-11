@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-11-1330-viktorina-matematika",
+ "not_before": "2026-12-11T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-11/1330_viktorina_matematika.jpg?v=1",
+    "caption": "❄️🧮 <b>QISHKI MATEMATIKA VIKTORINASI!</b> 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Matematika testi bugun 19:30 gacha ochiq — <a href=\"https://t.me/RegistanAcademyYordamchiBot?start=test_20261210\"><b>ulgurib qoling!</b></a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) Ertalab −8°C edi, kunduzi havo 6 gradusga isidi. Kunduzi necha gradus? 🌡",
+    "options": [
+     "−14°C",
+     "−2°C",
+     "2°C",
+     "14°C"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "−8 + 6 = −2. Manfiy songa musbat son qo'shilsa, nolga yaqinlashamiz: −2°C."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) 12 ta qor parchasining har biri 6 nurli. Jami nechta nur? ❄️",
+    "options": [
+     "18",
+     "60",
+     "72",
+     "66"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "12 × 6 = 72. (12 + 6 = 18 — qo'shish emas, ko'paytirish kerak!)"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) Qishki ta'til 28-dekabrdan 10-yanvargacha (ikkala kun ham). Necha kun? 🎄",
+    "options": [
+     "12",
+     "13",
+     "14",
+     "15"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "Dekabrda 28, 29, 30, 31 — 4 kun; yanvarda 1–10 — 10 kun. Jami 4 + 10 = 14 kun."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3905,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796977840,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0FrG7SwQeLbzjfAtnE-XZawSTH2iAACYhBrG3J95VDoJ-Ie1DNKywEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADYhBrG3J95VB4",
+      "file_size": 1519,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0FrG7SwQeLbzjfAtnE-XZawSTH2iAACYhBrG3J95VDoJ-Ie1DNKywEAAwIAA20AAz0E",
+      "file_unique_id": "AQADYhBrG3J95VBy",
+      "file_size": 18952,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0FrG7SwQeLbzjfAtnE-XZawSTH2iAACYhBrG3J95VDoJ-Ie1DNKywEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADYhBrG3J95VB9",
+      "file_size": 61782,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0FrG7SwQeLbzjfAtnE-XZawSTH2iAACYhBrG3J95VDoJ-Ie1DNKywEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADYhBrG3J95VB-",
+      "file_size": 112347,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0FrG7SwQeLbzjfAtnE-XZawSTH2iAACYhBrG3J95VDoJ-Ie1DNKywEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADYhBrG3J95VB8",
+      "file_size": 253695,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🧮 QISHKI MATEMATIKA VIKTORINASI! 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Matematika testi bugun 19:30 gacha ochiq — ulgurib qoling!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 30,
+      "type": "bold"
+     },
+     {
+      "offset": 250,
+      "length": 15,
+      "type": "text_link",
+      "url": "https://t.me/RegistanAcademyYordamchiBot?start=test_20261210"
+     },
+     {
+      "offset": 250,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 270,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 270,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 296,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 296,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 314,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 355,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 355,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 371,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 371,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 388,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 388,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3906,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796977840,
+    "poll": {
+     "id": "5251273379708672144",
+     "question": "1) Ertalab −8°C edi, kunduzi havo 6 gradusga isidi. Kunduzi necha gradus? 🌡",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "−14°C",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "−2°C",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "2°C",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "14°C",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "−8 + 6 = −2. Manfiy songa musbat son qo'shilsa, nolga yaqinlashamiz: −2°C.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3907,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796977841,
+    "poll": {
+     "id": "5251273379708672145",
+     "question": "2) 12 ta qor parchasining har biri 6 nurli. Jami nechta nur? ❄️",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "18",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "60",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "72",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "66",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "12 × 6 = 72. (12 + 6 = 18 — qo'shish emas, ko'paytirish kerak!)",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3908,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796977841,
+    "poll": {
+     "id": "5251273379708672146",
+     "question": "3) Qishki ta'til 28-dekabrdan 10-yanvargacha (ikkala kun ham). Necha kun? 🎄",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "12",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "13",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "14",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "15",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "Dekabrda 28, 29, 30, 31 — 4 kun; yanvarda 1–10 — 10 kun. Jami 4 + 10 = 14 kun.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-11T08:30:41.860902+00:00"
+}
