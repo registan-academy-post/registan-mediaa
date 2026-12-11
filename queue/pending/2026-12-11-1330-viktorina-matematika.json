@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-11-1330-viktorina-matematika",
+ "not_before": "2026-12-11T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-11/1330_viktorina_matematika.jpg?v=1",
+    "caption": "❄️🧮 <b>QISHKI MATEMATIKA VIKTORINASI!</b> 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Matematika testi bugun 19:30 gacha ochiq — <a href=\"https://t.me/RegistanAcademyYordamchiBot?start=test_20261210\"><b>ulgurib qoling!</b></a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) Ertalab −8°C edi, kunduzi havo 6 gradusga isidi. Kunduzi necha gradus? 🌡",
+    "options": [
+     "−14°C",
+     "−2°C",
+     "2°C",
+     "14°C"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "−8 + 6 = −2. Manfiy songa musbat son qo'shilsa, nolga yaqinlashamiz: −2°C."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) 12 ta qor parchasining har biri 6 nurli. Jami nechta nur? ❄️",
+    "options": [
+     "18",
+     "60",
+     "72",
+     "66"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "12 × 6 = 72. (12 + 6 = 18 — qo'shish emas, ko'paytirish kerak!)"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) Qishki ta'til 28-dekabrdan 10-yanvargacha (ikkala kun ham). Necha kun? 🎄",
+    "options": [
+     "12",
+     "13",
+     "14",
+     "15"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "Dekabrda 28, 29, 30, 31 — 4 kun; yanvarda 1–10 — 10 kun. Jami 4 + 10 = 14 kun."
+   }
+  }
+ ]
+}
