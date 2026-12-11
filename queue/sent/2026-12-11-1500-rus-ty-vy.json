@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-11-1500-rus-ty-vy",
+ "not_before": "2026-12-11T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-11/1500_rus_ty_vy.jpg?v=1",
+    "caption": "🇷🇺 <b>«Ты» mi yoki «Вы» mi? Ruscha murojaat odobi</b>\n\n1️⃣ <b>Kattalar, ustoz, notanish odamga → ВЫ</b>\n<i>Извините, Вы не подскажете, где остановка?</i>\n\n2️⃣ <b>Do'st, tengdosh, oila a'zosi, bolaga → ТЫ</b>\n<i>Привет! Ты уже сделал домашнее задание?</i>\n\n3️⃣ <b>Bir nechta kishiga — har doim ВЫ</b>\n<i>Ребята, вы готовы?</i>\n\n4️⃣ <b>Fe'l ham moslashadi:</b> ты знаешь / вы знаете, ты можешь / вы можете\n\n5️⃣ <b>Xat va rasmiy murojaatda</b> hurmat uchun «Вы» bosh harf bilan yoziladi.\n\n💡 Bilmasangiz — «Вы» deng. Ortiqcha hurmat hech qachon xato emas!\n\n💬 Sinab ko'ring: ustozingizga — «___ не могли бы повторить?» — Ты yoki Вы? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3909,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796983253,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0VrG8nVKGefeefAJaydngSxMYonhQACohBrG2fD5FCsKtvlyZH7-AEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADohBrG2fD5FB4",
+      "file_size": 1340,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0VrG8nVKGefeefAJaydngSxMYonhQACohBrG2fD5FCsKtvlyZH7-AEAAwIAA20AAz0E",
+      "file_unique_id": "AQADohBrG2fD5FBy",
+      "file_size": 14455,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0VrG8nVKGefeefAJaydngSxMYonhQACohBrG2fD5FCsKtvlyZH7-AEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADohBrG2fD5FB9",
+      "file_size": 46498,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0VrG8nVKGefeefAJaydngSxMYonhQACohBrG2fD5FCsKtvlyZH7-AEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADohBrG2fD5FB-",
+      "file_size": 80853,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0VrG8nVKGefeefAJaydngSxMYonhQACohBrG2fD5FCsKtvlyZH7-AEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADohBrG2fD5FB8",
+      "file_size": 191647,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🇷🇺 «Ты» mi yoki «Вы» mi? Ruscha murojaat odobi\n\n1️⃣ Kattalar, ustoz, notanish odamga → ВЫ\nИзвините, Вы не подскажете, где остановка?\n\n2️⃣ Do'st, tengdosh, oila a'zosi, bolaga → ТЫ\nПривет! Ты уже сделал домашнее задание?\n\n3️⃣ Bir nechta kishiga — har doim ВЫ\nРебята, вы готовы?\n\n4️⃣ Fe'l ham moslashadi: ты знаешь / вы знаете, ты можешь / вы можете\n\n5️⃣ Xat va rasmiy murojaatda hurmat uchun «Вы» bosh harf bilan yoziladi.\n\n💡 Bilmasangiz — «Вы» deng. Ortiqcha hurmat hech qachon xato emas!\n\n💬 Sinab ko'ring: ustozingizga — «___ не могли бы повторить?» — Ты yoki Вы? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 54,
+      "length": 37,
+      "type": "bold"
+     },
+     {
+      "offset": 92,
+      "length": 42,
+      "type": "italic"
+     },
+     {
+      "offset": 140,
+      "length": 41,
+      "type": "bold"
+     },
+     {
+      "offset": 182,
+      "length": 39,
+      "type": "italic"
+     },
+     {
+      "offset": 227,
+      "length": 32,
+      "type": "bold"
+     },
+     {
+      "offset": 260,
+      "length": 18,
+      "type": "italic"
+     },
+     {
+      "offset": 284,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 355,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 596,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 596,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 622,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 622,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 640,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 681,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 681,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 697,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 697,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 714,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 714,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-11T10:00:53.982418+00:00"
+}
