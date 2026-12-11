@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-11-1930-natija-matematika",
+ "not_before": "2026-12-11T19:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-11/1930_natija_matematika.jpg?v=1",
+    "caption": "🏆🔥 <b>MATEMATIKA — NATIJALAR</b> 🔥🏆\n\n👥 <b>Qatnashdi: 4 nafar</b>\n\n🥇 <b>Mubinaxon E. — 37.5 ball (5:54)</b>\n🥈 <b>Jasur R. — 35 ball (2:50)</b>\n🥉 <b>Elbek R. — 22.5 ball (4:02)</b>\n\n🎓 <b>G‘oliblar! Botga kirib «🎓 Sertifikat olish» tugmasini bosing: sertifikat, 📚 BEPUL DARS va 🎡 sovg‘a barabani!</b>\n\n📅 <b>Keyingi test: Shanba, 19:30 — Rus tili</b>\n\n🙏 <b>Barchaga rahmat! Har bir qatnashchiga xatolar tahlili botda yuborildi</b> 📚\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3911,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1796999545,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0drHAl521IliWfWAAH-cAburb9GmM4AAk4RaxtFs-RQ57ErI-HWjQYBAAMCAANzAAM9BA",
+      "file_unique_id": "AQADThFrG0Wz5FB4",
+      "file_size": 1498,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0drHAl521IliWfWAAH-cAburb9GmM4AAk4RaxtFs-RQ57ErI-HWjQYBAAMCAANtAAM9BA",
+      "file_unique_id": "AQADThFrG0Wz5FBy",
+      "file_size": 16958,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0drHAl521IliWfWAAH-cAburb9GmM4AAk4RaxtFs-RQ57ErI-HWjQYBAAMCAAN4AAM9BA",
+      "file_unique_id": "AQADThFrG0Wz5FB9",
+      "file_size": 56295,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0drHAl521IliWfWAAH-cAburb9GmM4AAk4RaxtFs-RQ57ErI-HWjQYBAAMCAAN5AAM9BA",
+      "file_unique_id": "AQADThFrG0Wz5FB-",
+      "file_size": 103228,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0drHAl521IliWfWAAH-cAburb9GmM4AAk4RaxtFs-RQ57ErI-HWjQYBAAMCAAN3AAM9BA",
+      "file_unique_id": "AQADThFrG0Wz5FB8",
+      "file_size": 231986,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 MATEMATIKA — NATIJALAR 🔥🏆\n\n👥 Qatnashdi: 4 nafar\n\n🥇 Mubinaxon E. — 37.5 ball (5:54)\n🥈 Jasur R. — 35 ball (2:50)\n🥉 Elbek R. — 22.5 ball (4:02)\n\n🎓 G‘oliblar! Botga kirib «🎓 Sertifikat olish» tugmasini bosing: sertifikat, 📚 BEPUL DARS va 🎡 sovg‘a barabani!\n\n📅 Keyingi test: Shanba, 19:30 — Rus tili\n\n🙏 Barchaga rahmat! Har bir qatnashchiga xatolar tahlili botda yuborildi 📚\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 22,
+      "type": "bold"
+     },
+     {
+      "offset": 37,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 60,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 95,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 124,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 156,
+      "length": 111,
+      "type": "bold"
+     },
+     {
+      "offset": 272,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 315,
+      "length": 69,
+      "type": "bold"
+     },
+     {
+      "offset": 392,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 392,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 410,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 451,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 451,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 467,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 467,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 484,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 484,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-11T14:32:25.390713+00:00"
+}
