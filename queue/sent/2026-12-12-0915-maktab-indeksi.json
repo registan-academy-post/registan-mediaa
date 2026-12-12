@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-12-0915-maktab-indeksi",
+ "not_before": "2026-12-12T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-12/0915_maktab_indeksi.jpg?v=1",
+    "caption": "🟢🟡🔴 <b>Maktablar ta'lim sifatiga ko'ra uch toifaga ajratiladi</b>\n\nPrezidentga ta'lim bo'yicha takliflar taqdimotida yangi tizim ma'lum qilindi:\n\n📅 <b>2027-yil 1-sentabrdan</b> har yili maktablarning <b>ta'lim sifati indeksi</b> shakllantiriladi — maktablar «yashil», «sariq» va «qizil» toifalarga bo'linadi.\n\n📊 <b>Indeks 3 omilga asoslanadi:</b>\n1️⃣ o'quvchilarning natijalari va faolligi;\n2️⃣ maktabdagi ma'naviy muhit;\n3️⃣ pedagoglar salohiyati.\n\n🤝 Yuqori natijali maktablar rahbar va pedagoglari «qizil» maktablarga biriktiriladi. Maktab toifasi yaxshilansa, ularga bir yil davomida <b>30% ustama</b> to'lash taklif qilindi.\n\n💬 Bu tizim haqida fikringiz qanday? Izohda yozing!\n\nManba: <a href=\"https://www.gazeta.uz/oz/2026/12/10/schools/\">gazeta.uz</a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3912,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797048949,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0hrHMp1cpQpIFHlG3C1OSF3_n90HwACahFrG7gV7FBCkonvpkDCrAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADahFrG7gV7FB4",
+      "file_size": 1561,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0hrHMp1cpQpIFHlG3C1OSF3_n90HwACahFrG7gV7FBCkonvpkDCrAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADahFrG7gV7FBy",
+      "file_size": 19487,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0hrHMp1cpQpIFHlG3C1OSF3_n90HwACahFrG7gV7FBCkonvpkDCrAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADahFrG7gV7FB9",
+      "file_size": 64196,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0hrHMp1cpQpIFHlG3C1OSF3_n90HwACahFrG7gV7FBCkonvpkDCrAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADahFrG7gV7FB-",
+      "file_size": 118416,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD0hrHMp1cpQpIFHlG3C1OSF3_n90HwACahFrG7gV7FBCkonvpkDCrAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADahFrG7gV7FB8",
+      "file_size": 268821,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🟢🟡🔴 Maktablar ta'lim sifatiga ko'ra uch toifaga ajratiladi\n\nPrezidentga ta'lim bo'yicha takliflar taqdimotida yangi tizim ma'lum qilindi:\n\n📅 2027-yil 1-sentabrdan har yili maktablarning ta'lim sifati indeksi shakllantiriladi — maktablar «yashil», «sariq» va «qizil» toifalarga bo'linadi.\n\n📊 Indeks 3 omilga asoslanadi:\n1️⃣ o'quvchilarning natijalari va faolligi;\n2️⃣ maktabdagi ma'naviy muhit;\n3️⃣ pedagoglar salohiyati.\n\n🤝 Yuqori natijali maktablar rahbar va pedagoglari «qizil» maktablarga biriktiriladi. Maktab toifasi yaxshilansa, ularga bir yil davomida 30% ustama to'lash taklif qilindi.\n\n💬 Bu tizim haqida fikringiz qanday? Izohda yozing!\n\nManba: gazeta.uz\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 54,
+      "type": "bold"
+     },
+     {
+      "offset": 145,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 190,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 296,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 565,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 661,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://www.gazeta.uz/oz/2026/12/10/schools/"
+     },
+     {
+      "offset": 675,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 675,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 701,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 701,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 719,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 760,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 760,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 776,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 776,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 793,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 793,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-12T04:15:49.931617+00:00"
+}
