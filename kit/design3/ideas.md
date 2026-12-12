@@ -34,6 +34,6 @@ Kind: maslahat 4, izoh-savol 4, test e'lon/natija 6, qabul 3, ustoz 3, yangilik/
 - Chor 9: 09:15 [x] O'zbekiston: AI ta'limi 1-sinfdan (Prezident, 3-dek; tafs.uz, AKIpress). NY pauzasi 8-dek da chiqqan edi.
 - Pay 10: 09:15 "Beruniy kim bo'lgan? 3 fakt" (puzzle/quote) · 19:30 matematika e'loni.
 - [x] Ju 11: 09:15 "Imtihon kuni" (4 maslahat, split) — chiqdi; (12–14-dek multilevel oldidan).
-- Sha 12: 09:15 Qishki kun iborasi (quote) · 19:30 rus e'loni.
+- [x] Sha 12: 09:15 Maktablar sifat indeksi yashil/sariq/qizil (gazeta.uz 10-dek) chiqdi; kun iborasi keyinga · 19:30 rus e'loni.
 - Ya 13: 09:15 Milliy sertifikat dekabr jadvali (huquqshunoslik birinchi marta) · 19:30 rus natija.
 - [x] Qishki ta'til 28-dek–10-yan (nizom 140-son, 26-band; anhor.uz, zamin.uz) — 10-dek 09:15 da chiqdi.
