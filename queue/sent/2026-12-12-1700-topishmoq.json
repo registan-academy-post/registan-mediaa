@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-12-1700-topishmoq",
+ "not_before": "2026-12-12T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-12/1700_topishmoq.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: B) 12!</b> 3 bola 3 soatda 3 ta qor odam yasasa, 1 bola 3 soatda 1 ta yasaydi. 6 soatda har bir bola 2 tadan: 6 × 2 = 12 ⛄ To'g'ri topganlarga rahmat 👏\n\n❄️🧩 <b>QISHKI TOPISHMOQ: BU NIMA?</b>\n\n🖌 Qo'li yo'q, lekin rasm chizadi.\n🪟 Faqat qishda, derazaga naqsh soladi.\n☀️ Quyosh chiqsa — izsiz yo'qoladi.\n\n⭐ Bonus: javobning inglizchasini ham yozing!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3919,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797076852,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD09rHTd0LWCirwO43UwuVSUsteE55AACCBFrGx5m7FCcO6fb-H-vawEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADCBFrGx5m7FB4",
+      "file_size": 1330,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD09rHTd0LWCirwO43UwuVSUsteE55AACCBFrGx5m7FCcO6fb-H-vawEAAwIAA20AAz0E",
+      "file_unique_id": "AQADCBFrGx5m7FBy",
+      "file_size": 14059,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD09rHTd0LWCirwO43UwuVSUsteE55AACCBFrGx5m7FCcO6fb-H-vawEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADCBFrGx5m7FB9",
+      "file_size": 46688,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD09rHTd0LWCirwO43UwuVSUsteE55AACCBFrGx5m7FCcO6fb-H-vawEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADCBFrGx5m7FB-",
+      "file_size": 81773,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD09rHTd0LWCirwO43UwuVSUsteE55AACCBFrGx5m7FCcO6fb-H-vawEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADCBFrGx5m7FB8",
+      "file_size": 196574,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: B) 12! 3 bola 3 soatda 3 ta qor odam yasasa, 1 bola 3 soatda 1 ta yasaydi. 6 soatda har bir bola 2 tadan: 6 × 2 = 12 ⛄ To'g'ri topganlarga rahmat 👏\n\n❄️🧩 QISHKI TOPISHMOQ: BU NIMA?\n\n🖌 Qo'li yo'q, lekin rasm chizadi.\n🪟 Faqat qishda, derazaga naqsh soladi.\n☀️ Quyosh chiqsa — izsiz yo'qoladi.\n\n⭐ Bonus: javobning inglizchasini ham yozing!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 172,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 361,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 428,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 428,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 446,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 487,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 487,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 503,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 503,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 520,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 520,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-12T12:00:52.380614+00:00"
+}
