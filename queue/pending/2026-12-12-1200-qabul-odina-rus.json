@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-12-1200-qabul-odina-rus",
+ "not_before": "2026-12-12T12:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-12/1200_qabul_odina_rus.jpg?v=1",
+    "caption": "🎉🔥 <b>RUS TILI GURUHIGA QABUL OCHIQ!</b> 🔥🎉\n\n👩‍🏫 <b>Ustoz: Odinaxon Akromxo'jayeva</b>\n\n🏅 <b>Tajriba: 3 yil</b>\n\n📅 <b>Dars kunlari: Juft kunlar (Seshanba, Payshanba, Shanba)</b>\n\n⏰ <b>Soati: 10:30–12:00</b>\n\n🗣 <b>Ruschani tushunasiz-u, gapirishga qiynalasizmi? Amaliy mashg'ulotlarda erkin suhbat, to'g'ri talaffuz va grammatika!</b>\n\n🎁 <b>Birinchi dars mutlaqo bepul!</b>\n\n⚡️ <b>Guruhda joylar soni cheklangan, shoshiling!</b>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
