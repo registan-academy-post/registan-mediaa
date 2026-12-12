@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-12-1930-test-rus",
+ "not_before": "2026-12-12T19:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-12/1930_test_rus_elon.jpg?v=1",
+    "caption": "🏆🔥 <b>KUNLIK TEST: RUS TILI</b> 🔥🏆\n\n📚 <b>Mavzular: Kelishiklar (Родительный, Дательный, Творительный, Предложный), sonlardan keyin otlar, fe'l zamonlari va vid, harakat fe'llari, qiyosiy daraja, shart mayli, который</b>\n\n📝 <b>15 ta savol · Har biri 2.5 ball</b>\n\n⏱ <b>Vaqt: 15 daqiqa</b>\n\n📅 <b>Test 13.12 soat 19:30 gacha ochiq</b>\n\n🥇🥈🥉 <b>TOP-3 ga: Registon sertifikati, 🎁 BEPUL DARS va 🎡 sovg'a barabani!</b>\n\n🧠 <b>Bu safar savollar qiyinroq — o'zingizni sinab ko'ring!</b>\n\n👉 <a href=\"https://t.me/RegistanAcademyYordamchiBot?start=test_20261212\"><b>🚀 TESTNI BOSHLASH</b></a>\n\n💬 <b>Necha ball olganingizni izohda yozing!</b>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3920,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797085853,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1BrHVqdscK0ruByiinjiCh0MYdfpQACAhFrG58P7VA_PKLAdyDsngEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADAhFrG58P7VB4",
+      "file_size": 1338,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1BrHVqdscK0ruByiinjiCh0MYdfpQACAhFrG58P7VA_PKLAdyDsngEAAwIAA20AAz0E",
+      "file_unique_id": "AQADAhFrG58P7VBy",
+      "file_size": 15364,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1BrHVqdscK0ruByiinjiCh0MYdfpQACAhFrG58P7VA_PKLAdyDsngEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADAhFrG58P7VB9",
+      "file_size": 49784,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1BrHVqdscK0ruByiinjiCh0MYdfpQACAhFrG58P7VA_PKLAdyDsngEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADAhFrG58P7VB-",
+      "file_size": 91011,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1BrHVqdscK0ruByiinjiCh0MYdfpQACAhFrG58P7VA_PKLAdyDsngEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADAhFrG58P7VB8",
+      "file_size": 208130,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🔥 KUNLIK TEST: RUS TILI 🔥🏆\n\n📚 Mavzular: Kelishiklar (Родительный, Дательный, Творительный, Предложный), sonlardan keyin otlar, fe'l zamonlari va vid, harakat fe'llari, qiyosiy daraja, shart mayli, который\n\n📝 15 ta savol · Har biri 2.5 ball\n\n⏱ Vaqt: 15 daqiqa\n\n📅 Test 13.12 soat 19:30 gacha ochiq\n\n🥇🥈🥉 TOP-3 ga: Registon sertifikati, 🎁 BEPUL DARS va 🎡 sovg'a barabani!\n\n🧠 Bu safar savollar qiyinroq — o'zingizni sinab ko'ring!\n\n👉 🚀 TESTNI BOSHLASH\n\n💬 Necha ball olganingizni izohda yozing!\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 36,
+      "length": 174,
+      "type": "bold"
+     },
+     {
+      "offset": 215,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 250,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 270,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 312,
+      "length": 68,
+      "type": "bold"
+     },
+     {
+      "offset": 385,
+      "length": 54,
+      "type": "bold"
+     },
+     {
+      "offset": 444,
+      "length": 18,
+      "type": "text_link",
+      "url": "https://t.me/RegistanAcademyYordamchiBot?start=test_20261212"
+     },
+     {
+      "offset": 444,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 467,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 510,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 510,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 528,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 569,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 569,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 585,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 585,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 602,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 602,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-12T14:30:53.562532+00:00"
+}
