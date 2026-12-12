@@ -1,0 +1,191 @@
+{
+ "id": "2026-12-12-1500-tez-hisob",
+ "not_before": "2026-12-12T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-12/1500_tez_hisob.jpg?v=1",
+    "caption": "🧮 <b>Kalkulyatorsiz tez hisoblash: 4 ta oson usul</b>\n\n1️⃣ <b>11 ga ko'paytirish (2 xonali son):</b> chetki raqamlarni yozing, o'rtasiga ularning yig'indisini qo'ying.\n53 × 11 → 5 | 5+3 | 3 = <b>583</b>\nYig'indi 10 dan oshsa, 1 ni chapga o'tkazing: 78 × 11 = <b>858</b>\n\n2️⃣ <b>5 ga ko'paytirish:</b> 10 ga ko'paytirib, 2 ga bo'ling.\n46 × 5 = 460 : 2 = <b>230</b>\n\n3️⃣ <b>9 ga ko'paytirish:</b> 10 ga ko'paytirib, sonning o'zini ayiring.\n37 × 9 = 370 − 37 = <b>333</b>\n\n4️⃣ <b>5 bilan tugagan sonning kvadrati:</b> o'nliklar raqamini keyingi songa ko'paytiring, oxiriga 25 yozing.\n35² → 3 × 4 = 12 → <b>1225</b>\n\n💡 Kuniga 5 daqiqa mashq — testlarda vaqtingiz tejaladi!\n\n💬 Sinab ko'ring: <b>64 × 11 = ?</b> Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3918,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797069655,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD05rHRtXICskGTRGx8GqyNbYi-9WUAACgxBrGxAF7VBnkBeDCvBntQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADgxBrGxAF7VB4",
+      "file_size": 1460,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD05rHRtXICskGTRGx8GqyNbYi-9WUAACgxBrGxAF7VBnkBeDCvBntQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADgxBrGxAF7VBy",
+      "file_size": 16851,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD05rHRtXICskGTRGx8GqyNbYi-9WUAACgxBrGxAF7VBnkBeDCvBntQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADgxBrGxAF7VB9",
+      "file_size": 54452,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD05rHRtXICskGTRGx8GqyNbYi-9WUAACgxBrGxAF7VBnkBeDCvBntQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADgxBrGxAF7VB-",
+      "file_size": 100094,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD05rHRtXICskGTRGx8GqyNbYi-9WUAACgxBrGxAF7VBnkBeDCvBntQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADgxBrGxAF7VB8",
+      "file_size": 227778,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧮 Kalkulyatorsiz tez hisoblash: 4 ta oson usul\n\n1️⃣ 11 ga ko'paytirish (2 xonali son): chetki raqamlarni yozing, o'rtasiga ularning yig'indisini qo'ying.\n53 × 11 → 5 | 5+3 | 3 = 583\nYig'indi 10 dan oshsa, 1 ni chapga o'tkazing: 78 × 11 = 858\n\n2️⃣ 5 ga ko'paytirish: 10 ga ko'paytirib, 2 ga bo'ling.\n46 × 5 = 460 : 2 = 230\n\n3️⃣ 9 ga ko'paytirish: 10 ga ko'paytirib, sonning o'zini ayiring.\n37 × 9 = 370 − 37 = 333\n\n4️⃣ 5 bilan tugagan sonning kvadrati: o'nliklar raqamini keyingi songa ko'paytiring, oxiriga 25 yozing.\n35² → 3 × 4 = 12 → 1225\n\n💡 Kuniga 5 daqiqa mashq — testlarda vaqtingiz tejaladi!\n\n💬 Sinab ko'ring: 64 × 11 = ? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 44,
+      "type": "bold"
+     },
+     {
+      "offset": 53,
+      "length": 34,
+      "type": "bold"
+     },
+     {
+      "offset": 179,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 239,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 248,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 319,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 328,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 410,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 419,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 538,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 620,
+      "length": 11,
+      "type": "bold"
+     },
+     {
+      "offset": 659,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 659,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 685,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 685,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 703,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 744,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 744,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 760,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 760,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 777,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 777,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-12T10:00:55.970647+00:00"
+}
