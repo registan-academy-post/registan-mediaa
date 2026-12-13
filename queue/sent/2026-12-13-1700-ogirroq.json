@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-13-1700-ogirroq",
+ "not_before": "2026-12-13T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-13/1700_ogirroq.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: AYOZ!</b> Qishda derazaga naqsh soladigan, quyosh chiqsa yo'qoladigan — ayozning qirov naqshlari. Inglizchasi — <b>frost</b> ❄️ To'g'ri topganlarga rahmat 👏\n\n🧠⚖️ <b>QAYSI BIRI OG'IRROQ?</b>\n\n🧊 1 kilogramm muz\n☁️ 1 kilogramm paxta\n❄️ 1 kilogramm qor\n\n💡 Shoshilmang — bu savolda ko'pchilik adashadi!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3927,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797163250,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1drHojyQxpEKGzkicdqTPcHuedaSgACBxFrG-vd_VC_BAPLSstgxgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADBxFrG-vd_VB4",
+      "file_size": 1369,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1drHojyQxpEKGzkicdqTPcHuedaSgACBxFrG-vd_VC_BAPLSstgxgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADBxFrG-vd_VBy",
+      "file_size": 17145,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1drHojyQxpEKGzkicdqTPcHuedaSgACBxFrG-vd_VC_BAPLSstgxgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADBxFrG-vd_VB9",
+      "file_size": 57567,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1drHojyQxpEKGzkicdqTPcHuedaSgACBxFrG-vd_VC_BAPLSstgxgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADBxFrG-vd_VB-",
+      "file_size": 104037,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1drHojyQxpEKGzkicdqTPcHuedaSgACBxFrG-vd_VC_BAPLSstgxgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADBxFrG-vd_VB8",
+      "file_size": 236286,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: AYOZ! Qishda derazaga naqsh soladigan, quyosh chiqsa yo'qoladigan — ayozning qirov naqshlari. Inglizchasi — frost ❄️ To'g'ri topganlarga rahmat 👏\n\n🧠⚖️ QAYSI BIRI OG'IRROQ?\n\n🧊 1 kilogramm muz\n☁️ 1 kilogramm paxta\n❄️ 1 kilogramm qor\n\n💡 Shoshilmang — bu savolda ko'pchilik adashadi!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 125,
+      "length": 5,
+      "type": "bold"
+     },
+     {
+      "offset": 170,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 305,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 372,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 372,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 390,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 431,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 431,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 447,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 447,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 464,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 464,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-13T12:00:50.921005+00:00"
+}
