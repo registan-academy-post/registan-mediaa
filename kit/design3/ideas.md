@@ -5,7 +5,18 @@ Qoidalar: faqat haqiqiy, manbasi bor yangilik (rasmiy manba yoki 2 ta mustaqil O
 Ishlatilganini [x] qiling va sanasini yozing.
 
 ## Yangiliklar navbati (eng yangisi tepada)
-- [ ] (6-dekabr trend) Milliy sertifikat dekabr sessiyasi: chet tillari (multilevel) 12–14-dekabr; huquqshunoslik 23-dek (birinchi marta, VMQ 411, 29-iyul);
+- [ ] (13-dekabr trend) 🏆 JAVOHIR SINDAROV — JAHON CHEMPIONI! 10-dekabr, Jeneva: Gukeshni 7,5–5,5 hisobida yengdi (13-o'yinda durang bilan).
+      O'zbekistondan birinchi mutlaq jahon chempioni, 21 yoshda — tarixdagi 2-eng yosh chempion. Manba: chess.com, ChessBase, Euronews (11-dek), kun.uz.
+      G'oya: 14-dek 09:15 hero/quote — "Mehnat + sabr = toj" + shaxmat va matematika bog'liqligi; 17:00 shaxmat jumbog'i.
+- [ ] (13-dekabr trend) 9-sinfda Asosiy davlat imtihoni, 11-sinfda Yagona davlat imtihoni TAKLIF qilindi (Prezident taqdimoti, 10-dek):
+      natija bitiruv + litsey/texnikum/OTM qabuliga; sinov 2027/2028 o'quv yili oxirida Navoiy va Toshkent viloyatlarida. Har yili ~1 mln bitiruvchi.
+      Manba: gazeta.uz, daryo.uz, spot.uz, kun.uz (10-dek). DIQQAT: bu hali taklif — "taklif qilindi" deb yozing.
+- [ ] (13-dekabr trend) Talaba va o'quvchilarga poyezd va aviachiptalarga 50% chegirma: 18-dekabr 2026 – 10-yanvar 2027 (daryo.uz, uzdaily.uz).
+      Istisnolar (Afrosiyob, SV) 2026 uchun tasdiqlanmagan — yozmang. G'oya: 17 yoki 18-dek 09:15 "Ta'tilga tayyormisiz?" poster.
+- [ ] Multilevel (12–14-dek) natijalari taxminan 1 haftada (rasmiy sana yo'q; uzbmb.uz, my.uzbmb.uz). G'oya: 19–21-dek "Natija keldi: keyingi qadam" — faqat uzbmb e'lon qilsa.
+- [ ] Dunyo: AQShda 50+ ta'lim tashkiloti Google dan qidiruv va AI ni ajratishni so'radi; Common Sense Media 36 000+ imzoli petitsiya (Education Week, dekabr).
+      Massachusets o'qituvchilar uyushmasi o'quvchilar uchun AI ga 1 yillik moratoriy so'ramoqda. G'oya: "AI — yordamchimi yoki xavf?" so'rovnoma.
+- [~] (6-dekabr trend; 13-dek: multilevel o'tdi, qolganlari uzbmb.uz da tasdiqlanmagan — tasdiqsiz postlamang) Milliy sertifikat dekabr sessiyasi: chet tillari (multilevel) 12–14-dekabr; huquqshunoslik 23-dek (birinchi marta, VMQ 411, 29-iyul);
       geografiya 25-dek; ona tili/rus tili va adabiyot 26–28-dek; tarix 29-dek. Manba: infoedu.uz, uzexam.uz (norasmiy, sanalar biroz farq qiladi) — uzbmb.uz da tekshiring.
       G'oya: "Imtihon kuni: 5 ta qoida" (11-dekabr 09:15) va "Natija kutayotganlarga" (15-dekabr).
 - [ ] Toshkentda dekabrda STEAM AHEAD Global Finals 2026 xalqaro olimpiadasi: 40+ davlatdan 3000+ ishtirokchi kutilmoqda (uzdaily.uz, avgust). Sanani tekshirib post.
@@ -35,5 +46,18 @@ Kind: maslahat 4, izoh-savol 4, test e'lon/natija 6, qabul 3, ustoz 3, yangilik/
 - Pay 10: 09:15 "Beruniy kim bo'lgan? 3 fakt" (puzzle/quote) · 19:30 matematika e'loni.
 - [x] Ju 11: 09:15 "Imtihon kuni" (4 maslahat, split) — chiqdi; (12–14-dek multilevel oldidan).
 - [x] Sha 12: 09:15 Maktablar sifat indeksi yashil/sariq/qizil (gazeta.uz 10-dek) chiqdi; kun iborasi keyinga · 19:30 rus e'loni.
-- Ya 13: 09:15 Milliy sertifikat dekabr jadvali (huquqshunoslik birinchi marta) · 19:30 rus natija.
+- [ ] Ya 13: Milliy sertifikat jadvali — ishlatilmadi (tasdiqlanmagan). [x] 19:30 rus natija chiqdi (3 qatnashchi).
 - [x] Qishki ta'til 28-dek–10-yan (nizom 140-son, 26-band; anhor.uz, zamin.uz) — 10-dek 09:15 da chiqdi.
+
+## Keyingi hafta rejasi (14–20-dekabr) — 13-dekabr trend tahlili
+O'tgan hafta (7–13-dek, 43 post): poster 15, hero 11, split 10, results 3, puzzle 1, quote 1 — poster ko'p; quote/puzzle KAM, bu hafta kamida 2 tadan.
+Kind: qabul 7, izoh-savol 7, maslahat 6, viktorina 6, yangilik 5, test 6, ustoz 1 (14 kunlik qoida tufayli — 17-dekdan Mirzohid, 18 E'zoza, 19 Johns, 20 Rayxona).
+Natija postlari: ingliz 3, matematika 4, rus 3 qatnashchi. TOP-3 da Jasur R. va Elbek R. qayta-qayta — "haftaning faoli" g'oyasi (faqat haqiqiy ma'lumot).
+- Du 14: 08:00 Yangi hafta (Se ingliz, Pay matematika, Sha rus) · 09:15 JAVOHIR SINDAROV — jahon chempioni (hero, manba chess.com/Euronews).
+- Se 15: 09:15 Yagona davlat imtihoni taklifi (poster: 9-sinf ADI / 11-sinf YDI / sinov 2027-28) · 13:30 viktorina · 19:30 ingliz e'lon (quiz 20261215 tayyor).
+- Chor 16: 09:15 "Shaxmat aqlni qanday charxlaydi? 3 fakt" (quote; faqat manbali fakt) · 19:30 ingliz natija.
+- Pay 17: 09:15 Talabalar chiptasiga 50% chegirma 18-dek–10-yan (poster) · 13:30 Mirzohid ustoz (14 kun o'tdi) · 19:30 matematika e'lon (quiz 20261217 tayyor).
+- Ju 18: 09:15 "Ta'tilda 14 kunlik ingliz tili challenge" (puzzle/poster) · 19:30 matematika natija.
+- Sha 19: 09:15 "AI — yordamchimi yoki xavf?" (dunyo yangiligi + 3 qoida) · 19:30 rus e'lon (quiz 20261219 — TUZISH KERAK).
+- Ya 20: 09:15 Multilevel natijasi chiqqan bo'lsa "Natija keldi: keyingi qadam", aks holda kun iborasi (quote) · 19:30 rus natija.
+- 17:00 g'oyalari: shaxmat jumbog'i (Sindarov sharafiga), "Faqat 1% topadi", emoji topishmoq, IQ ketma-ketlik, qishki illyuziya.
