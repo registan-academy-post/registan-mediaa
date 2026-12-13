@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-13-1330-viktorina-rus",
+ "not_before": "2026-12-13T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-13/1330_viktorina_rus.jpg?v=1",
+    "caption": "❄️🇷🇺 <b>QISHKI RUS TILI VIKTORINASI!</b> 🇷🇺❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Rus tili testi bugun 19:30 gacha ochiq — <a href=\"https://t.me/RegistanAcademyYordamchiBot?start=test_20261212\"><b>ulgurib qoling!</b></a>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) Сегодня очень ___ — на улице −15°C. 🥶",
+    "options": [
+     "холодно",
+     "тепло",
+     "жарко",
+     "душно"
+    ],
+    "type": "quiz",
+    "correct_option_id": 0,
+    "is_anonymous": true,
+    "explanation": "−15°C — qahraton sovuq: «холодно». Тепло — iliq, жарко — issiq, душно — dim."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) У меня нет ___ (шапка). 🧢",
+    "options": [
+     "шапка",
+     "шапки",
+     "шапку",
+     "шапкой"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "«Нет» dan keyin Родительный падеж: нет шапки, нет шарфа, нет перчаток."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) Дед Мороз пришёл ___ подарками. 🎁",
+    "options": [
+     "с",
+     "без",
+     "для",
+     "на"
+    ],
+    "type": "quiz",
+    "correct_option_id": 0,
+    "is_anonymous": true,
+    "explanation": "«С подарками» — sovg'alar bilan. «С» dan keyin Творительный падеж: с подарками, с другом."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3923,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797150656,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1NrHlfAELh-_F4SvB3ssI70LjPx7AACDxFrG7vH9VBIO_FE33niQgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADDxFrG7vH9VB4",
+      "file_size": 1481,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1NrHlfAELh-_F4SvB3ssI70LjPx7AACDxFrG7vH9VBIO_FE33niQgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADDxFrG7vH9VBy",
+      "file_size": 16175,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1NrHlfAELh-_F4SvB3ssI70LjPx7AACDxFrG7vH9VBIO_FE33niQgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADDxFrG7vH9VB9",
+      "file_size": 53839,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1NrHlfAELh-_F4SvB3ssI70LjPx7AACDxFrG7vH9VBIO_FE33niQgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADDxFrG7vH9VB-",
+      "file_size": 95011,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1NrHlfAELh-_F4SvB3ssI70LjPx7AACDxFrG7vH9VBIO_FE33niQgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADDxFrG7vH9VB8",
+      "file_size": 219062,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🇷🇺 QISHKI RUS TILI VIKTORINASI! 🇷🇺❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Rus tili testi bugun 19:30 gacha ochiq — ulgurib qoling!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 250,
+      "length": 15,
+      "type": "text_link",
+      "url": "https://t.me/RegistanAcademyYordamchiBot?start=test_20261212"
+     },
+     {
+      "offset": 250,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 270,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 270,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 296,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 296,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 314,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 355,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 355,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 371,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 371,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 388,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 388,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3924,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797150656,
+    "poll": {
+     "id": "5256121019101354413",
+     "question": "1) Сегодня очень ___ — на улице −15°C. 🥶",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "холодно",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "тепло",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "жарко",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "душно",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 0,
+     "correct_option_ids": [
+      0
+     ],
+     "explanation": "−15°C — qahraton sovuq: «холодно». Тепло — iliq, жарко — issiq, душно — dim.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3925,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797150657,
+    "poll": {
+     "id": "5256121019101354414",
+     "question": "2) У меня нет ___ (шапка). 🧢",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "шапка",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "шапки",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "шапку",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "шапкой",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "«Нет» dan keyin Родительный падеж: нет шапки, нет шарфа, нет перчаток.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3926,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797150657,
+    "poll": {
+     "id": "5256121019101354415",
+     "question": "3) Дед Мороз пришёл ___ подарками. 🎁",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "с",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "без",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "для",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "на",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 0,
+     "correct_option_ids": [
+      0
+     ],
+     "explanation": "«С подарками» — sovg'alar bilan. «С» dan keyin Творительный падеж: с подарками, с другом.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-13T08:30:57.487588+00:00"
+}
