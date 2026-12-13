@@ -1,0 +1,176 @@
+{
+ "id": "20261215",
+ "title": "Ingliz tili: B1 grammatika",
+ "opens": "2026-12-15 19:30",
+ "closes": "2026-12-16 19:30",
+ "limit_min": 15,
+ "point": 2.5,
+ "topics": "Past Perfect, Second Conditional, ko'chirma gap, Passive, look forward to + -ing, whose, mustn't / don't have to, for/since, so/such/too, I wish, neither…nor, would rather, yet, the more…the better",
+ "questions": [
+  {
+   "q": "By the time we arrived, the film ___.",
+   "o": [
+    "started",
+    "had started",
+    "has started",
+    "starts"
+   ],
+   "c": 1,
+   "e": "Ikki o'tgan ishdan oldinrog'i — Past Perfect: had started (biz kelgunimizcha film boshlanib bo'lgan)."
+  },
+  {
+   "q": "If I ___ more time, I would learn Chinese.",
+   "o": [
+    "have",
+    "had",
+    "will have",
+    "would have"
+   ],
+   "c": 1,
+   "e": "Second Conditional (hozirgi xayoliy holat): If + Past Simple, would + fe'l → If I had."
+  },
+  {
+   "q": "She asked me if I ___ coffee.",
+   "o": [
+    "like",
+    "liked",
+    "am liking",
+    "will like"
+   ],
+   "c": 1,
+   "e": "Ko'chirma gapda zamon bir qadam orqaga suriladi: «Do you like…?» → asked if I liked."
+  },
+  {
+   "q": "The letter ___ yesterday.",
+   "o": [
+    "was sent",
+    "has sent",
+    "sent",
+    "is sending"
+   ],
+   "c": 0,
+   "e": "Xat o'zi yubormaydi — majhul nisbat (Passive), yesterday → Past Simple Passive: was sent."
+  },
+  {
+   "q": "I'm looking forward to ___ you.",
+   "o": [
+    "see",
+    "seeing",
+    "saw",
+    "be seen"
+   ],
+   "c": 1,
+   "e": "«look forward to» dagi to — predlog, undan keyin -ing: looking forward to seeing."
+  },
+  {
+   "q": "He's the man ___ car was stolen.",
+   "o": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "c": 2,
+   "e": "Egalik bildiradi (uning mashinasi) — whose."
+  },
+  {
+   "q": "You ___ smoke here. It's forbidden.",
+   "o": [
+    "mustn't",
+    "don't have to",
+    "needn't",
+    "shouldn't to"
+   ],
+   "c": 0,
+   "e": "Taqiq — mustn't. «don't have to» = shart emas (taqiq emas)."
+  },
+  {
+   "q": "She has been working here ___ three years.",
+   "o": [
+    "since",
+    "for",
+    "during",
+    "from"
+   ],
+   "c": 1,
+   "e": "Davomiylik (qancha vaqt) — for; boshlanish nuqtasi (2020 dan) — since."
+  },
+  {
+   "q": "It was ___ cold that we stayed at home.",
+   "o": [
+    "such",
+    "so",
+    "too",
+    "very"
+   ],
+   "c": 1,
+   "e": "so + sifat + that: so cold that. «such» dan keyin ot keladi: such a cold day."
+  },
+  {
+   "q": "This box is ___ heavy for me to carry.",
+   "o": [
+    "so",
+    "such",
+    "too",
+    "enough"
+   ],
+   "c": 2,
+   "e": "too + sifat + for/to — haddan tashqari, qila olmaslik: too heavy to carry."
+  },
+  {
+   "q": "I wish I ___ taller.",
+   "o": [
+    "am",
+    "were",
+    "will be",
+    "have been"
+   ],
+   "c": 1,
+   "e": "Hozirgi orzu — wish + Past Simple; to be uchun rasmiy shakl were: I wish I were."
+  },
+  {
+   "q": "Neither Tom ___ Anna came to the party.",
+   "o": [
+    "or",
+    "nor",
+    "and",
+    "but"
+   ],
+   "c": 1,
+   "e": "neither … nor — na …, na …: Neither Tom nor Anna."
+  },
+  {
+   "q": "I'd rather you ___ at home tonight.",
+   "o": [
+    "stay",
+    "stayed",
+    "staying",
+    "to stay"
+   ],
+   "c": 1,
+   "e": "«would rather» + boshqa shaxs → Past Simple: I'd rather you stayed."
+  },
+  {
+   "q": "We haven't heard from him ___.",
+   "o": [
+    "yet",
+    "already",
+    "still",
+    "ever"
+   ],
+   "c": 0,
+   "e": "Inkor va savolda gap oxirida — yet: haven't … yet."
+  },
+  {
+   "q": "The more you practise, ___ you get.",
+   "o": [
+    "the better",
+    "better",
+    "the best",
+    "more better"
+   ],
+   "c": 0,
+   "e": "«The + qiyosiy …, the + qiyosiy»: The more …, the better."
+  }
+ ]
+}
