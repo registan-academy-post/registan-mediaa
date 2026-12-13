@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-13-0915-kun-iborasi",
+ "not_before": "2026-12-13T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-13/0915_kun_iborasi.jpg?v=1",
+    "caption": "🇬🇧❄️ <b>KUN IBORASI: The tip of the iceberg</b>\n\n📖 <b>So'zma-so'z:</b> «aysbergning uchi»\n💡 <b>Ma'nosi:</b> katta muammo yoki hodisaning faqat ko'rinib turgan kichik qismi. Aysbergning katta qismi suv ostida yashiringanidek, asosiy qism hali ko'rinmaydi.\n\n✍️ <b>Misollar:</b>\n• <i>These mistakes are just the tip of the iceberg.</i>\n— Bu xatolar muammoning faqat ko'rinib turgan qismi.\n• <i>The money we lost is only the tip of the iceberg.</i>\n— Yo'qotgan pulimiz muammoning bir chekkasi, xolos.\n\n🎯 IELTS Speaking va Writing'da muammo haqida gapirganda ishlatsangiz, nutqingiz tabiiyroq eshitiladi.\n\n💬 Shu ibora bilan o'zingiz gap tuzib, izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3921,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797135348,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1FrHhv0tY0jjH9MjNjKkymKgjYRZgACqhJrGzMb9VDPSdp3wmUWogEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADqhJrGzMb9VB4",
+      "file_size": 1235,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1FrHhv0tY0jjH9MjNjKkymKgjYRZgACqhJrGzMb9VDPSdp3wmUWogEAAwIAA20AAz0E",
+      "file_unique_id": "AQADqhJrGzMb9VBy",
+      "file_size": 12026,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1FrHhv0tY0jjH9MjNjKkymKgjYRZgACqhJrGzMb9VDPSdp3wmUWogEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADqhJrGzMb9VB9",
+      "file_size": 38640,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1FrHhv0tY0jjH9MjNjKkymKgjYRZgACqhJrGzMb9VDPSdp3wmUWogEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADqhJrGzMb9VB-",
+      "file_size": 71142,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1FrHhv0tY0jjH9MjNjKkymKgjYRZgACqhJrGzMb9VDPSdp3wmUWogEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADqhJrGzMb9VB8",
+      "file_size": 160011,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🇬🇧❄️ KUN IBORASI: The tip of the iceberg\n\n📖 So'zma-so'z: «aysbergning uchi»\n💡 Ma'nosi: katta muammo yoki hodisaning faqat ko'rinib turgan kichik qismi. Aysbergning katta qismi suv ostida yashiringanidek, asosiy qism hali ko'rinmaydi.\n\n✍️ Misollar:\n• These mistakes are just the tip of the iceberg.\n— Bu xatolar muammoning faqat ko'rinib turgan qismi.\n• The money we lost is only the tip of the iceberg.\n— Yo'qotgan pulimiz muammoning bir chekkasi, xolos.\n\n🎯 IELTS Speaking va Writing'da muammo haqida gapirganda ishlatsangiz, nutqingiz tabiiyroq eshitiladi.\n\n💬 Shu ibora bilan o'zingiz gap tuzib, izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 35,
+      "type": "bold"
+     },
+     {
+      "offset": 47,
+      "length": 12,
+      "type": "bold"
+     },
+     {
+      "offset": 82,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 242,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 254,
+      "length": 47,
+      "type": "italic"
+     },
+     {
+      "offset": 357,
+      "length": 49,
+      "type": "italic"
+     },
+     {
+      "offset": 622,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 622,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 648,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 648,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 666,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 707,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 707,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 723,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 723,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 740,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 740,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-13T04:15:48.300606+00:00"
+}
