@@ -7,6 +7,8 @@ Turlar:
  split  — yuqori yarmi to'q sariq + ulkan raqam/so'z, pastki yarmi oq kartochka. {"type":"split","big":"4","bigsub":"qadam","pill":"..","title":"..","rows":[["..",".."]]}
  puzzle — oq fon, savol, katta rasm (illusion.py yoki chizma), pastda variantlar. {"type":"puzzle","pill":"..","title":"..","img":"path.png","options":["41","47","74"],"sub":"Javobni izohda yozing!"}
  quote  — och sariq fon, katta qo'shtirnoq, iqtibos va muallif. {"type":"quote","pill":"..","text":"..","author":"..","sub":".."}
+ photo  — yuqori ~60% real foto (Pinterest: kit/design3/pinterest.js, egasi 14-dek), oq logo, pastda to'q sariq blok.
+          {"type":"photo","img":"path.jpg","pos":"center","pill":"..","sub":"..","title":"..","chips":[".."]}
 Hech qachon begona/AI odam surati ishlatilmaydi; photo faqat egasi bergan real surat (masalan kit/design2/photos/johns_cut.png)."""
 import json, sys, subprocess, pathlib, html as H
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -64,6 +66,13 @@ css = f'''
 .puzzle .ops{{position:absolute;left:64px;right:64px;bottom:140px;display:flex;gap:24px}}
 .puzzle .ops span{{flex:1;text-align:center;border:5px solid {K};border-radius:28px;padding:18px 0;font-weight:900;font-size:52px;background:#fff}}
 .puzzle .s{{position:absolute;left:0;right:0;bottom:0;height:110px;background:{O};color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:36px}}
+/* photo */
+.photo{{background:{O};color:#fff}} .photo .brand{{color:#fff}} .photo .brand svg path{{fill:#fff}}
+.photo .im{{position:absolute;left:0;top:0;width:1080px;height:{s.get("img_h",880)}px;object-fit:cover;object-position:{s.get("pos","center")}}}
+.photo .sh{{position:absolute;left:0;top:0;right:0;height:300px;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0))}}
+.photo .blk{{position:absolute;left:0;right:0;bottom:0;min-height:{1350-s.get("img_h",880)+60}px;background:{O};padding:46px 64px 56px;border-radius:56px 56px 0 0}}
+.photo .pill{{background:#fff;color:{O}}} .photo .sub{{font-weight:800;font-size:34px;margin-top:20px;opacity:.95}}
+.photo h1{{font-weight:900;font-size:{s.get("title_size",104)}px;line-height:.92;letter-spacing:-.03em;text-transform:uppercase;margin-top:12px}}
 /* quote */
 .quote{{background:linear-gradient(160deg,#FFF3C4,#FFD86B);color:{K}}} .quote .brand{{color:{K}}}
 .quote .pill{{position:absolute;left:64px;top:210px;background:{K};color:#fff}}
@@ -88,6 +97,9 @@ elif t == 'split':
 elif t == 'puzzle':
     ops = ''.join(f'<span>{e(o)}</span>' for o in s.get('options', []))
     body = f'<div class="p puzzle" id="p">{brand()}<span class="pill">{e(s["pill"])}</span><h1>{s["title"]}</h1><img class="im" src="file://{pathlib.Path(s["img"]).resolve()}"><div class="ops">{ops}</div><div class="s">{e(s.get("sub",""))}</div></div>'
+elif t == 'photo':
+    chips = ''.join(f'<span>{e(c)}</span>' for c in s.get('chips', []))
+    body = f'<div class="p photo" id="p"><img class="im" src="file://{pathlib.Path(s["img"]).resolve()}"><div class="sh"></div>{brand()}<div class="blk"><span class="pill">{e(s["pill"])}</span><div class="sub">{e(s.get("sub",""))}</div><h1>{s["title"]}</h1><div class="chips">{chips}</div></div></div>'
 else:
     body = f'<div class="p quote" id="p">{brand()}<span class="pill">{e(s["pill"])}</span><div class="q">“</div><div class="t">{e(s["text"])}</div><div class="a">— {e(s["author"])}</div><div class="s">{e(s.get("sub",""))}</div></div>'
 html = f'<html><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>'
