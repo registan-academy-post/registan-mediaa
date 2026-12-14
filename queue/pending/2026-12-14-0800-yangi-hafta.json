@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-14-0800-yangi-hafta",
+ "not_before": "2026-12-14T08:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-14/0800_yangi_hafta.jpg?v=1",
+    "caption": "☀️ <b>Xayrli tong! Yangi hafta boshlandi!</b>\n\nQishki ta'tilgacha atigi 2 hafta qoldi. Chorakni kuchli yakunlash uchun eng to'g'ri vaqt — aynan shu hafta! ❄️\n\n📅 <b>Haftalik testlar:</b>\n🇬🇧 Seshanba, 19:30 — Ingliz tili\n➗ Payshanba, 19:30 — Matematika\n🇷🇺 Shanba, 19:30 — Rus tili\n\n🏆 TOP-3 ga sertifikat, bepul dars va 🎡 sovg'a barabani!\n\n🎯 <b>Haftalik maslahat:</b> har kechqurun 15 daqiqa — bugungi darsni qayta ko'rib chiqing. 14 kun = 14 ta kichik g'alaba.\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
