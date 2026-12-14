@@ -5,7 +5,7 @@ Qoidalar: faqat haqiqiy, manbasi bor yangilik (rasmiy manba yoki 2 ta mustaqil O
 Ishlatilganini [x] qiling va sanasini yozing.
 
 ## Yangiliklar navbati (eng yangisi tepada)
-- [ ] (13-dekabr trend) 🏆 JAVOHIR SINDAROV — JAHON CHEMPIONI! 10-dekabr, Jeneva: Gukeshni 7,5–5,5 hisobida yengdi (13-o'yinda durang bilan).
+- [x] (14-dek 09:15) 🏆 JAVOHIR SINDAROV — JAHON CHEMPIONI! 10-dekabr, Jeneva: Gukeshni 7,5–5,5 hisobida yengdi (13-o'yinda durang bilan).
       O'zbekistondan birinchi mutlaq jahon chempioni, 21 yoshda — tarixdagi 2-eng yosh chempion. Manba: chess.com, ChessBase, Euronews (11-dek), kun.uz.
       G'oya: 14-dek 09:15 hero/quote — "Mehnat + sabr = toj" + shaxmat va matematika bog'liqligi; 17:00 shaxmat jumbog'i.
 - [ ] (13-dekabr trend) 9-sinfda Asosiy davlat imtihoni, 11-sinfda Yagona davlat imtihoni TAKLIF qilindi (Prezident taqdimoti, 10-dek):
