@@ -22,6 +22,7 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
 - 15:00 Maslahat posti, kunma-kun: ingliz tili, rus tili, matematika (6 kunda har biri 2 marta).
 - 17:00 Izoh uchun savol (egasi, 3-dekabr): illyuziya, jumboq, mantiqiy savol — izohda javob; qish mavzusi (dekabr–fevral). Ertasi kuni javobi.
 - Dizayn har postda almashadi (render2: hero/poster/split/quote/puzzle) — egasi 3-dekabr: hamma post bir xil bo'lmasin.
+- RAYXONA TEMIROVA ISHDAN KETADI (egasi, 14-dekabr): uning guruhlari va ustoz posti ENDI E'LON QILINMAYDI; o'rniga Mirzohid yoki Mr Johns.
 - REAL RASMLAR (egasi, 14-dekabr): Pinterestdan postga oid rasm (kit/design3/pinterest.js) + logo, render2 "photo" turi. Kuniga 2–3 ta. Watermark/begona logo/begona odam yuzi/personaj yo'q. Batafsil: kit/design3/README.md.
 - 19:30 Test (25-noyabrdan, egasi tasdiqladi): Seshanba ingliz tili e'lon, Chorshanba ingliz natija+keyingi;
   Payshanba matematika e'lon, Juma matematika natija+keyingi; Shanba rus tili e'lon, Yakshanba rus natija+keyingi. Dushanba 19:30 bo'sh.
