@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-14-0800-yangi-hafta",
+ "not_before": "2026-12-14T08:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-14/0800_yangi_hafta.jpg?v=1",
+    "caption": "☀️ <b>Xayrli tong! Yangi hafta boshlandi!</b>\n\nQishki ta'tilgacha atigi 2 hafta qoldi. Chorakni kuchli yakunlash uchun eng to'g'ri vaqt — aynan shu hafta! ❄️\n\n📅 <b>Haftalik testlar:</b>\n🇬🇧 Seshanba, 19:30 — Ingliz tili\n➗ Payshanba, 19:30 — Matematika\n🇷🇺 Shanba, 19:30 — Rus tili\n\n🏆 TOP-3 ga sertifikat, bepul dars va 🎡 sovg'a barabani!\n\n🎯 <b>Haftalik maslahat:</b> har kechqurun 15 daqiqa — bugungi darsni qayta ko'rib chiqing. 14 kun = 14 ta kichik g'alaba.\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3929,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797217237,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1lrH1vVb_7T9bife3h0Av2G5_f_cgAC9xBrGzFgBVHM623iAdpLDwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD9xBrGzFgBVF4",
+      "file_size": 1275,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1lrH1vVb_7T9bife3h0Av2G5_f_cgAC9xBrGzFgBVHM623iAdpLDwEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD9xBrGzFgBVFy",
+      "file_size": 13178,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1lrH1vVb_7T9bife3h0Av2G5_f_cgAC9xBrGzFgBVHM623iAdpLDwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD9xBrGzFgBVF9",
+      "file_size": 42879,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1lrH1vVb_7T9bife3h0Av2G5_f_cgAC9xBrGzFgBVHM623iAdpLDwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD9xBrGzFgBVF-",
+      "file_size": 74827,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1lrH1vVb_7T9bife3h0Av2G5_f_cgAC9xBrGzFgBVHM623iAdpLDwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD9xBrGzFgBVF8",
+      "file_size": 176909,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "☀️ Xayrli tong! Yangi hafta boshlandi!\n\nQishki ta'tilgacha atigi 2 hafta qoldi. Chorakni kuchli yakunlash uchun eng to'g'ri vaqt — aynan shu hafta! ❄️\n\n📅 Haftalik testlar:\n🇬🇧 Seshanba, 19:30 — Ingliz tili\n➗ Payshanba, 19:30 — Matematika\n🇷🇺 Shanba, 19:30 — Rus tili\n\n🏆 TOP-3 ga sertifikat, bepul dars va 🎡 sovg'a barabani!\n\n🎯 Haftalik maslahat: har kechqurun 15 daqiqa — bugungi darsni qayta ko'rib chiqing. 14 kun = 14 ta kichik g'alaba.\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 35,
+      "type": "bold"
+     },
+     {
+      "offset": 155,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 333,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 450,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 450,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 476,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 476,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 494,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 535,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 535,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 551,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 551,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 568,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 568,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-14T03:00:37.109389+00:00"
+}
