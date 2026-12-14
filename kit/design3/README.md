@@ -93,3 +93,11 @@ results.py ni FAQAT test yopilgandan keyin (19:30 dan keyin) ishga tushiring: u 
 TOP-3 bir marta 🎡 sovg'a barabanini aylantiradi. Sertifikat rasmlarini repoga QO'YMANG (ismlar bor).
 Savollar QIYINROQ bo'lsin (egasi, 2-dekabr): ko'p bosqichli masalalar, tenglamalar, foiz, mantiq; tillarda kelishiklar,
 fe'l turlari, predloglar, zamonlar — oddiy lug'at ("mushuk ruschada?") emas. Namuna: bot/quizzes/20261203.json, 20261205.json.
+
+## REAL RASMLAR — Pinterest (egasi, 14-dekabr)
+Egasi: "postga oid rasmni Pinterestdan yuklab ol, ishlab logo qo'y, Registan Academy yozuvi bo'lsin" (egasi rasmlarga ruxsat olganini aytdi).
+`node kit/design3/pinterest.js "<inglizcha so'rov>" $S/pin/<mavzu> 12` -> rasmlarni ko'rib, eng mosini tanlang -> posts/<sana>/pin_*.jpg
+-> render2 "photo" turi (yuqorida real foto, oq REGISTON / ACADEMY FILIALI logotipi, pastda to'q sariq blok).
+Kuniga kamida 2–3 post "photo" turida (09:15, 13:30 viktorina, 15:00, 17:00, qabul). Natija/test e'loni o'z shablonida qoladi.
+TANLAMANG: begona logo/watermark/username, boshqa o'quv markazi, mashhur personaj (Disney va h.k.), AI odam,
+yuzi aniq ko'rinadigan begona odam (ustoz/o'quvchi suratlari faqat egasidan). Mavzuga aniq mos bo'lsin.
