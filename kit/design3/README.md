@@ -101,3 +101,4 @@ Egasi: "postga oid rasmni Pinterestdan yuklab ol, ishlab logo qo'y, Registan Aca
 Kuniga kamida 2–3 post "photo" turida (09:15, 13:30 viktorina, 15:00, 17:00, qabul). Natija/test e'loni o'z shablonida qoladi.
 TANLAMANG: begona logo/watermark/username, boshqa o'quv markazi, mashhur personaj (Disney va h.k.), AI odam,
 yuzi aniq ko'rinadigan begona odam (ustoz/o'quvchi suratlari faqat egasidan). Mavzuga aniq mos bo'lsin.
+AVVAL kit/design3/tayyor.md ni tekshiring — oldindan tayyorlangan rasmlar (egasi, 14-dek).
