@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-14-1700-ketma-ketlik",
+ "not_before": "2026-12-14T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-14/1700_ketma_ketlik.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: HAMMASI TENG!</b> Uchalasi ham 1 kilogramm — muz ham, paxta ham, qor ham. Paxta yengil «ko'rinadi», lekin 1 kg — har doim 1 kg 😉 To'g'ri topganlarga rahmat 👏\n\n🔢❄️ <b>KEYINGI SON QAYSI?</b>\n\n<b>2 → 6 → 12 → 20 → ?</b>\n\n🅰️ 30\n🅱️ 28\n🅲 32\n\n💡 Maslahat: sonlar orasidagi farqqa qarang!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3937,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797249657,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2FrH9p5YEy6645tkn8kSm5ZijzX_gACMhFrG2dVBVH5gCgFvvf8nQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADMhFrG2dVBVF4",
+      "file_size": 1343,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2FrH9p5YEy6645tkn8kSm5ZijzX_gACMhFrG2dVBVH5gCgFvvf8nQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADMhFrG2dVBVFy",
+      "file_size": 24853,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2FrH9p5YEy6645tkn8kSm5ZijzX_gACMhFrG2dVBVH5gCgFvvf8nQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADMhFrG2dVBVF9",
+      "file_size": 112746,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2FrH9p5YEy6645tkn8kSm5ZijzX_gACMhFrG2dVBVH5gCgFvvf8nQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADMhFrG2dVBVF-",
+      "file_size": 234779,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2FrH9p5YEy6645tkn8kSm5ZijzX_gACMhFrG2dVBVH5gCgFvvf8nQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADMhFrG2dVBVF8",
+      "file_size": 607708,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: HAMMASI TENG! Uchalasi ham 1 kilogramm — muz ham, paxta ham, qor ham. Paxta yengil «ko'rinadi», lekin 1 kg — har doim 1 kg 😉 To'g'ri topganlarga rahmat 👏\n\n🔢❄️ KEYINGI SON QAYSI?\n\n2 → 6 → 12 → 20 → ?\n\n🅰️ 30\n🅱️ 28\n🅲 32\n\n💡 Maslahat: sonlar orasidagi farqqa qarang!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 179,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 199,
+      "length": 19,
+      "type": "bold"
+     },
+     {
+      "offset": 290,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 357,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 357,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 375,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 416,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 416,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 432,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 432,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 449,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 449,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-14T12:00:57.806847+00:00"
+}
