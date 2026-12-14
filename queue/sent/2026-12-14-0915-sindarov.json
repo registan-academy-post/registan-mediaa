@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-14-0915-sindarov",
+ "not_before": "2026-12-14T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-14/0915_sindarov.jpg?v=1",
+    "caption": "🏆🇺🇿 <b>JAVOHIR SINDAROV — JAHON CHEMPIONI!</b>\n\n10-dekabr kuni Jenevada (Shveytsariya) o'zbekistonlik grossmeyster Javohir Sindarov amaldagi chempion Gukeshni <b>7,5 : 5,5</b> hisobida yengdi. Chempionlik 13-o'yindagi durang bilan hal bo'ldi.\n\n♟ <b>Nega bu tarixiy?</b>\n• O'zbekistondan chiqqan <b>birinchi mutlaq jahon chempioni</b>\n• Atigi <b>21 yosh</b> — tarixdagi ikkinchi eng yosh chempion\n• Shaxmat tarixidagi <b>19-mutlaq jahon chempioni</b>\n\n💡 <b>O'quvchilarimiz uchun saboq:</b> chempionlik bir kunda kelmaydi. Har kungi mashg'ulot, xatolardan saboq va sabr — ingliz tili, matematika yoki shaxmatda ham natija shu yo'l bilan keladi.\n\n🎉 Javohirni tabriklaymiz! Siz ham izohda tabrik qoldiring 👇\n\n<i>Manba: Chess.com, ChessBase, ESPN, Kun.uz</i>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3930,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797221760,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1prH22AnFeP5fsjc-616uqmQgEbjAAClhBrG6nuBVFdGuy08wE63QEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADlhBrG6nuBVF4",
+      "file_size": 1431,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1prH22AnFeP5fsjc-616uqmQgEbjAAClhBrG6nuBVFdGuy08wE63QEAAwIAA20AAz0E",
+      "file_unique_id": "AQADlhBrG6nuBVFy",
+      "file_size": 16317,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1prH22AnFeP5fsjc-616uqmQgEbjAAClhBrG6nuBVFdGuy08wE63QEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADlhBrG6nuBVF9",
+      "file_size": 55581,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1prH22AnFeP5fsjc-616uqmQgEbjAAClhBrG6nuBVFdGuy08wE63QEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADlhBrG6nuBVF-",
+      "file_size": 98690,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1prH22AnFeP5fsjc-616uqmQgEbjAAClhBrG6nuBVFdGuy08wE63QEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADlhBrG6nuBVF8",
+      "file_size": 225068,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🏆🇺🇿 JAVOHIR SINDAROV — JAHON CHEMPIONI!\n\n10-dekabr kuni Jenevada (Shveytsariya) o'zbekistonlik grossmeyster Javohir Sindarov amaldagi chempion Gukeshni 7,5 : 5,5 hisobida yengdi. Chempionlik 13-o'yindagi durang bilan hal bo'ldi.\n\n♟ Nega bu tarixiy?\n• O'zbekistondan chiqqan birinchi mutlaq jahon chempioni\n• Atigi 21 yosh — tarixdagi ikkinchi eng yosh chempion\n• Shaxmat tarixidagi 19-mutlaq jahon chempioni\n\n💡 O'quvchilarimiz uchun saboq: chempionlik bir kunda kelmaydi. Har kungi mashg'ulot, xatolardan saboq va sabr — ingliz tili, matematika yoki shaxmatda ham natija shu yo'l bilan keladi.\n\n🎉 Javohirni tabriklaymiz! Siz ham izohda tabrik qoldiring 👇\n\nManba: Chess.com, ChessBase, ESPN, Kun.uz\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 35,
+      "type": "bold"
+     },
+     {
+      "offset": 155,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 235,
+      "length": 16,
+      "type": "bold"
+     },
+     {
+      "offset": 277,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 317,
+      "length": 7,
+      "type": "bold"
+     },
+     {
+      "offset": 385,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 415,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 662,
+      "length": 7,
+      "type": "italic"
+     },
+     {
+      "offset": 669,
+      "length": 9,
+      "type": "url"
+     },
+     {
+      "offset": 669,
+      "length": 9,
+      "type": "italic"
+     },
+     {
+      "offset": 678,
+      "length": 19,
+      "type": "italic"
+     },
+     {
+      "offset": 697,
+      "length": 6,
+      "type": "url"
+     },
+     {
+      "offset": 697,
+      "length": 6,
+      "type": "italic"
+     },
+     {
+      "offset": 708,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 708,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 734,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 734,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 752,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 793,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 793,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 809,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 809,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 826,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 826,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-14T04:16:00.191420+00:00"
+}
