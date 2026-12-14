@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-14-1500-maslahat-ingliz",
+ "not_before": "2026-12-14T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-14/1500_make_do.jpg?v=1",
+    "caption": "🛠 <b>MAKE yoki DO? Eng ko'p chalkashtiriladigan 2 fe'l</b>\n\nIkkalasi ham «qilmoq» deb tarjima qilinadi, lekin ma'nosi boshqa:\n\n1️⃣ <b>MAKE — yangi narsa yaratish, hosil qilish</b>\n<i>make a cake, make tea, make a plan, make a video</i>\n\n2️⃣ <b>DO — ish, vazifa, faoliyat bajarish</b>\n<i>do homework, do the dishes, do sport, do a test</i>\n\n3️⃣ <b>Yodlab olish kerak bo'lgan «istisnolar»</b>\nMAKE: <i>a mistake, a decision, friends, money, noise, a phone call</i>\nDO: <i>your best, a favour, business, research</i>\n\n4️⃣ <b>«Nima qilyapsan?» — umumiy savol doim DO bilan</b>\n<i>What are you doing? — I'm doing nothing.</i>\n\n⚠️ <b>Ko'p xato:</b> <s>do a mistake</s> → <b>make</b> a mistake · <s>make homework</s> → <b>do</b> homework\n\n💬 Sinab ko'ring: «I always ___ my bed in the morning.» — make yoki do? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
