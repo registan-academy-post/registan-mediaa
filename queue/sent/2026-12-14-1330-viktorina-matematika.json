@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-14-1330-viktorina-matematika",
+ "not_before": "2026-12-14T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-14/1330_viktorina_mat.jpg?v=1",
+    "caption": "❄️🧮 <b>QISHKI MATEMATIKA VIKTORINASI!</b> 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Ertaga 19:30 da — <b>ingliz tili testi</b> botda boshlanadi. Tayyor turing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) Kechasi −5°C edi, kunduzi +3°C bo'ldi. Harorat necha gradusga ko'tarildi? 🌡",
+    "options": [
+     "2",
+     "−2",
+     "8",
+     "−8"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "−5 dan 0 gacha 5 gradus, 0 dan +3 gacha yana 3 gradus. Jami 5 + 3 = 8 gradus."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) Chang'ichi 3 soatda 36 km yo'l bosdi. 1 soatda necha km yuradi? ⛷",
+    "options": [
+     "12",
+     "33",
+     "108",
+     "39"
+    ],
+    "type": "quiz",
+    "correct_option_id": 0,
+    "is_anonymous": true,
+    "explanation": "Tezlik = masofa : vaqt = 36 : 3 = 12 km/soat."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) 1 kg mandarinda 8 dona bor. 3 kg da nechta mandarin? 🍊",
+    "options": [
+     "11",
+     "16",
+     "24",
+     "32"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "8 × 3 = 24 dona."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3932,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797237044,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1xrH6k0h2oiN9vQssApDi-lITgCngACFxFrG42XBVHs4gHV3sdUrQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADFxFrG42XBVF4",
+      "file_size": 1431,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1xrH6k0h2oiN9vQssApDi-lITgCngACFxFrG42XBVHs4gHV3sdUrQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADFxFrG42XBVFy",
+      "file_size": 21688,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1xrH6k0h2oiN9vQssApDi-lITgCngACFxFrG42XBVHs4gHV3sdUrQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADFxFrG42XBVF9",
+      "file_size": 86417,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1xrH6k0h2oiN9vQssApDi-lITgCngACFxFrG42XBVHs4gHV3sdUrQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADFxFrG42XBVF-",
+      "file_size": 168464,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD1xrH6k0h2oiN9vQssApDi-lITgCngACFxFrG42XBVHs4gHV3sdUrQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADFxFrG42XBVF8",
+      "file_size": 420379,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🧮 QISHKI MATEMATIKA VIKTORINASI! 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Ertaga 19:30 da — ingliz tili testi botda boshlanadi. Tayyor turing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 30,
+      "type": "bold"
+     },
+     {
+      "offset": 225,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 280,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 280,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 306,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 306,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 324,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 365,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 365,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 381,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 381,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 398,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 398,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3933,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797237044,
+    "poll": {
+     "id": "5258372818915039680",
+     "question": "1) Kechasi −5°C edi, kunduzi +3°C bo'ldi. Harorat necha gradusga ko'tarildi? 🌡",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "2",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "−2",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "8",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "−8",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "−5 dan 0 gacha 5 gradus, 0 dan +3 gacha yana 3 gradus. Jami 5 + 3 = 8 gradus.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3934,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797237045,
+    "poll": {
+     "id": "5258372818915039681",
+     "question": "2) Chang'ichi 3 soatda 36 km yo'l bosdi. 1 soatda necha km yuradi? ⛷",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "12",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "33",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "108",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "39",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 0,
+     "correct_option_ids": [
+      0
+     ],
+     "explanation": "Tezlik = masofa : vaqt = 36 : 3 = 12 km/soat.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3935,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797237045,
+    "poll": {
+     "id": "5258372818915039682",
+     "question": "3) 1 kg mandarinda 8 dona bor. 3 kg da nechta mandarin? 🍊",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "11",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "16",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "24",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "32",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "8 × 3 = 24 dona.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-14T08:30:45.848384+00:00"
+}
