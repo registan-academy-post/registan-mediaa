@@ -2,7 +2,7 @@
 Slot ishga tushganda AVVAL shu ro'yxatni tekshiring: rasm tayyor bo'lsa, yangisini yasamang — shu rasm + mazmunga mos caption.
 Ishlatilganini [x] qiling. Rasmlar: Pinterest qidiruvi (kit/design3/pinterest.js) + render2 "photo".
 
-- [ ] 14-dek 13:30 viktorina (mat): posts/2026-12-14/1330_viktorina_mat.jpg — savollar: −5°C dan 7° isidi → +2°C; 3 soatda 36 km → 1 soatda 12 km; 1 kg = 8 mandarin, 3 kg → 24.
+- [x] 14-dek 13:30 viktorina (mat): posts/2026-12-14/1330_viktorina_mat.jpg — savollar: −5°C → +3°C = 8 gradus; 3 soatda 36 km → 1 soatda 12 km; 1 kg = 8 mandarin, 3 kg → 24.
 - [ ] 14-dek 15:00 ingliz maslahat: posts/2026-12-14/1500_make_do.jpg — MAKE (yaratish: a mistake, a decision, a cake, friends) vs DO (ish/vazifa: homework, the dishes, sport, your best); savol: ___ a mistake → make.
 - [ ] 14-dek 17:00 izoh-savol: posts/2026-12-14/1700_ketma_ketlik.jpg — 2, 6, 12, 20, ? (javob 30: 1·2, 2·3, 3·4, 4·5, 5·6). Caption boshi: "✅ Kechagi javob: hammasi teng — har biri 1 kg!"
 - [ ] 15-dek 09:15 yangilik: posts/2026-12-15/0915_yagona_imtihon.jpg — ideas.md dagi YDI bandi (TAKLIF ekanini yozing; gazeta.uz, daryo.uz, kun.uz 10-dek).
