@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-14-1700-ketma-ketlik",
+ "not_before": "2026-12-14T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-14/1700_ketma_ketlik.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: HAMMASI TENG!</b> Uchalasi ham 1 kilogramm — muz ham, paxta ham, qor ham. Paxta yengil «ko'rinadi», lekin 1 kg — har doim 1 kg 😉 To'g'ri topganlarga rahmat 👏\n\n🔢❄️ <b>KEYINGI SON QAYSI?</b>\n\n<b>2 → 6 → 12 → 20 → ?</b>\n\n🅰️ 30\n🅱️ 28\n🅲 32\n\n💡 Maslahat: sonlar orasidagi farqqa qarang!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
