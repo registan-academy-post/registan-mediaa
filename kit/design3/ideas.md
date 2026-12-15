@@ -8,7 +8,7 @@ Ishlatilganini [x] qiling va sanasini yozing.
 - [x] (14-dek 09:15) 🏆 JAVOHIR SINDAROV — JAHON CHEMPIONI! 10-dekabr, Jeneva: Gukeshni 7,5–5,5 hisobida yengdi (13-o'yinda durang bilan).
       O'zbekistondan birinchi mutlaq jahon chempioni, 21 yoshda — tarixdagi 2-eng yosh chempion. Manba: chess.com, ChessBase, Euronews (11-dek), kun.uz.
       G'oya: 14-dek 09:15 hero/quote — "Mehnat + sabr = toj" + shaxmat va matematika bog'liqligi; 17:00 shaxmat jumbog'i.
-- [ ] (13-dekabr trend) 9-sinfda Asosiy davlat imtihoni, 11-sinfda Yagona davlat imtihoni TAKLIF qilindi (Prezident taqdimoti, 10-dek):
+- [x] (15-dek 09:15) 9-sinfda Asosiy davlat imtihoni, 11-sinfda Yagona davlat imtihoni TAKLIF qilindi (Prezident taqdimoti, 10-dek):
       natija bitiruv + litsey/texnikum/OTM qabuliga; sinov 2027/2028 o'quv yili oxirida Navoiy va Toshkent viloyatlarida. Har yili ~1 mln bitiruvchi.
       Manba: gazeta.uz, daryo.uz, spot.uz, kun.uz (10-dek). DIQQAT: bu hali taklif — "taklif qilindi" deb yozing.
 - [ ] (13-dekabr trend) Talaba va o'quvchilarga poyezd va aviachiptalarga 50% chegirma: 18-dekabr 2026 – 10-yanvar 2027 (daryo.uz, uzdaily.uz).
