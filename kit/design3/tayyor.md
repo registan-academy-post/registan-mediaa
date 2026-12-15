@@ -10,5 +10,5 @@ Ishlatilganini [x] qiling. Rasmlar: Pinterest qidiruvi (kit/design3/pinterest.js
 - [x] 15-dek 13:30 viktorina (ingliz): posts/2026-12-15/1330_viktorina_ingliz.jpg — 3 savol: grammar + vocabulary + idiom (qish mavzusi).
 - [x] 15-dek 15:00 rus maslahat: posts/2026-12-15/1500_idti_ehat.jpg — идти/ходить (piyoda) vs ехать/ездить (transportda); savol: В школу я ___ на автобусе → еду.
 - [x] 15-dek 17:00 izoh-savol: posts/2026-12-15/1700_kvadratlar.jpg — 8×8 taxtada nechta kvadrat? Javob 204 (1²+2²+…+8²). Caption boshi: "✅ Kechagi javob: 30".
-- [ ] 15-dek 19:30 ingliz test e'loni: posts/2026-12-15/1930_test_ingliz.jpg — quiz 20261215.
+- [x] 15-dek 19:30 ingliz test e'loni: posts/2026-12-15/1930_test_ingliz.jpg — quiz 20261215.
 - [ ] 16-dek 09:15 foydali: posts/2026-12-16/0915_shaxmat_aql.jpg — "Shaxmat va aql": faqat manbali faktlar (WebSearch extended), Sindarov bilan bog'lang.
