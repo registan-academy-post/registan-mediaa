@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-15-1330-viktorina-ingliz",
+ "not_before": "2026-12-15T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-15/1330_viktorina_ingliz.jpg?v=1",
+    "caption": "❄️🇬🇧 <b>WINTER ENGLISH VIKTORINASI!</b> 🇬🇧❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Bugun 19:30 da — <b>ingliz tili testi</b> botda boshlanadi: 15 savol, TOP-3 ga sertifikat va sovg'a!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) If it ___ tomorrow, we will build a snowman. ⛄",
+    "options": [
+     "will snow",
+     "snows",
+     "snowed",
+     "snowing"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "First Conditional: If + Present Simple, … will + fe'l. If it snows tomorrow, we will build a snowman."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) «Qo'lqop» inglizcha qanday bo'ladi? 🧤",
+    "options": [
+     "scarf",
+     "boots",
+     "gloves",
+     "hat"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "gloves — qo'lqop; scarf — sharf; boots — etik; hat — shapka."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) «I'm snowed under with work» nimani bildiradi? ❄️",
+    "options": [
+     "Qor yog'yapti",
+     "Sovuqdan qotdim",
+     "Dam olyapman",
+     "Ishim juda ko'p, boshim qotgan"
+    ],
+    "type": "quiz",
+    "correct_option_id": 3,
+    "is_anonymous": true,
+    "explanation": "to be snowed under — ish yoki vazifa shunchalik ko'pki, ostida «qor bosib qolgandek». Masalan: I'm snowed under with homework."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3940,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797323451,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2RrIPq7m68DUjXOOt03H27zwvDnXwACyRBrG5CsDFGk-pwAAdJNt2EBAAMCAANzAAM9BA",
+      "file_unique_id": "AQADyRBrG5CsDFF4",
+      "file_size": 1650,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2RrIPq7m68DUjXOOt03H27zwvDnXwACyRBrG5CsDFGk-pwAAdJNt2EBAAMCAANtAAM9BA",
+      "file_unique_id": "AQADyRBrG5CsDFFy",
+      "file_size": 28042,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2RrIPq7m68DUjXOOt03H27zwvDnXwACyRBrG5CsDFGk-pwAAdJNt2EBAAMCAAN4AAM9BA",
+      "file_unique_id": "AQADyRBrG5CsDFF9",
+      "file_size": 117643,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2RrIPq7m68DUjXOOt03H27zwvDnXwACyRBrG5CsDFGk-pwAAdJNt2EBAAMCAAN5AAM9BA",
+      "file_unique_id": "AQADyRBrG5CsDFF-",
+      "file_size": 229889,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2RrIPq7m68DUjXOOt03H27zwvDnXwACyRBrG5CsDFGk-pwAAdJNt2EBAAMCAAN3AAM9BA",
+      "file_unique_id": "AQADyRBrG5CsDFF8",
+      "file_size": 575109,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🇬🇧 WINTER ENGLISH VIKTORINASI! 🇬🇧❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Bugun 19:30 da — ingliz tili testi botda boshlanadi: 15 savol, TOP-3 ga sertifikat va sovg'a!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 225,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 306,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 306,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 332,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 332,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 350,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 391,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 391,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 407,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 407,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 424,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 424,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3941,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797323452,
+    "poll": {
+     "id": "5262596472574055771",
+     "question": "1) If it ___ tomorrow, we will build a snowman. ⛄",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "will snow",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "snows",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "snowed",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "snowing",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "First Conditional: If + Present Simple, … will + fe'l. If it snows tomorrow, we will build a snowman.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3942,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797323452,
+    "poll": {
+     "id": "5262596472574055772",
+     "question": "2) «Qo'lqop» inglizcha qanday bo'ladi? 🧤",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "scarf",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "boots",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "gloves",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "hat",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "gloves — qo'lqop; scarf — sharf; boots — etik; hat — shapka.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3943,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797323452,
+    "poll": {
+     "id": "5262596472574055773",
+     "question": "3) «I'm snowed under with work» nimani bildiradi? ❄️",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "Qor yog'yapti",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "Sovuqdan qotdim",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "Dam olyapman",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "Ishim juda ko'p, boshim qotgan",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 3,
+     "correct_option_ids": [
+      3
+     ],
+     "explanation": "to be snowed under — ish yoki vazifa shunchalik ko'pki, ostida «qor bosib qolgandek». Masalan: I'm snowed under with homework.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-15T08:30:53.052269+00:00"
+}
