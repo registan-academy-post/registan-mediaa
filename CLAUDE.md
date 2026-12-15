@@ -23,7 +23,7 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
 - 17:00 Izoh uchun savol (egasi, 3-dekabr): illyuziya, jumboq, mantiqiy savol — izohda javob; qish mavzusi (dekabr–fevral). Ertasi kuni javobi.
 - Dizayn har postda almashadi (render2: hero/poster/split/quote/puzzle) — egasi 3-dekabr: hamma post bir xil bo'lmasin.
 - RAYXONA TEMIROVA ISHDAN KETADI (egasi, 14-dekabr): uning guruhlari va ustoz posti ENDI E'LON QILINMAYDI; o'rniga Mirzohid yoki Mr Johns.
-- REAL RASMLAR (egasi, 14-dekabr): Pinterestdan postga oid rasm (kit/design3/pinterest.js) + logo, render2 "full" turi (RAMKASIZ — egasi 15-dek: rasm butun karta, katta to'q sariq blok YO'Q). Kuniga 2–3 ta. Watermark/begona logo/begona odam yuzi/personaj yo'q. Batafsil: kit/design3/README.md.
+- REAL RASMLAR (egasi, 14-dekabr): Pinterestdan postga oid rasm (kit/design3/pinterest.js) + logo, kit/design3/render3.py (RAMKASIZ, 8 xil kompozitsiya va shrift: bottom/top/sticker/bebas/glass/outline/badge/strips — egasi 15-dek: "har postda shrift va joylashuv har xil bo'lsin, odamlar vaau desin"; ketma-ket ikki post bir xil layout bo'lmasin, log ga "layout" yozing). Kuniga 2–3 ta. Watermark/begona logo/begona odam yuzi/personaj yo'q. Batafsil: kit/design3/README.md.
 - 19:30 Test (25-noyabrdan, egasi tasdiqladi): Seshanba ingliz tili e'lon, Chorshanba ingliz natija+keyingi;
   Payshanba matematika e'lon, Juma matematika natija+keyingi; Shanba rus tili e'lon, Yakshanba rus natija+keyingi. Dushanba 19:30 bo'sh.
   Test e'londan 24 soat ochiq (19:30 -> ertasi 19:30). Natija formati — Farxadskiy namunasi (qatnashchilar soni, TOP-3, sertifikat, bepul sinov darsi).

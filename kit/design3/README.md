@@ -97,7 +97,7 @@ fe'l turlari, predloglar, zamonlar — oddiy lug'at ("mushuk ruschada?") emas. N
 ## REAL RASMLAR — Pinterest (egasi, 14-dekabr)
 Egasi: "postga oid rasmni Pinterestdan yuklab ol, ishlab logo qo'y, Registan Academy yozuvi bo'lsin" (egasi rasmlarga ruxsat olganini aytdi).
 `node kit/design3/pinterest.js "<inglizcha so'rov>" $S/pin/<mavzu> 12` -> rasmlarni ko'rib, eng mosini tanlang -> posts/<sana>/pin_*.jpg
--> render2 "full" turi (egasi, 15-dek: RAMKASIZ — rasm butun kartani egallaydi, pastda qora soya ustida oq yozuv, to'q sariq faqat yorliq/chiziq). "photo" turi (katta to'q sariq blok) ENDI ISHLATILMAYDI.
+-> kit/design3/render3.py (8 layout, har biri boshqa shrift; navbat bilan, log ga "layout" yozing; namunalar: kit/design3/samples/render3_8_layout.jpg). Eski: render2 "full" turi (egasi, 15-dek: RAMKASIZ — rasm butun kartani egallaydi, pastda qora soya ustida oq yozuv, to'q sariq faqat yorliq/chiziq). "photo" turi (katta to'q sariq blok) ENDI ISHLATILMAYDI.
 Kuniga kamida 2–3 post "photo" turida (09:15, 13:30 viktorina, 15:00, 17:00, qabul). Natija/test e'loni o'z shablonida qoladi.
 TANLAMANG: begona logo/watermark/username, boshqa o'quv markazi, mashhur personaj (Disney va h.k.), AI odam,
 yuzi aniq ko'rinadigan begona odam (ustoz/o'quvchi suratlari faqat egasidan). Mavzuga aniq mos bo'lsin.
