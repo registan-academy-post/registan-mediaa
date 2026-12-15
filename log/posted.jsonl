@@ -176,3 +176,4 @@
 {"date":"2026-12-15","slot":"12:00","kind":"qabul","design":"hero","topic":"MR_Jons_IELTS_M/W/F_19:00 (1 o'quvchi, snapshot 12-01 — EduTizim uzilgan)","message_id":3939}
 {"date":"2026-12-15","slot":"13:30","kind":"viktorina","fan":"ingliz","design":"photo","topic":"if it snows / gloves / snowed under (rasm + 3 quiz poll)","message_id":3940}
 {"date":"2026-12-15","slot":"15:00","kind":"maslahat","fan":"rus","design":"photo","topic":"идти/ехать, ходить/ездить, в/на; savol ___ на автобусе → еду","message_id":3944}
+{"date":"2026-12-15","slot":"17:00","kind":"izoh-savol","design":"render3:badge","layout":"badge","topic":"8×8 shaxmat taxtasida nechta kvadrat? (64/204/100)","answer":"204 (1²+2²+…+8²=1+4+9+16+25+36+49+64)","message_id":3945}
