@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-15-1700-kvadratlar",
+ "not_before": "2026-12-15T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-15/1700_kvadratlar.jpg?v=2",
+    "caption": "✅ <b>Kechagi javob: 30!</b> Har bir son — ikki ketma-ket sonning ko'paytmasi: 1·2, 2·3, 3·4, 4·5, keyingisi <b>5·6 = 30</b>. Farqlar ham 4, 6, 8, 10 bo'lib o'sadi. To'g'ri topganlarga rahmat 👏\n\n♟❄️ <b>SHAXMAT TAXTASIDA NECHTA KVADRAT BOR?</b>\n\nTaxta 8×8 — 64 ta kichik katak. Lekin 2×2, 3×3 … 8×8 kvadratlar ham bor!\n\n🅰️ 64\n🅱️ 204\n🅲 100\n\n💡 Maslahat: har o'lchamdagi kvadratlarni alohida sanang.\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3945,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797336041,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2lrISvph7O5udKgoIpL0mfofzURegAC3BBrG0A-DFHUfJ8fDS0AAYoBAAMCAANzAAM9BA",
+      "file_unique_id": "AQAD3BBrG0A-DFF4",
+      "file_size": 2017,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2lrISvph7O5udKgoIpL0mfofzURegAC3BBrG0A-DFHUfJ8fDS0AAYoBAAMCAANtAAM9BA",
+      "file_unique_id": "AQAD3BBrG0A-DFFy",
+      "file_size": 27960,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2lrISvph7O5udKgoIpL0mfofzURegAC3BBrG0A-DFHUfJ8fDS0AAYoBAAMCAAN4AAM9BA",
+      "file_unique_id": "AQAD3BBrG0A-DFF9",
+      "file_size": 102770,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2lrISvph7O5udKgoIpL0mfofzURegAC3BBrG0A-DFHUfJ8fDS0AAYoBAAMCAAN5AAM9BA",
+      "file_unique_id": "AQAD3BBrG0A-DFF-",
+      "file_size": 190850,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2lrISvph7O5udKgoIpL0mfofzURegAC3BBrG0A-DFHUfJ8fDS0AAYoBAAMCAAN3AAM9BA",
+      "file_unique_id": "AQAD3BBrG0A-DFF8",
+      "file_size": 472221,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: 30! Har bir son — ikki ketma-ket sonning ko'paytmasi: 1·2, 2·3, 3·4, 4·5, keyingisi 5·6 = 30. Farqlar ham 4, 6, 8, 10 bo'lib o'sadi. To'g'ri topganlarga rahmat 👏\n\n♟❄️ SHAXMAT TAXTASIDA NECHTA KVADRAT BOR?\n\nTaxta 8×8 — 64 ta kichik katak. Lekin 2×2, 3×3 … 8×8 kvadratlar ham bor!\n\n🅰️ 64\n🅱️ 204\n🅲 100\n\n💡 Maslahat: har o'lchamdagi kvadratlarni alohida sanang.\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 101,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 185,
+      "length": 37,
+      "type": "bold"
+     },
+     {
+      "offset": 383,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 450,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 450,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 468,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 509,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 509,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 525,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 525,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 542,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 542,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-15T12:00:41.554636+00:00"
+}
