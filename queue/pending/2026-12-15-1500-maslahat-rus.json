@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-15-1500-maslahat-rus",
+ "not_before": "2026-12-15T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-15/1500_idti_ehat.jpg?v=1",
+    "caption": "🇷🇺 <b>ИДТИ или ЕХАТЬ? Harakat fe'llari — oddiy qoida</b>\n\nO'zbek tilida «bormoq» bitta, rus tilida esa qanday borishingizga qarab fe'l o'zgaradi:\n\n1️⃣ <b>ИДТИ — piyoda borish</b>\n<i>Я иду в школу пешком.</i> — Maktabga piyoda ketyapman.\n\n2️⃣ <b>ЕХАТЬ — transportda borish</b>\n<i>Я еду на автобусе / на метро / на машине.</i>\n\n3️⃣ <b>Hozir ketyapti → идти/ехать, doim/ko'p marta → ходить/ездить</b>\n<i>Сейчас я еду домой.</i> · <i>Я каждый день езжу на метро.</i>\n\n4️⃣ <b>Qayerga? — В/НА + Винительный</b>\n<i>иду в магазин, еду на работу</i>\n\n⚠️ <b>Ko'p xato:</b> <s>Я иду в Самарканд на поезде</s> → Я <b>еду</b> в Самарканд на поезде.\n\n💬 Sinab ko'ring: «В школу я ___ на автобусе.» — иду yoki еду? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
