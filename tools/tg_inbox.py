@@ -54,13 +54,14 @@ def main():
         date = datetime.fromtimestamp(m["date"], timezone.utc).astimezone().strftime("%Y-%m-%d")
         path = f"inbox/{kind}s/{date}_{m['message_id']}{ext}"
         saved = None
-        if kind != "doc" and obj.get("file_size", 0) <= MAX:
+        if False:  # repo OCHIQ: hech qanday fayl repoga yuklanmaydi, faqat file_id (egasi, 15-dek)
             try:
                 saved = download(obj["file_id"], path)
             except Exception as e:
                 print("download failed", e)
         rec = {"type": kind, "file_id": obj["file_id"], "file_unique_id": obj["file_unique_id"],
-               "path": saved, "size": obj.get("file_size"), "caption": m.get("caption", ""),
+               "path": saved, "size": obj.get("file_size"), "caption": "",  # izoh ham saqlanmaydi (shaxsiy ma'lumot bo'lishi mumkin)
+
                "date": datetime.fromtimestamp(m["date"], timezone.utc).isoformat(),
                "message_id": m["message_id"], "used": False}
         if kind == "video":
