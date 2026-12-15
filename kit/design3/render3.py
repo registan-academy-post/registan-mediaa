@@ -1,7 +1,7 @@
 """RAMKASIZ real-foto postlar, 8 xil kompozitsiya va shrift (egasi, 15-dek: "har bir postda shrift ham, joylashuv ham har xil bo'lsin,
 odamlar ko'rganda vaau desin"). Rasm doim butun kartani (1080x1350) egallaydi, katta to'q sariq blok yo'q.
 python3 kit/design3/render3.py spec.json out.jpg
-spec: {"layout":"bottom|top|sticker|bebas|glass|outline|badge|strips|behind|fit|vertical|notes", "big":"SO'Z" (behind/vertical), "font", "color",
+spec: {"layout":"bottom|top|sticker|bebas|glass|outline|badge|strips|behind|fit|vertical|notes|fade|tiles|orange", "word":"W I N _ E R" (tiles, _ = bo'sh), "big":"SO'Z" (behind/vertical), "font", "color",
        title ichida: *so'z* = to'q sariq urg'u, ~so'z~ = ustidan chizilgan, fit da "_qator" = kichik qator;, "img":"path.jpg", "pos":"center 40%",
        "pill":"..", "sub":"..", "title":"QATOR1<br>QATOR2", "chips":[".."], "badge":"204" (faqat badge), "title_size":N}
 Navbat: log/posted.jsonl dagi oxirgi "layout" dan keyingisini oling — ketma-ket ikki post bir xil bo'lmasin.
@@ -141,6 +141,33 @@ elif L == 'notes':  # har qator qiya oq qog'oz kartochkada (to'q sariq "knopka" 
 .b{{position:absolute;left:64px;right:64px;bottom:64px;text-align:center}} .b .sub{{text-shadow:0 2px 12px rgba(0,0,0,.9);margin-bottom:18px}} .b .chips{{justify-content:center}} .chips span{{background:{O};color:#fff}}'''
     cards = ''.join(f'<div class="n">{p}</div>' for p in title.split('<br>'))
     body = f'<div class="dim"></div><div class="pl"><span class="pill">{e(s["pill"])}</span></div><div class="ns">{cards}</div><div class="b"><div class="sub">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
+elif L == 'fade':  # registan_lc uslubi: rasm pastga to'q sariq-jigarrang tusga o'tadi, matn kichik harf aralash, oxirgi qator to'q sariq
+    css = f'''.sh{{position:absolute;inset:auto 0 0 0;height:820px;background:linear-gradient(180deg,rgba(60,20,0,0),rgba(70,22,0,.55) 35%,rgba(150,50,5,.9) 75%,#B8460A)}}
+.t{{position:absolute;left:64px;right:64px;bottom:96px}}
+h1{{font-family:Montserrat;font-weight:800;font-size:{ts or 104}px;line-height:.98;letter-spacing:-.035em;margin:18px 0 0}}
+h1 em.a{{color:#FF8A3D}} .sub{{margin-top:22px}} .chips{{margin-top:26px}} .chips span{{background:#fff;color:{O}}}'''
+    body = f'<div class="sh"></div><div class="t"><span class="pill">{e(s["pill"])}</span><h1>{title}</h1><div class="sub">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
+elif L == 'tiles':  # "Qaysi harf tushib qolgan?" — harflar to'q sariq kataklarda, bittasi bo'sh (registan_lc ning eng ko'p izohli formati)
+    tl = ''.join(f'<i class="{"bl" if ch=="_" else ""}">{"" if ch=="_" else e(ch)}</i>' for ch in s['word'])
+    css = f'''.sh{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.15) 40%,rgba(70,22,0,.6) 70%,#B8460A)}}
+.tw{{position:absolute;left:40px;right:40px;top:{s.get("tiles_top",420)}px;display:flex;justify-content:center;gap:16px;padding:22px;background:{O};border-radius:30px;box-shadow:0 26px 70px rgba(0,0,0,.45);transform:rotate(-2deg)}}
+.tw i{{font-style:normal;flex:0 0 auto;width:{s.get("tile",120)}px;height:{int(s.get("tile",120)*1.18)}px;border-radius:18px;background:#fff;color:{O};display:grid;place-items:center;font-family:RussoOne;font-size:{int(s.get("tile",120)*.72)}px;line-height:1}}
+.tw i.bl{{background:{Y};box-shadow:inset 0 -10px 0 rgba(0,0,0,.15)}}
+.t{{position:absolute;left:64px;right:64px;bottom:90px}}
+h1{{font-family:Montserrat;font-weight:800;font-size:{ts or 96}px;line-height:.98;letter-spacing:-.035em}} h1 em.a{{color:#FF8A3D}}
+.sub{{margin-top:20px}} .chips{{margin-top:24px}} .chips span{{background:#fff;color:{O}}} .pl{{position:absolute;left:64px;top:200px}}'''
+    body = f'<div class="sh"></div><div class="pl"><span class="pill">{e(s["pill"])}</span></div><div class="tw">{tl}</div><div class="t"><h1>{title}</h1><div class="sub">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
+elif L == 'orange':  # to'q sariq fon + qirqilgan obyekt + ulkan tor sarlavha OLDINDA (registan_lc "G'ALABA!" postlari)
+    from rembg import remove, new_session
+    from PIL import Image
+    cut = out.with_name(out.stem + '_cut.png'); remove(Image.open(img), session=new_session('u2net')).save(cut)
+    css = f'''.im,.top{{display:none}} .bg{{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#FF8A3D 0,{O} 45%,#9A3507 100%)}}
+.cut{{position:absolute;left:50%;top:{s.get("cut_top",150)}px;width:{s.get("cut_w",900)}px;transform:translateX(-50%);filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}}
+.gl{{position:absolute;inset:auto 0 0 0;height:520px;background:linear-gradient(180deg,rgba(154,53,7,0),#8A2F05 80%)}}
+.t{{position:absolute;left:50px;right:50px;bottom:70px;text-align:center}}
+.t .pill{{background:#fff;color:{O}}} .fl{{width:100%;line-height:.85;margin-top:14px}}
+.fl .fit{{font-family:BebasNeue;color:#fff;text-transform:uppercase;text-shadow:0 8px 30px rgba(0,0,0,.35)}} .sub{{margin-top:12px}}'''
+    body = f'<div class="bg"></div><img class="cut" src="file://{cut}"><div class="gl"></div><div class="t"><span class="pill">{e(s["pill"])}</span><div class="fl"><span class="fit" data-max="{s.get("fit_max",300)}">{title}</span></div><div class="sub">{e(s.get("sub",""))}</div></div>'
 else:  # strips — Exo 2, har qator alohida rangli lenta ustida (Instagram uslubi)
     css = f'''.t{{position:absolute;left:0;right:64px;bottom:120px}}
 .t .sub{{display:inline-block;background:{K};padding:12px 26px 12px 64px;font-size:34px;margin-bottom:14px}}
@@ -154,5 +181,5 @@ else:  # strips — Exo 2, har qator alohida rangli lenta ustida (Instagram uslu
 html = f'<html><head><meta charset="utf-8"><style>{base}{css}</style></head><body><div class="p" id="p">{head}{body}</div>{FIT}</body></html>'
 tmp = out.with_suffix('.html'); tmp.write_text(html)
 subprocess.run(['node', str(ROOT / 'shot.js'), str(tmp), str(out)], check=True); tmp.unlink()
-if L == 'behind': cut.unlink()
+if L in ('behind', 'orange'): cut.unlink()
 print('ok', out)
