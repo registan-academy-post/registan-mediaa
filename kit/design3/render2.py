@@ -7,6 +7,8 @@ Turlar:
  split  — yuqori yarmi to'q sariq + ulkan raqam/so'z, pastki yarmi oq kartochka. {"type":"split","big":"4","bigsub":"qadam","pill":"..","title":"..","rows":[["..",".."]]}
  puzzle — oq fon, savol, katta rasm (illusion.py yoki chizma), pastda variantlar. {"type":"puzzle","pill":"..","title":"..","img":"path.png","options":["41","47","74"],"sub":"Javobni izohda yozing!"}
  quote  — och sariq fon, katta qo'shtirnoq, iqtibos va muallif. {"type":"quote","pill":"..","text":"..","author":"..","sub":".."}
+ full   — RAMKASIZ (egasi, 15-dek): rasm butun kartani egallaydi, pastda qora soya ustida oq yozuv, to'q sariq faqat yorliq/chiziq.
+          {"type":"full","img":"path.jpg","pos":"center","pill":"..","sub":"..","title":"..","chips":[".."]}
  photo  — yuqori ~60% real foto (Pinterest: kit/design3/pinterest.js, egasi 14-dek), oq logo, pastda to'q sariq blok.
           {"type":"photo","img":"path.jpg","pos":"center","pill":"..","sub":"..","title":"..","chips":[".."]}
 Hech qachon begona/AI odam surati ishlatilmaydi; photo faqat egasi bergan real surat (masalan kit/design2/photos/johns_cut.png)."""
@@ -73,6 +75,16 @@ css = f'''
 .photo .blk{{position:absolute;left:0;right:0;bottom:0;min-height:{1350-s.get("img_h",880)+60}px;background:{O};padding:46px 64px 56px;border-radius:56px 56px 0 0}}
 .photo .pill{{background:#fff;color:{O}}} .photo .sub{{font-weight:800;font-size:34px;margin-top:20px;opacity:.95}}
 .photo h1{{font-weight:900;font-size:{s.get("title_size",104)}px;line-height:.92;letter-spacing:-.03em;text-transform:uppercase;margin-top:12px}}
+/* full */
+.full{{background:#000;color:#fff}} .full .brand{{color:#fff}} .full .brand svg path{{fill:#fff}}
+.full .im{{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;object-position:{s.get("pos","center")}}}
+.full .sh{{position:absolute;left:0;top:0;right:0;height:280px;background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,0))}}
+.full .bot{{position:absolute;left:0;right:0;bottom:0;height:{s.get("shade",760)}px;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.55) 35%,rgba(0,0,0,.88) 100%)}}
+.full .txt{{position:absolute;left:64px;right:64px;bottom:70px}}
+.full .pill{{background:{O};color:#fff}} .full .sub{{font-weight:800;font-size:36px;margin-top:22px;opacity:.95}}
+.full h1{{font-weight:900;font-size:{s.get("title_size",132)}px;line-height:.9;letter-spacing:-.03em;text-transform:uppercase;margin-top:12px;text-shadow:0 4px 24px rgba(0,0,0,.35)}}
+.full .bar{{width:120px;height:10px;background:{O};border-radius:6px;margin-top:26px}}
+.full .chips span{{background:rgba(255,255,255,.16);color:#fff;border:2px solid rgba(255,255,255,.55)}}
 /* quote */
 .quote{{background:linear-gradient(160deg,#FFF3C4,#FFD86B);color:{K}}} .quote .brand{{color:{K}}}
 .quote .pill{{position:absolute;left:64px;top:210px;background:{K};color:#fff}}
@@ -100,6 +112,9 @@ elif t == 'puzzle':
 elif t == 'photo':
     chips = ''.join(f'<span>{e(c)}</span>' for c in s.get('chips', []))
     body = f'<div class="p photo" id="p"><img class="im" src="file://{pathlib.Path(s["img"]).resolve()}"><div class="sh"></div>{brand()}<div class="blk"><span class="pill">{e(s["pill"])}</span><div class="sub">{e(s.get("sub",""))}</div><h1>{s["title"]}</h1><div class="chips">{chips}</div></div></div>'
+elif t == 'full':
+    chips = ''.join(f'<span>{e(c)}</span>' for c in s.get('chips', []))
+    body = f'<div class="p full" id="p"><img class="im" src="file://{pathlib.Path(s["img"]).resolve()}"><div class="sh"></div><div class="bot"></div>{brand()}<div class="txt"><span class="pill">{e(s["pill"])}</span><div class="sub">{e(s.get("sub",""))}</div><h1>{s["title"]}</h1><div class="bar"></div><div class="chips">{chips}</div></div></div>'
 else:
     body = f'<div class="p quote" id="p">{brand()}<span class="pill">{e(s["pill"])}</span><div class="q">“</div><div class="t">{e(s["text"])}</div><div class="a">— {e(s["author"])}</div><div class="s">{e(s.get("sub",""))}</div></div>'
 html = f'<html><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>'
