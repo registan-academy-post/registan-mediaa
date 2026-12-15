@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-15-1500-maslahat-rus",
+ "not_before": "2026-12-15T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-15/1500_idti_ehat.jpg?v=1",
+    "caption": "🇷🇺 <b>ИДТИ или ЕХАТЬ? Harakat fe'llari — oddiy qoida</b>\n\nO'zbek tilida «bormoq» bitta, rus tilida esa qanday borishingizga qarab fe'l o'zgaradi:\n\n1️⃣ <b>ИДТИ — piyoda borish</b>\n<i>Я иду в школу пешком.</i> — Maktabga piyoda ketyapman.\n\n2️⃣ <b>ЕХАТЬ — transportda borish</b>\n<i>Я еду на автобусе / на метро / на машине.</i>\n\n3️⃣ <b>Hozir ketyapti → идти/ехать, doim/ko'p marta → ходить/ездить</b>\n<i>Сейчас я еду домой.</i> · <i>Я каждый день езжу на метро.</i>\n\n4️⃣ <b>Qayerga? — В/НА + Винительный</b>\n<i>иду в магазин, еду на работу</i>\n\n⚠️ <b>Ko'p xato:</b> <s>Я иду в Самарканд на поезде</s> → Я <b>еду</b> в Самарканд на поезде.\n\n💬 Sinab ko'ring: «В школу я ___ на автобусе.» — иду yoki еду? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3944,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797328852,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2hrIQ_U1gQbl89nA2SYEsp4oQ1y-gAC_BBrG0qPDVEtyFnTt6Py-AEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD_BBrG0qPDVF4",
+      "file_size": 1394,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2hrIQ_U1gQbl89nA2SYEsp4oQ1y-gAC_BBrG0qPDVEtyFnTt6Py-AEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD_BBrG0qPDVFy",
+      "file_size": 21268,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2hrIQ_U1gQbl89nA2SYEsp4oQ1y-gAC_BBrG0qPDVEtyFnTt6Py-AEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD_BBrG0qPDVF9",
+      "file_size": 99684,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2hrIQ_U1gQbl89nA2SYEsp4oQ1y-gAC_BBrG0qPDVEtyFnTt6Py-AEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD_BBrG0qPDVF-",
+      "file_size": 213666,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2hrIQ_U1gQbl89nA2SYEsp4oQ1y-gAC_BBrG0qPDVEtyFnTt6Py-AEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD_BBrG0qPDVF8",
+      "file_size": 563966,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🇷🇺 ИДТИ или ЕХАТЬ? Harakat fe'llari — oddiy qoida\n\nO'zbek tilida «bormoq» bitta, rus tilida esa qanday borishingizga qarab fe'l o'zgaradi:\n\n1️⃣ ИДТИ — piyoda borish\nЯ иду в школу пешком. — Maktabga piyoda ketyapman.\n\n2️⃣ ЕХАТЬ — transportda borish\nЯ еду на автобусе / на метро / на машине.\n\n3️⃣ Hozir ketyapti → идти/ехать, doim/ko'p marta → ходить/ездить\nСейчас я еду домой. · Я каждый день езжу на метро.\n\n4️⃣ Qayerga? — В/НА + Винительный\nиду в магазин, еду на работу\n\n⚠️ Ko'p xato: Я иду в Самарканд на поезде → Я еду в Самарканд на поезде.\n\n💬 Sinab ko'ring: «В школу я ___ на автобусе.» — иду yoki еду? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 46,
+      "type": "bold"
+     },
+     {
+      "offset": 146,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 167,
+      "length": 21,
+      "type": "italic"
+     },
+     {
+      "offset": 223,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 250,
+      "length": 41,
+      "type": "italic"
+     },
+     {
+      "offset": 297,
+      "length": 60,
+      "type": "bold"
+     },
+     {
+      "offset": 358,
+      "length": 19,
+      "type": "italic"
+     },
+     {
+      "offset": 380,
+      "length": 28,
+      "type": "italic"
+     },
+     {
+      "offset": 414,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 444,
+      "length": 28,
+      "type": "italic"
+     },
+     {
+      "offset": 477,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 488,
+      "length": 27,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 520,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 638,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 638,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 664,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 664,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 682,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 723,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 723,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 739,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 739,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 756,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 756,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-15T10:00:52.610726+00:00"
+}
