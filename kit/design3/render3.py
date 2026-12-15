@@ -1,11 +1,12 @@
 """RAMKASIZ real-foto postlar, 8 xil kompozitsiya va shrift (egasi, 15-dek: "har bir postda shrift ham, joylashuv ham har xil bo'lsin,
 odamlar ko'rganda vaau desin"). Rasm doim butun kartani (1080x1350) egallaydi, katta to'q sariq blok yo'q.
 python3 kit/design3/render3.py spec.json out.jpg
-spec: {"layout":"bottom|top|sticker|bebas|glass|outline|badge|strips", "img":"path.jpg", "pos":"center 40%",
+spec: {"layout":"bottom|top|sticker|bebas|glass|outline|badge|strips|behind|fit|vertical|notes", "big":"SO'Z" (behind/vertical), "font", "color",
+       title ichida: *so'z* = to'q sariq urg'u, ~so'z~ = ustidan chizilgan, fit da "_qator" = kichik qator;, "img":"path.jpg", "pos":"center 40%",
        "pill":"..", "sub":"..", "title":"QATOR1<br>QATOR2", "chips":[".."], "badge":"204" (faqat badge), "title_size":N}
 Navbat: log/posted.jsonl dagi oxirgi "layout" dan keyingisini oling — ketma-ket ikki post bir xil bo'lmasin.
 Qoidalar: begona logo/watermark/odam yuzi yo'q; logo doim chap yuqorida (oq)."""
-import json, sys, subprocess, pathlib, html as H
+import json, sys, subprocess, pathlib, re, html as H
 ROOT = pathlib.Path(__file__).resolve().parent
 FD = ROOT.parent / 'fonts'
 s = json.load(open(sys.argv[1])); out = pathlib.Path(sys.argv[2]).resolve()
@@ -20,6 +21,13 @@ F = '/usr/share/fonts/opentype/inter/'
 ts = s.get('title_size')
 chips = ''.join(f'<span>{e(c)}</span>' for c in s.get('chips', []))
 title = s['title']
+def mk(t):  # *so'z* -> to'q sariq urg'u, ~so'z~ -> ustidan chizilgan
+    t = re.sub(r'\*(.+?)\*', r'<em class="a">\1</em>', t)
+    return re.sub(r'~(.+?)~', r'<s class="x">\1</s>', t)
+title = mk(title)
+FIT = '''<script>function fit(){document.querySelectorAll('.fit').forEach(el=>{const box=el.parentElement;const v=el.dataset.axis==='h';
+el.style.fontSize='200px';const r=el.getBoundingClientRect();const k=v?box.clientHeight/r.height:box.clientWidth/r.width;
+el.style.fontSize=Math.min(+(el.dataset.max||900),200*k)+'px';});}document.fonts.ready.then(fit);</script>'''
 base = f'''{fonts}
 @font-face{{font-family:I;font-weight:800;src:url(file://{F}Inter-ExtraBold.otf)}}
 @font-face{{font-family:I;font-weight:900;src:url(file://{F}Inter-Black.otf)}}
@@ -34,6 +42,8 @@ base = f'''{fonts}
 .pill{{display:inline-block;font-family:Manrope;font-weight:800;font-size:30px;padding:12px 28px;border-radius:999px;background:{O};color:#fff}}
 .sub{{font-family:Manrope;font-weight:700;font-size:36px;opacity:.95}}
 .chips{{display:flex;gap:14px;flex-wrap:wrap}}
+em.a{{font-style:normal;color:{O}}} s.x{{text-decoration:none;position:relative;opacity:.55}} s.x:after{{content:'';position:absolute;left:-4%;right:-4%;top:48%;height:.12em;background:{O};transform:rotate(-6deg)}}
+.fit{{display:inline-block;white-space:nowrap}}
 .chips span{{font-family:Manrope;font-weight:800;font-size:28px;padding:10px 24px;border-radius:999px}}
 '''
 brand = f'<div class="brand"><span>{logo}</span><span><b>REGISTON</b><i>ACADEMY FILIALI</i></span></div>'
@@ -91,6 +101,46 @@ elif L == 'badge':  # Russo One, katta dumaloq nishon (raqam/kalit so'z) + pastk
 h1{{font-family:RussoOne;font-weight:400;font-size:{ts or 112}px;line-height:1;text-transform:uppercase;margin:16px 0 22px}}
 .chips span{{background:rgba(255,255,255,.18);border:2px solid #fff;color:#fff}}'''
     body = f'<div class="sh"></div><div class="bd"><div><b>{e(s.get("badge","?"))}</b><small>{e(s.get("badge_sub",""))}</small></div></div><div class="t"><span class="pill">{e(s["pill"])}</span><h1>{title}</h1><div class="sub" style="margin-bottom:24px">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
+elif L == 'behind':  # ulkan so'z OBYEKT ORQASIDA (rasmdan qirqib olinadi) — Pinterestdagi eng kuchli usul
+    from rembg import remove, new_session
+    from PIL import Image
+    cut = out.with_name(out.stem + '_cut.png'); remove(Image.open(img), session=new_session('u2net')).save(cut)
+    fnt = s.get('font', 'BebasNeue'); col = s.get('color', '#fff')
+    css = f'''.big{{position:absolute;left:44px;right:44px;top:{s.get("big_top",150)}px;z-index:2;text-align:center;line-height:.8}}
+.big .fit{{font-family:{fnt};font-weight:900;color:{col};text-transform:uppercase;letter-spacing:-.01em;text-shadow:0 10px 40px rgba(0,0,0,.25)}}
+.cut{{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;object-position:{s.get("pos","center")};z-index:3}}
+.sh{{position:absolute;inset:auto 0 0 0;height:560px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.85));z-index:4}}
+.t{{position:absolute;left:64px;right:64px;bottom:66px;z-index:5}}
+h1{{font-family:Montserrat;font-weight:900;font-size:{ts or 70}px;line-height:1;text-transform:uppercase;margin:18px 0 14px}}
+.chips{{margin-top:22px}} .chips span{{background:#fff;color:{K}}}'''
+    body = f'<div class="big"><span class="fit" data-max="{s.get("big_max",420)}">{mk(s["big"])}</span></div><img class="cut" src="file://{cut}"><div class="sh"></div><div class="t"><span class="pill">{e(s["pill"])}</span><h1>{title}</h1><div class="sub">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
+elif L == 'fit':  # har qator eniga TO'LIQ cho'ziladi: qisqa so'z ulkan, uzun qator kichikroq (poster tipografiyasi). "_" bilan boshlangan qator — kichik
+    fnt = s.get('font', 'Oswald')
+    css = f'''.dim{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.78),rgba(0,0,0,.4) 55%,rgba(0,0,0,.85))}}
+.st{{position:absolute;left:64px;right:64px;top:{s.get("st_top",190)}px}}
+.fl{{width:100%;line-height:.9}} .fl .fit{{font-family:{fnt};font-weight:700;text-transform:uppercase;letter-spacing:-.005em}}
+.sm{{font-family:Manrope;font-weight:800;font-size:40px;margin:14px 0 10px;color:{Y}}}
+.t{{position:absolute;left:64px;right:64px;bottom:64px}} .chips span{{background:{O};color:#fff}} .t .sub{{margin-bottom:20px}}'''
+    rows = ''.join(f'<div class="sm">{p[1:]}</div>' if p.startswith('_') else f'<div class="fl"><span class="fit" data-max="{s.get("fit_max",330)}">{p}</span></div>' for p in title.split('<br>'))
+    body = f'<div class="dim"></div><div class="st"><span class="pill" style="margin-bottom:22px">{e(s["pill"])}</span>{rows}</div><div class="t"><div class="sub">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
+elif L == 'vertical':  # o'ng chetda tik ulkan so'z, matn chap pastda
+    css = f'''.sh{{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.35) 60%,rgba(0,0,0,.1))}}
+.vb{{position:absolute;right:26px;top:40px;bottom:40px;width:300px;display:flex;justify-content:flex-end}}
+.vb .fit{{writing-mode:vertical-rl;font-family:{s.get("font","DelaGothicOne")};text-transform:uppercase;color:{s.get("color",O)};line-height:.85}}
+.t{{position:absolute;left:64px;right:340px;bottom:70px}}
+h1{{font-family:Montserrat;font-weight:900;font-size:{ts or 84}px;line-height:.98;text-transform:uppercase;margin:18px 0}}
+.chips{{flex-direction:column;align-items:flex-start;margin-top:24px}} .chips span{{background:#fff;color:{K}}}'''
+    body = f'<div class="sh"></div><div class="vb"><span class="fit" data-axis="h" data-max="300">{mk(s["big"])}</span></div><div class="t"><span class="pill">{e(s["pill"])}</span><h1>{title}</h1><div class="sub">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
+elif L == 'notes':  # har qator qiya oq qog'oz kartochkada (to'q sariq "knopka" bilan)
+    css = f'''.dim{{position:absolute;inset:0;background:rgba(0,0,0,.35)}}
+.ns{{position:absolute;left:60px;right:60px;top:50%;transform:translateY(-46%);display:flex;flex-direction:column;align-items:center;gap:26px}}
+.n{{position:relative;white-space:nowrap;background:#FFFDF7;color:{K};font-family:Montserrat;font-weight:900;font-size:{ts or 80}px;line-height:1;text-transform:uppercase;padding:26px 46px 30px;border-radius:14px;box-shadow:0 22px 50px rgba(0,0,0,.45)}}
+.n:before{{content:'';position:absolute;top:-14px;right:30px;width:34px;height:34px;border-radius:50%;background:{O};box-shadow:0 4px 10px rgba(0,0,0,.4)}}
+.n:nth-child(1){{transform:rotate(-3deg)}} .n:nth-child(2){{transform:rotate(2.2deg)}} .n:nth-child(3){{transform:rotate(-1.4deg)}} .n:nth-child(4){{transform:rotate(2.6deg)}}
+.pl{{position:absolute;left:64px;top:200px}} .pl .pill{{background:#fff;color:{O}}}
+.b{{position:absolute;left:64px;right:64px;bottom:64px;text-align:center}} .b .sub{{text-shadow:0 2px 12px rgba(0,0,0,.9);margin-bottom:18px}} .b .chips{{justify-content:center}} .chips span{{background:{O};color:#fff}}'''
+    cards = ''.join(f'<div class="n">{p}</div>' for p in title.split('<br>'))
+    body = f'<div class="dim"></div><div class="pl"><span class="pill">{e(s["pill"])}</span></div><div class="ns">{cards}</div><div class="b"><div class="sub">{e(s.get("sub",""))}</div><div class="chips">{chips}</div></div>'
 else:  # strips — Exo 2, har qator alohida rangli lenta ustida (Instagram uslubi)
     css = f'''.t{{position:absolute;left:0;right:64px;bottom:120px}}
 .t .sub{{display:inline-block;background:{K};padding:12px 26px 12px 64px;font-size:34px;margin-bottom:14px}}
@@ -101,7 +151,8 @@ else:  # strips — Exo 2, har qator alohida rangli lenta ustida (Instagram uslu
     lines = ''.join(f'<div class="ln"><span>{p}</span></div>' for p in title.split('<br>'))
     body = f'<div class="pl"><span class="pill">{e(s["pill"])}</span></div><div class="t"><div class="sub">{e(s.get("sub",""))}</div><div>{lines}</div></div><div class="chips">{chips}</div>'
 
-html = f'<html><head><meta charset="utf-8"><style>{base}{css}</style></head><body><div class="p" id="p">{head}{body}</div></body></html>'
+html = f'<html><head><meta charset="utf-8"><style>{base}{css}</style></head><body><div class="p" id="p">{head}{body}</div>{FIT}</body></html>'
 tmp = out.with_suffix('.html'); tmp.write_text(html)
 subprocess.run(['node', str(ROOT / 'shot.js'), str(tmp), str(out)], check=True); tmp.unlink()
+if L == 'behind': cut.unlink()
 print('ok', out)
