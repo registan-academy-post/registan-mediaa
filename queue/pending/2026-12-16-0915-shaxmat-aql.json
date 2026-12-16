@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-16-0915-shaxmat-aql",
+ "not_before": "2026-12-16T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-16/0915_shaxmat_aql.jpg?v=2",
+    "caption": "♟ <b>SHAXMAT VA AQL: fan nima deydi?</b>\n\nJavohir Sindarov 21 yoshida jahon chempioni bo'ldi — Jenevada Gukeshni 7,5–5,5 hisobida yengdi. U O'zbekistondan chiqqan birinchi jahon chempioni. Ko'p ota-onalar so'rayapti: shaxmat bolaning o'qishiga yordam beradimi?\n\n🔬 <b>Tadqiqotlar nima deydi:</b>\n• 24 ta tadqiqot tahlili (Sala va Gobet, 2016): shaxmat mashg'ulotlari boshlang'ich va o'rta maktab o'quvchilarining <b>matematika</b> natijalariga va <b>fikrlash qobiliyatiga</b> o'rtacha darajada ijobiy ta'sir ko'rsatgan.\n• Lekin olimlarning o'zi ogohlantiradi: bu ta'sir faqat shaxmatdan emas, umuman qiziqarli mashg'ulotdan ham bo'lishi mumkin.\n\n💡 <b>Xulosa:</b> shaxmat — diqqat, mantiq va sabrni mashq qildiradigan yaxshi o'yin. Ammo matematika va tilni o'rganishning o'rnini bosmaydi, ikkalasi birga eng yaxshi natija beradi.\n\n<i>Manba: Chess.com, ChessBase; Educational Research Review (Sala &amp; Gobet, 2016).</i>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
