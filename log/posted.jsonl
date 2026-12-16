@@ -180,3 +180,4 @@
 {"date":"2026-12-15","slot":"19:30","kind":"test-elon","fan":"ingliz","quiz":"20261215","design":"render3:behind","layout":"behind","topic":"Ingliz tili test e'loni: 15 savol B1 grammatika, 16.12 19:30 gacha","message_id":3946}
 {"date":"2026-12-16","slot":"09:15","kind":"foydali","design":"render3","layout":"outline","topic":"Shaxmat va aql: Sindarov + Sala&Gobet 2016 meta-tahlil (manbali)","message_id":3947}
 {"date":"2026-12-16","slot":"12:00","kind":"qabul","design":"hero","layout":"hero-photo","topic":"MR_Jons_Beginner_M/W/F_10:00 (3 o'quvchi, snapshot 12-01 — EduTizim uzilgan)","message_id":3948}
+{"date":"2026-12-16","slot":"13:30","kind":"viktorina","fan":"rus","design":"render3:fade","layout":"fade","topic":"qishki: на коньках / люблю зиму / 31 день (rasm + 3 quiz poll); ustozlar 14 kunda chiqqan, Mirzohid 17-dekdan","message_id":3949,"polls":[3950,3951,3952]}
