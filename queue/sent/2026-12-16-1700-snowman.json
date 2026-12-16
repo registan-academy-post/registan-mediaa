@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-16-1700-snowman",
+ "not_before": "2026-12-16T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-16/1700_snowman.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: 204!</b> 8×8 taxtada 1×1 dan 64 ta, 2×2 dan 49, 3×3 dan 36 … 8×8 dan 1 ta kvadrat bor: 1+4+9+16+25+36+49+64 = <b>204</b>. To'g'ri topganlarga rahmat 👏\n\n❄️⛄ <b>QAYSI HARF TUSHIB QOLGAN?</b>\n\n<b>S N O W M _ N</b>\n\nQishda hovlida yasaladigan \"qahramon\" — inglizcha nomi.\n\n🅰️ A\n🅱️ O\n🅲 E\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3954,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797422466,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD3JrIn2CtN1b9QABIDu8sKIz4bsYYnsAAh0RaxvYUxVRg1haxLs41UwBAAMCAANzAAM9BA",
+      "file_unique_id": "AQADHRFrG9hTFVF4",
+      "file_size": 1761,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD3JrIn2CtN1b9QABIDu8sKIz4bsYYnsAAh0RaxvYUxVRg1haxLs41UwBAAMCAANtAAM9BA",
+      "file_unique_id": "AQADHRFrG9hTFVFy",
+      "file_size": 27254,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD3JrIn2CtN1b9QABIDu8sKIz4bsYYnsAAh0RaxvYUxVRg1haxLs41UwBAAMCAAN4AAM9BA",
+      "file_unique_id": "AQADHRFrG9hTFVF9",
+      "file_size": 110827,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD3JrIn2CtN1b9QABIDu8sKIz4bsYYnsAAh0RaxvYUxVRg1haxLs41UwBAAMCAAN5AAM9BA",
+      "file_unique_id": "AQADHRFrG9hTFVF-",
+      "file_size": 217082,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD3JrIn2CtN1b9QABIDu8sKIz4bsYYnsAAh0RaxvYUxVRg1haxLs41UwBAAMCAAN3AAM9BA",
+      "file_unique_id": "AQADHRFrG9hTFVF8",
+      "file_size": 559751,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: 204! 8×8 taxtada 1×1 dan 64 ta, 2×2 dan 49, 3×3 dan 36 … 8×8 dan 1 ta kvadrat bor: 1+4+9+16+25+36+49+64 = 204. To'g'ri topganlarga rahmat 👏\n\n❄️⛄ QAYSI HARF TUSHIB QOLGAN?\n\nS N O W M _ N\n\nQishda hovlida yasaladigan \"qahramon\" — inglizcha nomi.\n\n🅰️ A\n🅱️ O\n🅲 E\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 19,
+      "type": "bold"
+     },
+     {
+      "offset": 123,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 163,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 190,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 283,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 350,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 350,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 368,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 409,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 409,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 425,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 425,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 442,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 442,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-16T12:01:06.259873+00:00"
+}
