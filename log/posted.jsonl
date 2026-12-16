@@ -178,3 +178,4 @@
 {"date":"2026-12-15","slot":"15:00","kind":"maslahat","fan":"rus","design":"photo","topic":"идти/ехать, ходить/ездить, в/на; savol ___ на автобусе → еду","message_id":3944}
 {"date":"2026-12-15","slot":"17:00","kind":"izoh-savol","design":"render3:badge","layout":"badge","topic":"8×8 shaxmat taxtasida nechta kvadrat? (64/204/100)","answer":"204 (1²+2²+…+8²=1+4+9+16+25+36+49+64)","message_id":3945}
 {"date":"2026-12-15","slot":"19:30","kind":"test-elon","fan":"ingliz","quiz":"20261215","design":"render3:behind","layout":"behind","topic":"Ingliz tili test e'loni: 15 savol B1 grammatika, 16.12 19:30 gacha","message_id":3946}
+{"date":"2026-12-16","slot":"09:15","kind":"foydali","design":"render3","layout":"outline","topic":"Shaxmat va aql: Sindarov + Sala&Gobet 2016 meta-tahlil (manbali)","message_id":3947}
