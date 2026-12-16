@@ -1,0 +1,366 @@
+{
+ "id": "2026-12-16-1330-viktorina-rus",
+ "not_before": "2026-12-16T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-16/1330_viktorina_rus.jpg?v=2",
+    "caption": "❄️🇷🇺 <b>QISHKI RUS TILI VIKTORINASI!</b> 🇷🇺❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) Зимой дети катаются на ___. ⛸",
+    "options": [
+     "коньках",
+     "коньки",
+     "коньков",
+     "коньками"
+    ],
+    "type": "quiz",
+    "correct_option_id": 0,
+    "is_anonymous": true,
+    "explanation": "«Кататься на чём?» — Предложный падеж: кататься на коньках, на санках, на лыжах."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) Я очень люблю ___! ❄️",
+    "options": [
+     "зима",
+     "зиму",
+     "зимы",
+     "зимой"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "«Любить» dan keyin Винительный падеж: люблю зиму, люблю маму. (Зимой — «qishda» degani.)"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) В декабре тридцать один ___. 📅",
+    "options": [
+     "день",
+     "дня",
+     "дней",
+     "днём"
+    ],
+    "type": "quiz",
+    "correct_option_id": 0,
+    "is_anonymous": true,
+    "explanation": "Son 1 bilan tugasa (21, 31) — ot birlikda: 31 день. 2-4 bilan — дня (22 дня), 5-20 — дней."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3949,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797409850,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD21rIkw6ccpgiardDN-8X97D9F6c6wAC-w9rGx7pHVHp7bQxLL7YVAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD-w9rGx7pHVF4",
+      "file_size": 1256,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD21rIkw6ccpgiardDN-8X97D9F6c6wAC-w9rGx7pHVHp7bQxLL7YVAEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD-w9rGx7pHVFy",
+      "file_size": 18072,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD21rIkw6ccpgiardDN-8X97D9F6c6wAC-w9rGx7pHVHp7bQxLL7YVAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD-w9rGx7pHVF9",
+      "file_size": 77794,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD21rIkw6ccpgiardDN-8X97D9F6c6wAC-w9rGx7pHVHp7bQxLL7YVAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD-w9rGx7pHVF-",
+      "file_size": 163184,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD21rIkw6ccpgiardDN-8X97D9F6c6wAC-w9rGx7pHVHp7bQxLL7YVAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD-w9rGx7pHVF8",
+      "file_size": 447910,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🇷🇺 QISHKI RUS TILI VIKTORINASI! 🇷🇺❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 210,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 210,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 236,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 236,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 254,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 295,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 295,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 311,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 311,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 328,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 328,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3950,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797409850,
+    "poll": {
+     "id": "5267247449709222318",
+     "question": "1) Зимой дети катаются на ___. ⛸",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "коньках",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "коньки",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "коньков",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "коньками",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 0,
+     "correct_option_ids": [
+      0
+     ],
+     "explanation": "«Кататься на чём?» — Предложный падеж: кататься на коньках, на санках, на лыжах.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3951,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797409851,
+    "poll": {
+     "id": "5267247449709222319",
+     "question": "2) Я очень люблю ___! ❄️",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "зима",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "зиму",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "зимы",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "зимой",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "«Любить» dan keyin Винительный падеж: люблю зиму, люблю маму. (Зимой — «qishda» degani.)",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3952,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797409851,
+    "poll": {
+     "id": "5267247449709222320",
+     "question": "3) В декабре тридцать один ___. 📅",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "день",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "дня",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "дней",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "днём",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 0,
+     "correct_option_ids": [
+      0
+     ],
+     "explanation": "Son 1 bilan tugasa (21, 31) — ot birlikda: 31 день. 2-4 bilan — дня (22 дня), 5-20 — дней.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-16T08:30:51.553055+00:00"
+}
