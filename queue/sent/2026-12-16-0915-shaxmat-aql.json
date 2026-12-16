@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-16-0915-shaxmat-aql",
+ "not_before": "2026-12-16T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-16/0915_shaxmat_aql.jpg?v=2",
+    "caption": "♟ <b>SHAXMAT VA AQL: fan nima deydi?</b>\n\nJavohir Sindarov 21 yoshida jahon chempioni bo'ldi — Jenevada Gukeshni 7,5–5,5 hisobida yengdi. U O'zbekistondan chiqqan birinchi jahon chempioni. Ko'p ota-onalar so'rayapti: shaxmat bolaning o'qishiga yordam beradimi?\n\n🔬 <b>Tadqiqotlar nima deydi:</b>\n• 24 ta tadqiqot tahlili (Sala va Gobet, 2016): shaxmat mashg'ulotlari boshlang'ich va o'rta maktab o'quvchilarining <b>matematika</b> natijalariga va <b>fikrlash qobiliyatiga</b> o'rtacha darajada ijobiy ta'sir ko'rsatgan.\n• Lekin olimlarning o'zi ogohlantiradi: bu ta'sir faqat shaxmatdan emas, umuman qiziqarli mashg'ulotdan ham bo'lishi mumkin.\n\n💡 <b>Xulosa:</b> shaxmat — diqqat, mantiq va sabrni mashq qildiradigan yaxshi o'yin. Ammo matematika va tilni o'rganishning o'rnini bosmaydi, ikkalasi birga eng yaxshi natija beradi.\n\n<i>Manba: Chess.com, ChessBase; Educational Research Review (Sala &amp; Gobet, 2016).</i>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3947,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797394563,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2trIhCDYLXJ15TI-J11JZ5X1K2QrwACHhBrG1PIFFGlj_UNg86vAwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADHhBrG1PIFFF4",
+      "file_size": 1603,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2trIhCDYLXJ15TI-J11JZ5X1K2QrwACHhBrG1PIFFGlj_UNg86vAwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADHhBrG1PIFFFy",
+      "file_size": 19320,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2trIhCDYLXJ15TI-J11JZ5X1K2QrwACHhBrG1PIFFGlj_UNg86vAwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADHhBrG1PIFFF9",
+      "file_size": 66124,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2trIhCDYLXJ15TI-J11JZ5X1K2QrwACHhBrG1PIFFGlj_UNg86vAwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADHhBrG1PIFFF-",
+      "file_size": 122576,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD2trIhCDYLXJ15TI-J11JZ5X1K2QrwACHhBrG1PIFFGlj_UNg86vAwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADHhBrG1PIFFF8",
+      "file_size": 316867,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "♟ SHAXMAT VA AQL: fan nima deydi?\n\nJavohir Sindarov 21 yoshida jahon chempioni bo'ldi — Jenevada Gukeshni 7,5–5,5 hisobida yengdi. U O'zbekistondan chiqqan birinchi jahon chempioni. Ko'p ota-onalar so'rayapti: shaxmat bolaning o'qishiga yordam beradimi?\n\n🔬 Tadqiqotlar nima deydi:\n• 24 ta tadqiqot tahlili (Sala va Gobet, 2016): shaxmat mashg'ulotlari boshlang'ich va o'rta maktab o'quvchilarining matematika natijalariga va fikrlash qobiliyatiga o'rtacha darajada ijobiy ta'sir ko'rsatgan.\n• Lekin olimlarning o'zi ogohlantiradi: bu ta'sir faqat shaxmatdan emas, umuman qiziqarli mashg'ulotdan ham bo'lishi mumkin.\n\n💡 Xulosa: shaxmat — diqqat, mantiq va sabrni mashq qildiradigan yaxshi o'yin. Ammo matematika va tilni o'rganishning o'rnini bosmaydi, ikkalasi birga eng yaxshi natija beradi.\n\nManba: Chess.com, ChessBase; Educational Research Review (Sala & Gobet, 2016).\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 258,
+      "length": 23,
+      "type": "bold"
+     },
+     {
+      "offset": 399,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 426,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 621,
+      "length": 7,
+      "type": "bold"
+     },
+     {
+      "offset": 796,
+      "length": 7,
+      "type": "italic"
+     },
+     {
+      "offset": 803,
+      "length": 9,
+      "type": "url"
+     },
+     {
+      "offset": 803,
+      "length": 9,
+      "type": "italic"
+     },
+     {
+      "offset": 812,
+      "length": 62,
+      "type": "italic"
+     },
+     {
+      "offset": 879,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 879,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 905,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 905,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 923,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 964,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 964,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 980,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 980,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 997,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 997,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-16T04:16:03.519656+00:00"
+}
