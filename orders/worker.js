@@ -553,7 +553,10 @@ export default {
       if (u.pathname === "/check") return Response.json(await yangilar(env));
       if (u.pathname === "/daily") return Response.json(await kunlik(env, kun));
       if (u.pathname === "/ombor") return matnJavob((await omborHisobot(env, { quruq: true })).matn);
-      if (u.pathname === "/omborxls") return Response.json(await omborHisobot(env));
+      if (u.pathname === "/omborxls") {
+        // ?kimga=<chat_id> — faqat o'sha chatga yuboradi (guruhga tegmaydi)
+        return Response.json(await omborHisobot(env, { kimga: u.searchParams.get("kimga") }));
+      }
       return new Response("not found", { status: 404 });
     } catch (e) {
       return new Response("xato: " + e.message, { status: 500 });
