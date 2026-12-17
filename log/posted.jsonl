@@ -186,3 +186,4 @@
 {"date":"2026-12-16","slot":"19:30","kind":"test-natija","fan":"ingliz","quiz":"20261215","design":"results","layout":"results","topic":"Ingliz natija: 5 qatnashchi; TOP-3 Djalilova F. 37.5, Jasur R. 35, Elbek R. 35; 3 sertifikat KV ga","message_id":3955}
 {"date":"2026-12-17","slot":"09:15","kind":"yangilik","design":"custom","layout":"boarding","topic":"Uzbekistan Airways talabalarga 50% gacha: sotuv 18.12–10.01, parvoz 26.12–10.01 (uza.uz, daryo.uz, uznews.uz)","message_id":3956}
 {"date":"2026-12-17","slot":"12:00","kind":"qabul","design":"render3:glass","layout":"glass","topic":"MR_Mirzohid_Matematika_T/T/S_18:00 (3 o'quvchi, snapshot 12-01 — EduTizim uzilgan)","message_id":3957}
+{"date":"2026-12-17","slot":"13:30","kind":"ustoz","design":"render3:notes","layout":"notes","topic":"Mirzohid Orziboyev, matematika, juft 14:30/16:00/18:00 (3-dek EduTizim)","message_id":3958}
