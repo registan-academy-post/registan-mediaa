@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-17-0915-aviachipta",
+ "not_before": "2026-12-17T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-17/0915_aviachipta.jpg?v=3",
+    "caption": "✈️ <b>TALABALARGA AVIACHIPTA 50% GACHA ARZON</b>\n\nUzbekistan Airways qishki ta'til uchun talaba va o'quvchilarga ichki reyslarda chegirma e'lon qildi:\n\n• <b>Kimga:</b> o'rta maxsus, kasb-hunar va oliy ta'lim muassasalari talaba va o'quvchilari\n• <b>Chegirma:</b> ekonom-klass tarifiga 50% gacha (soliq va yig'imlarga tatbiq etilmaydi)\n• <b>Chipta sotuvi:</b> 18-dekabr 2026 – 10-yanvar 2027\n• <b>Parvozlar:</b> 26-dekabr – 10-yanvar (shu kunlar ham kiradi)\n• <b>Qayerdan:</b> Uzbekistan Airways kassalari, agentlar va booking.uzairways.com\n• <b>Shart:</b> davlat ta'lim muassasasida o'qishni tasdiqlovchi hujjat\n\n💡 Qishki ta'til 28-dekabrdan 10-yanvargacha. Uyga borayotgan akalaringiz va opalaringizga ulashing!\n\n<i>Manba: uza.uz, daryo.uz, uznews.uz (16-dekabr).</i>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
