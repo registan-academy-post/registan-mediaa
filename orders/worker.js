@@ -1,6 +1,8 @@
 // Regbooks — zayavka xabarnomasi (Cloudflare Worker)
 // 1) Har yangi zayavka tushganda — darhol guruhga to'liq shablon bilan yuboradi.
 // 2) Har kuni 19:00 (Toshkent) — kunlik yig'ma hisobot yuboradi.
+// 3) Har kuni 20:00 (Toshkent) — ombor qoldig'ini Excel fayl qilib yuboradi,
+//    xabar matnida 100 donadan kam qolgan kitoblar ro'yxati bo'ladi.
 //
 // Maxfiy sozlamalar (Cloudflare secrets):
 //   BITO_PHONE  BITO_PASSWORD  BITO_USERNAME  BOT_TOKEN  GROUP_ID  TRIGGER_SECRET
@@ -13,10 +15,13 @@ import {
   hududTugmalari, royxatTugmalari, filialTugmalari, ochirishTugmalari, qidir,
   holatOl, holatQoy, raqamlarniAjrat,
 } from "./branches.js";
+import { qoldiqlar, kamMatni, qoldiqJadval, faylNomi, CHEGARA } from "./ombor.js";
+import { xlsx } from "./xlsx.js";
 
 const API = "https://api.bito.uz/back-api";
 const TZ = 5 * 3600 * 1000; // Toshkent UTC+5
 const CRON_KUNLIK = "0 14 * * *"; // 19:00 Toshkent
+const CRON_OMBOR = "0 15 * * *"; // 20:00 Toshkent — ombor qoldig'i (Excel)
 
 const bugun = (t = Date.now()) => new Date(t + TZ).toISOString().slice(0, 10);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -80,6 +85,21 @@ async function tg(env, method, body) {
 
 const yubor = (env, text) =>
   tg(env, "sendMessage", { chat_id: env.GROUP_ID, text, parse_mode: "HTML", disable_web_page_preview: true });
+
+// Guruhga fayl (Excel) yuboradi — multipart, JSON emas.
+const XLSX_TURI = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
+
+async function hujjatYubor(env, { data, nom, izoh }) {
+  const fd = new FormData();
+  fd.append("chat_id", String(env.GROUP_ID));
+  if (izoh) {
+    fd.append("caption", izoh);
+    fd.append("parse_mode", "HTML");
+  }
+  fd.append("document", new Blob([data], { type: XLSX_TURI }), nom);
+  const r = await fetch(`https://api.telegram.org/bot${env.BOT_TOKEN}/sendDocument`, { method: "POST", body: fd });
+  return r.json();
+}
 
 // ---------- 1) bitta zayavka shabloni ----------
 export function zayavkaMatni(d) {
@@ -349,12 +369,39 @@ async function botUpdate(env, upd) {
   }
 }
 
+// ---------- 3) ombor qoldig'i: matn + Excel ----------
+const sanaDM = (kun) => String(kun).split("-").reverse().join(".");
+
+async function omborHisobot(env, { quruq = false } = {}) {
+  const token = await bitoLogin(env);
+  const d = await bito(token, "admin/goods/get-choose/with-quantity", { page: 1, limit: 500 });
+  const satrlar = qoldiqlar(d?.data || []);
+  const kun = bugun();
+  const matn = kamMatni(satrlar, { sana: sanaDM(kun) });
+  const kam = satrlar.filter((r) => r.sotuvda < CHEGARA).length;
+  if (quruq) return { matn, nomlar: satrlar.length, kam };
+
+  const m = await yubor(env, matn);
+  const h = await hujjatYubor(env, {
+    data: xlsx(qoldiqJadval(satrlar)),
+    nom: faylNomi(kun),
+    izoh: `📦 <b>Ombor qoldig'i</b> — ${sanaDM(kun)} · ${satrlar.length} nom`,
+  });
+  return {
+    nomlar: satrlar.length, kam,
+    matnOk: m?.ok === true, faylOk: h?.ok === true,
+    xato: m?.description || h?.description,
+  };
+}
+
 const sozlangan = (env) => Boolean(env.BITO_PHONE && env.BITO_PASSWORD && env.BOT_TOKEN && env.GROUP_ID && env.KV);
 
 export default {
   async scheduled(event, env, ctx) {
     if (!sozlangan(env)) return;
-    const ish = event.cron === CRON_KUNLIK ? kunlik(env, bugun()) : yangilar(env);
+    const ish = event.cron === CRON_OMBOR ? omborHisobot(env)
+      : event.cron === CRON_KUNLIK ? kunlik(env, bugun())
+      : yangilar(env);
     ctx.waitUntil(
       ish.catch((e) => yubor(env, "⚠️ Zayavka xabarnomasi ishlamadi: " + esc(e.message)))
     );
@@ -365,6 +412,8 @@ export default {
   //  /last?key=…                       — oxirgi zayavka shablonini ko'rsatadi (yubormaydi)
   //  /check?key=…                      — yangi zayavkalarni tekshirib, guruhga yuboradi
   //  /daily?key=…[&date=…]             — kunlik yakunni guruhga yuboradi
+  //  /ombor?key=…                      — kam qolgan kitoblar matnini ko'rsatadi (yubormaydi)
+  //  /omborxls?key=…                   — ombor qoldig'ini matn + Excel qilib guruhga yuboradi
   async fetch(req, env) {
     const u = new URL(req.url);
 
@@ -446,6 +495,8 @@ export default {
       }
       if (u.pathname === "/check") return Response.json(await yangilar(env));
       if (u.pathname === "/daily") return Response.json(await kunlik(env, kun));
+      if (u.pathname === "/ombor") return matnJavob((await omborHisobot(env, { quruq: true })).matn);
+      if (u.pathname === "/omborxls") return Response.json(await omborHisobot(env));
       return new Response("not found", { status: 404 });
     } catch (e) {
       return new Response("xato: " + e.message, { status: 500 });
