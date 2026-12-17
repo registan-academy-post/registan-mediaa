@@ -32,6 +32,8 @@ Worker har safar bito ga o'zi kiradi — token saqlanmaydi. Parol o'zgarsa `BITO
 | `BOT_TOKEN` | Telegram bot tokeni |
 | `GROUP_ID` | guruh chat_id |
 | `TRIGGER_SECRET` | qo'lda ishga tushirish uchun kalit |
+| `ADMINS` | vergul bilan ajratilgan Telegram ID lar (ixtiyoriy) |
+| `ADMIN_KOD` | `/admin <kod>` uchun kod — birinchi yozgan odam admin bo'ladi |
 
 Oddiy sozlama (var): `QUIET_IF_EMPTY=1` — zayavka bo'lmagan kuni kunlik yakun yuborilmaydi.
 
@@ -51,6 +53,19 @@ Hammasi `?key=<TRIGGER_SECRET>` bilan.
 
 Birinchi `/check` da mavjud zayavkalar "yuborilgan" deb belgilanadi va guruhga hech narsa ketmaydi —
 shu tufayli ulanganda eski 50 ta zayavka birdan tushib ketmaydi.
+
+## Botdagi buyruqlar (shaxsiy chat)
+
+| Buyruq | Kim uchun | Nima qiladi |
+|---|---|---|
+| `/start` | hamma | filiallar bo'limi |
+| `/id` | hamma | o'z Telegram ID sini ko'rsatadi |
+| `/admin <kod>` | bir marta | `ADMIN_KOD` to'g'ri bo'lsa, yozgan odamni admin qiladi. KV `adminlar` bo'sh bo'lgandagina ishlaydi — ya'ni faqat bitta odam shu yo'l bilan admin bo'la oladi |
+| `/hisobot` | admin | ombor qoldig'ini **shu chatga** yuboradi |
+| `/obuna` | admin | har kuni 20:00 da qoldiq shu chatga ham tushadi (KV `obuna`) |
+| `/obunabekor` | admin | shaxsiy yuborishni to'xtatadi, guruhga ketaveradi |
+
+Admin ID lari ikki joydan o'qiladi: `ADMINS` secret va KV dagi `adminlar` ro'yxati.
 
 ## Ombor qoldig'i haqida
 

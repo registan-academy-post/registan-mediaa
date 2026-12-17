@@ -6,6 +6,8 @@
 //
 // Maxfiy sozlamalar (Cloudflare secrets):
 //   BITO_PHONE  BITO_PASSWORD  BITO_USERNAME  BOT_TOKEN  GROUP_ID  TRIGGER_SECRET
+//   ADMINS      — vergul bilan ajratilgan Telegram ID lar (ixtiyoriy)
+//   ADMIN_KOD   — /admin <kod> uchun bir martalik kod: birinchi yozgan odam admin bo'ladi
 // Oddiy sozlama (var):
 //   QUIET_IF_EMPTY  "1" — zakaz bo'lmagan kuni kunlik hisobot yuborilmaydi
 // Bog'lanish: KV (yuborilgan zayavkalarni eslab qolish uchun)
@@ -83,15 +85,25 @@ async function tg(env, method, body) {
   return r.json();
 }
 
-const yubor = (env, text) =>
-  tg(env, "sendMessage", { chat_id: env.GROUP_ID, text, parse_mode: "HTML", disable_web_page_preview: true });
+const yuborGa = (env, chat, text) =>
+  tg(env, "sendMessage", { chat_id: chat, text, parse_mode: "HTML", disable_web_page_preview: true });
 
-// Guruhga fayl (Excel) yuboradi — multipart, JSON emas.
+const yubor = (env, text) => yuborGa(env, env.GROUP_ID, text);
+
+// Admin — ADMINS secret dagi ID lar, ustiga KV dagi ro'yxat (/admin kodi bilan qo'shilganlar).
+const kvAdminlar = async (kv) => (await kv.get("adminlar", "json")) || [];
+
+async function adminMi(env, uid) {
+  if (isAdmin(env, uid)) return true;
+  return (await kvAdminlar(env.KV)).map(String).includes(String(uid));
+}
+
+// Fayl (Excel) yuboradi — multipart, JSON emas.
 const XLSX_TURI = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
 
-async function hujjatYubor(env, { data, nom, izoh }) {
+async function hujjatYubor(env, { chat, data, nom, izoh }) {
   const fd = new FormData();
-  fd.append("chat_id", String(env.GROUP_ID));
+  fd.append("chat_id", String(chat ?? env.GROUP_ID));
   if (izoh) {
     fd.append("caption", izoh);
     fd.append("parse_mode", "HTML");
@@ -255,7 +267,7 @@ async function botUpdate(env, upd) {
   if (cq) {
     const chat = cq.message?.chat?.id;
     const uid = cq.from?.id;
-    const admin = isAdmin(env, uid);
+    const admin = await adminMi(env, uid);
     const d = cq.data || "";
     await tg(env, "answerCallbackQuery", { callback_query_id: cq.id });
     if (d === "hud") return hududKorsat(env, chat, cq.message.message_id);
@@ -305,7 +317,7 @@ async function botUpdate(env, upd) {
   if (!m || m.chat?.type !== "private") return; // guruhdagi yozishmalarga aralashmaymiz
   const chat = m.chat.id;
   const uid = m.from?.id;
-  const admin = isAdmin(env, uid);
+  const admin = await adminMi(env, uid);
   const matn = (m.text || "").trim();
 
   // Botga kim yozganini eslab qolamiz — admin ID sini aniqlash uchun (faqat id va ism).
@@ -321,6 +333,39 @@ async function botUpdate(env, upd) {
   );
 
   if (matn === "/id") return javob(env, chat, `Sizning ID: <code>${uid}</code>`);
+
+  // Birinchi admin o'zini o'zi qo'shadi: /admin <kod>. Ro'yxat bo'shligida bir martagina ishlaydi.
+  if (matn.startsWith("/admin")) {
+    const kod = matn.slice(6).trim();
+    const bor = await kvAdminlar(env.KV);
+    if (bor.length) return javob(env, chat, admin ? "Siz allaqachon adminsiz." : "Admin allaqachon tayinlangan.");
+    if (!env.ADMIN_KOD || kod !== env.ADMIN_KOD) return javob(env, chat, "Kod noto'g'ri.");
+    await env.KV.put("adminlar", JSON.stringify([String(uid)]));
+    return javob(env, chat, `✅ Siz admin bo'ldingiz.\n\n/hisobot — ombor qoldig'ini shu yerga yuboradi\n/obuna — har kuni 20:00 da shaxsiy xabar\n/obunabekor — to'xtatish`);
+  }
+
+  if (matn === "/hisobot" || matn === "/qoldiq") {
+    if (!admin) return javob(env, chat, "Bu buyruq faqat adminlar uchun.");
+    await javob(env, chat, "⏳ bito dan qoldiq olinyapti…");
+    try {
+      await omborHisobot(env, { kimga: chat });
+    } catch (e) {
+      return javob(env, chat, "⚠️ Olinmadi: " + esc(e.message));
+    }
+    return;
+  }
+
+  if (matn === "/obuna" || matn === "/obunabekor") {
+    if (!admin) return javob(env, chat, "Bu buyruq faqat adminlar uchun.");
+    const qoshilsin = matn === "/obuna";
+    await obunaQoy(env.KV, chat, qoshilsin);
+    return javob(
+      env, chat,
+      qoshilsin
+        ? "✅ Obuna qilindi. Har kuni soat 20:00 da ombor qoldig'i shu yerga ham tushadi."
+        : "🔕 Obuna bekor qilindi. Guruhga yuborilishi davom etadi."
+    );
+  }
   if (matn === "/start") {
     return javob(
       env, chat,
@@ -372,7 +417,19 @@ async function botUpdate(env, upd) {
 // ---------- 3) ombor qoldig'i: matn + Excel ----------
 const sanaDM = (kun) => String(kun).split("-").reverse().join(".");
 
-async function omborHisobot(env, { quruq = false } = {}) {
+// Kuniga bir marta hisobot oladiganlar (guruhdan tashqari) — shaxsiy chat id lari
+const obunaRoyxat = async (kv) => (await kv.get("obuna", "json")) || [];
+
+async function obunaQoy(kv, chat, qoshilsin) {
+  const bor = await obunaRoyxat(kv);
+  const id = String(chat);
+  const yangi = qoshilsin ? [...new Set([...bor, id])] : bor.filter((x) => String(x) !== id);
+  await kv.put("obuna", JSON.stringify(yangi));
+  return yangi;
+}
+
+// kimga: bitta chat id — faqat o'shanga yuboradi. Bo'lmasa: guruh + obunachilar.
+async function omborHisobot(env, { quruq = false, kimga = null } = {}) {
   const token = await bitoLogin(env);
   const d = await bito(token, "admin/goods/get-choose/with-quantity", { page: 1, limit: 500 });
   const satrlar = qoldiqlar(d?.data || []);
@@ -381,17 +438,17 @@ async function omborHisobot(env, { quruq = false } = {}) {
   const kam = satrlar.filter((r) => r.sotuvda < CHEGARA).length;
   if (quruq) return { matn, nomlar: satrlar.length, kam };
 
-  const m = await yubor(env, matn);
-  const h = await hujjatYubor(env, {
-    data: xlsx(qoldiqJadval(satrlar)),
-    nom: faylNomi(kun),
-    izoh: `📦 <b>Ombor qoldig'i</b> — ${sanaDM(kun)} · ${satrlar.length} nom`,
-  });
-  return {
-    nomlar: satrlar.length, kam,
-    matnOk: m?.ok === true, faylOk: h?.ok === true,
-    xato: m?.description || h?.description,
-  };
+  const fayl = xlsx(qoldiqJadval(satrlar));
+  const izoh = `📦 <b>Ombor qoldig'i</b> — ${sanaDM(kun)} · ${satrlar.length} nom`;
+  const qabul = kimga ? [String(kimga)] : [String(env.GROUP_ID), ...(await obunaRoyxat(env.KV))];
+
+  const natija = [];
+  for (const chat of qabul) {
+    const m = await yuborGa(env, chat, matn);
+    const h = await hujjatYubor(env, { chat, data: fayl, nom: faylNomi(kun), izoh });
+    natija.push({ chat, matnOk: m?.ok === true, faylOk: h?.ok === true, xato: m?.description || h?.description });
+  }
+  return { nomlar: satrlar.length, kam, yuborildi: natija };
 }
 
 const sozlangan = (env) => Boolean(env.BITO_PHONE && env.BITO_PASSWORD && env.BOT_TOKEN && env.GROUP_ID && env.KV);
