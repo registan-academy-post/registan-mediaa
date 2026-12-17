@@ -11,7 +11,7 @@ Ishlatilganini [x] qiling va sanasini yozing.
 - [x] (15-dek 09:15) 9-sinfda Asosiy davlat imtihoni, 11-sinfda Yagona davlat imtihoni TAKLIF qilindi (Prezident taqdimoti, 10-dek):
       natija bitiruv + litsey/texnikum/OTM qabuliga; sinov 2027/2028 o'quv yili oxirida Navoiy va Toshkent viloyatlarida. Har yili ~1 mln bitiruvchi.
       Manba: gazeta.uz, daryo.uz, spot.uz, kun.uz (10-dek). DIQQAT: bu hali taklif — "taklif qilindi" deb yozing.
-- [ ] (13-dekabr trend) Talaba va o'quvchilarga poyezd va aviachiptalarga 50% chegirma: 18-dekabr 2026 – 10-yanvar 2027 (daryo.uz, uzdaily.uz).
+- [x] (17-dek 09:15, faqat avia — poyezd tasdiqlanmadi) Talaba va o'quvchilarga poyezd va aviachiptalarga 50% chegirma: 18-dekabr 2026 – 10-yanvar 2027 (daryo.uz, uzdaily.uz).
       Istisnolar (Afrosiyob, SV) 2026 uchun tasdiqlanmagan — yozmang. G'oya: 17 yoki 18-dek 09:15 "Ta'tilga tayyormisiz?" poster.
 - [ ] Multilevel (12–14-dek) natijalari taxminan 1 haftada (rasmiy sana yo'q; uzbmb.uz, my.uzbmb.uz). G'oya: 19–21-dek "Natija keldi: keyingi qadam" — faqat uzbmb e'lon qilsa.
 - [ ] Dunyo: AQShda 50+ ta'lim tashkiloti Google dan qidiruv va AI ni ajratishni so'radi; Common Sense Media 36 000+ imzoli petitsiya (Education Week, dekabr).

@@ -184,3 +184,4 @@
 {"date":"2026-12-16","slot":"15:00","kind":"maslahat","fan":"matematika","design":"render3:vertical","layout":"vertical","topic":"kasrlar: xoch usuli, EKUB, umumiy maxraj, foiz; savol 3/8 vs 2/5 → 2/5","message_id":3953}
 {"date":"2026-12-16","slot":"17:00","kind":"izoh-savol","design":"render3:tiles","layout":"tiles","topic":"Qaysi harf tushib qolgan? SNOWM_N (A/O/E)","answer":"A (SNOWMAN — qor odam)","message_id":3954}
 {"date":"2026-12-16","slot":"19:30","kind":"test-natija","fan":"ingliz","quiz":"20261215","design":"results","layout":"results","topic":"Ingliz natija: 5 qatnashchi; TOP-3 Djalilova F. 37.5, Jasur R. 35, Elbek R. 35; 3 sertifikat KV ga","message_id":3955}
+{"date":"2026-12-17","slot":"09:15","kind":"yangilik","design":"custom","layout":"boarding","topic":"Uzbekistan Airways talabalarga 50% gacha: sotuv 18.12–10.01, parvoz 26.12–10.01 (uza.uz, daryo.uz, uznews.uz)","message_id":3956}
