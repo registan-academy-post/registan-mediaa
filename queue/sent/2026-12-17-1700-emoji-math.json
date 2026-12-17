@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-17-1700-emoji-math",
+ "not_before": "2026-12-17T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-17/1700_emoji_math.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: A — SNOWMAN!</b> Snowman — qor odam ⛄. To'g'ri topganlarga rahmat 👏\n\n❄️⛄🧤 <b>FAQAT DIQQATLI ODAM TOPADI!</b>\n\nHar bir rasm — bitta son. Avval ❄️, ⛄ va 🧤 qiymatini toping, keyin oxirgi qatorni hisoblang.\n\n🅰️ 60\n🅱️ 30\n🅲 45\n\n💡 Maslahat: amallar tartibini unutmang!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3970,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797508908,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4JrI88sPSVgvsN7Th9esTUcZr5OsAACZxBrG78eJVEc4eMwwh7LmAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADZxBrG78eJVF4",
+      "file_size": 1646,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4JrI88sPSVgvsN7Th9esTUcZr5OsAACZxBrG78eJVEc4eMwwh7LmAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADZxBrG78eJVFy",
+      "file_size": 17239,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4JrI88sPSVgvsN7Th9esTUcZr5OsAACZxBrG78eJVEc4eMwwh7LmAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADZxBrG78eJVF9",
+      "file_size": 59012,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4JrI88sPSVgvsN7Th9esTUcZr5OsAACZxBrG78eJVEc4eMwwh7LmAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADZxBrG78eJVF-",
+      "file_size": 106092,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4JrI88sPSVgvsN7Th9esTUcZr5OsAACZxBrG78eJVEc4eMwwh7LmAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADZxBrG78eJVF8",
+      "file_size": 246195,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: A — SNOWMAN! Snowman — qor odam ⛄. To'g'ri topganlarga rahmat 👏\n\n❄️⛄🧤 FAQAT DIQQATLI ODAM TOPADI!\n\nHar bir rasm — bitta son. Avval ❄️, ⛄ va 🧤 qiymatini toping, keyin oxirgi qatorni hisoblang.\n\n🅰️ 60\n🅱️ 30\n🅲 45\n\n💡 Maslahat: amallar tartibini unutmang!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 89,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 279,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 346,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 346,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 364,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 405,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 405,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 421,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 421,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 438,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 438,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-17T12:01:48.921067+00:00"
+}
