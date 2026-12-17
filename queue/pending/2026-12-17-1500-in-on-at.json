@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-17-1500-in-on-at",
+ "not_before": "2026-12-17T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-17/1500_in_on_at.jpg?v=1",
+    "caption": "⏰ <b>IN, ON yoki AT? Vaqt predloglari — 3 ta qoida</b>\n\n1️⃣ <b>IN — katta vaqt:</b> oy, fasl, yil, asr va kun qismlari.\n<i>in December, in winter, in 2027, in the morning</i>\n\n2️⃣ <b>ON — aniq kun va sana:</b> hafta kunlari, sanalar, bayram kuni.\n<i>on Monday, on 31st December, on New Year's Day, on my birthday</i>\n\n3️⃣ <b>AT — aniq vaqt nuqtasi:</b> soat va qisqa paytlar.\n<i>at 7 o'clock, at midnight, at night, at the weekend</i> 🇬🇧\n\n⚠️ <b>Ko'p xato:</b> <s>in Monday</s> → <b>on Monday</b>, <s>at December</s> → <b>in December</b>\n💡 Qoidani yodda tuting: <b>IN</b> — eng katta, <b>ON</b> — o'rtacha (kun), <b>AT</b> — eng kichik (nuqta).\n\n💬 Sinab ko'ring: <b>We celebrate ___ New Year's Eve ___ midnight.</b> Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
