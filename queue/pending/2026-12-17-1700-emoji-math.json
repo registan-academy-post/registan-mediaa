@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-17-1700-emoji-math",
+ "not_before": "2026-12-17T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-17/1700_emoji_math.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: A — SNOWMAN!</b> Snowman — qor odam ⛄. To'g'ri topganlarga rahmat 👏\n\n❄️⛄🧤 <b>FAQAT DIQQATLI ODAM TOPADI!</b>\n\nHar bir rasm — bitta son. Avval ❄️, ⛄ va 🧤 qiymatini toping, keyin oxirgi qatorni hisoblang.\n\n🅰️ 60\n🅱️ 30\n🅲 45\n\n💡 Maslahat: amallar tartibini unutmang!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
