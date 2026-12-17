@@ -1,0 +1,216 @@
+{
+ "id": "2026-12-17-1500-in-on-at",
+ "not_before": "2026-12-17T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-17/1500_in_on_at.jpg?v=1",
+    "caption": "⏰ <b>IN, ON yoki AT? Vaqt predloglari — 3 ta qoida</b>\n\n1️⃣ <b>IN — katta vaqt:</b> oy, fasl, yil, asr va kun qismlari.\n<i>in December, in winter, in 2027, in the morning</i>\n\n2️⃣ <b>ON — aniq kun va sana:</b> hafta kunlari, sanalar, bayram kuni.\n<i>on Monday, on 31st December, on New Year's Day, on my birthday</i>\n\n3️⃣ <b>AT — aniq vaqt nuqtasi:</b> soat va qisqa paytlar.\n<i>at 7 o'clock, at midnight, at night, at the weekend</i> 🇬🇧\n\n⚠️ <b>Ko'p xato:</b> <s>in Monday</s> → <b>on Monday</b>, <s>at December</s> → <b>in December</b>\n💡 Qoidani yodda tuting: <b>IN</b> — eng katta, <b>ON</b> — o'rtacha (kun), <b>AT</b> — eng kichik (nuqta).\n\n💬 Sinab ko'ring: <b>We celebrate ___ New Year's Eve ___ midnight.</b> Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3969,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797501645,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4FrI7LNX71H0lyt3IsFfpdZp_gW_AACTRBrG5m6JVERdvid2rLbmQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADTRBrG5m6JVF4",
+      "file_size": 1794,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4FrI7LNX71H0lyt3IsFfpdZp_gW_AACTRBrG5m6JVERdvid2rLbmQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADTRBrG5m6JVFy",
+      "file_size": 22369,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4FrI7LNX71H0lyt3IsFfpdZp_gW_AACTRBrG5m6JVERdvid2rLbmQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADTRBrG5m6JVF9",
+      "file_size": 76249,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4FrI7LNX71H0lyt3IsFfpdZp_gW_AACTRBrG5m6JVERdvid2rLbmQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADTRBrG5m6JVF-",
+      "file_size": 141874,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4FrI7LNX71H0lyt3IsFfpdZp_gW_AACTRBrG5m6JVERdvid2rLbmQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADTRBrG5m6JVF8",
+      "file_size": 345734,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "⏰ IN, ON yoki AT? Vaqt predloglari — 3 ta qoida\n\n1️⃣ IN — katta vaqt: oy, fasl, yil, asr va kun qismlari.\nin December, in winter, in 2027, in the morning\n\n2️⃣ ON — aniq kun va sana: hafta kunlari, sanalar, bayram kuni.\non Monday, on 31st December, on New Year's Day, on my birthday\n\n3️⃣ AT — aniq vaqt nuqtasi: soat va qisqa paytlar.\nat 7 o'clock, at midnight, at night, at the weekend 🇬🇧\n\n⚠️ Ko'p xato: in Monday → on Monday, at December → in December\n💡 Qoidani yodda tuting: IN — eng katta, ON — o'rtacha (kun), AT — eng kichik (nuqta).\n\n💬 Sinab ko'ring: We celebrate ___ New Year's Eve ___ midnight. Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 45,
+      "type": "bold"
+     },
+     {
+      "offset": 53,
+      "length": 16,
+      "type": "bold"
+     },
+     {
+      "offset": 106,
+      "length": 47,
+      "type": "italic"
+     },
+     {
+      "offset": 159,
+      "length": 22,
+      "type": "bold"
+     },
+     {
+      "offset": 219,
+      "length": 62,
+      "type": "italic"
+     },
+     {
+      "offset": 287,
+      "length": 23,
+      "type": "bold"
+     },
+     {
+      "offset": 334,
+      "length": 51,
+      "type": "italic"
+     },
+     {
+      "offset": 395,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 406,
+      "length": 9,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 418,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 429,
+      "length": 11,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 443,
+      "length": 11,
+      "type": "bold"
+     },
+     {
+      "offset": 480,
+      "length": 2,
+      "type": "bold"
+     },
+     {
+      "offset": 496,
+      "length": 2,
+      "type": "bold"
+     },
+     {
+      "offset": 517,
+      "length": 2,
+      "type": "bold"
+     },
+     {
+      "offset": 561,
+      "length": 45,
+      "type": "bold"
+     },
+     {
+      "offset": 634,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 634,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 660,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 660,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 678,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 719,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 719,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 735,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 735,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 752,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 752,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-17T10:00:45.858807+00:00"
+}
