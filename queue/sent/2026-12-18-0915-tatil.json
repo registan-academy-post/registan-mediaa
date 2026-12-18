@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-18-0915-tatil",
+ "not_before": "2026-12-18T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-18/0915_tatil_4hafta.jpg?v=1",
+    "caption": "❄️ <b>QISHKI TA'TIL 4 HAFTA BO'LDI!</b>\n\nTa'lim va ilm-fan vazirligi qishki ta'tilni 2 haftadan 4 haftaga uzaytirdi (16-dekabrdagi 128-son buyruq):\n\n📅 <b>21-dekabr — 17-yanvar</b> (shu kuni ham)\n🏫 Maktab, kollej, texnikum, litsey va OTM — davlat va nodavlat\n📖 O'qish <b>2027-yil 18-yanvardan</b> qayta boshlanadi\n\n⚠️ Maktablarda o'tkazib yuborilgan darslar 3- va 4-choraklarda dasturni <b>zichlashtirish</b> hisobiga qoplanadi. Ya'ni yanvardan keyin dars tezlashadi.\n\n💡 <b>Ota-onalarga maslahat:</b> 4 hafta — uzoq muddat. Kuniga atigi 20–30 daqiqa takrorlash bilimni saqlab qoladi va yanvardagi zich dasturga tayyorlaydi.\n\nManba: spot.uz, gazeta.uz (17-dekabr)\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3973,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797567361,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4VrJLOB8MGJ_NvltZ2_F0E3PYUXOwAChw9rGxbHLFHfS6QXMk7pYgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADhw9rGxbHLFF4",
+      "file_size": 1612,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4VrJLOB8MGJ_NvltZ2_F0E3PYUXOwAChw9rGxbHLFHfS6QXMk7pYgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADhw9rGxbHLFFy",
+      "file_size": 25849,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4VrJLOB8MGJ_NvltZ2_F0E3PYUXOwAChw9rGxbHLFHfS6QXMk7pYgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADhw9rGxbHLFF9",
+      "file_size": 110954,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4VrJLOB8MGJ_NvltZ2_F0E3PYUXOwAChw9rGxbHLFHfS6QXMk7pYgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADhw9rGxbHLFF-",
+      "file_size": 227134,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4VrJLOB8MGJ_NvltZ2_F0E3PYUXOwAChw9rGxbHLFHfS6QXMk7pYgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADhw9rGxbHLFF8",
+      "file_size": 583226,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️ QISHKI TA'TIL 4 HAFTA BO'LDI!\n\nTa'lim va ilm-fan vazirligi qishki ta'tilni 2 haftadan 4 haftaga uzaytirdi (16-dekabrdagi 128-son buyruq):\n\n📅 21-dekabr — 17-yanvar (shu kuni ham)\n🏫 Maktab, kollej, texnikum, litsey va OTM — davlat va nodavlat\n📖 O'qish 2027-yil 18-yanvardan qayta boshlanadi\n\n⚠️ Maktablarda o'tkazib yuborilgan darslar 3- va 4-choraklarda dasturni zichlashtirish hisobiga qoplanadi. Ya'ni yanvardan keyin dars tezlashadi.\n\n💡 Ota-onalarga maslahat: 4 hafta — uzoq muddat. Kuniga atigi 20–30 daqiqa takrorlash bilimni saqlab qoladi va yanvardagi zich dasturga tayyorlaydi.\n\nManba: spot.uz, gazeta.uz (17-dekabr)\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 145,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 256,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 368,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 446,
+      "length": 22,
+      "type": "bold"
+     },
+     {
+      "offset": 600,
+      "length": 7,
+      "type": "url"
+     },
+     {
+      "offset": 609,
+      "length": 9,
+      "type": "url"
+     },
+     {
+      "offset": 635,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 635,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 661,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 661,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 679,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 720,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 720,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 736,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 736,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 753,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 753,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-18T04:16:01.583682+00:00"
+}
