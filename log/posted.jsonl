@@ -191,3 +191,4 @@
 {"date": "2026-12-17", "slot": "17:00", "kind": "izoh-savol", "design": "custom-html", "layout": "emoji-math", "topic": "❄️=10 ⛄=5 🧤=4; ❄️+⛄×🧤=?", "answer": "B — 30 (10+5×4; avval ko'paytirish)", "message_id": 3970}
 {"date": "2026-12-17", "slot": "19:30", "kind": "test-elon", "fan": "matematika", "quiz": "20261217", "design": "render3:badge", "layout": "badge", "topic": "Matematika test e'loni: 15 qiyin savol, 18.12 19:30 gacha", "message_id": 3972}
 {"date": "2026-12-18", "slot": "09:15", "kind": "foydali", "design": "render3:sticker", "layout": "sticker", "topic": "Qishki ta'til 4 hafta: 21-dek–17-yan, o'qish 18-yan, 128-son buyruq; dars zichlashtiriladi (spot.uz, gazeta.uz)", "message_id": 3973}
+{"date": "2026-12-18", "slot": "12:00", "kind": "qabul", "design": "render3:top", "layout": "top", "topic": "Miss_E'zoza_Elementary_M/W/F 14:00 (2 o'quvchi, snapshot 12-01 — EduTizim uzilgan)", "message_id": 3974}
