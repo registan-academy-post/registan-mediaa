@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-18-1500-rus-son-ot",
+ "not_before": "2026-12-18T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-18/1500_rus_son_ot.jpg?v=1",
+    "caption": "🇷🇺 <b>1 ПОДАРОК, 2 ПОДАРКА, 5 ПОДАРКОВ — nega har xil?</b>\n\nRus tilida son ortidan kelgan ot sonning <b>oxirgi raqamiga</b> qarab o'zgaradi. Yangi yil oldidan sovg'alarni sanab o'rganamiz 🎁\n\n1️⃣ <b>1, 21, 31… → ot o'zgarmaydi</b>\n<i>1 подарок, 21 подарок</i>\n\n2️⃣ <b>2, 3, 4 (22, 33, 44…) → -а / -я</b>\n<i>2 подарка, 3 подарка, 24 подарка</i>\n\n3️⃣ <b>5–20, 0, 25… → -ов / -ей / -</b>\n<i>5 подарков, 10 подарков, 100 подарков</i>\n\n⚠️ <b>Istisno — 11, 12, 13, 14:</b> oxiri 1–4 bo'lsa ham 3-qoida!\n<s>12 подарка</s> → 12 <b>подарков</b>\n\n📅 <b>Yillar uchun ham shu:</b> <i>1 год, 2 года, 5 лет</i> («лет» — maxsus shakl)\n\n💬 Sinab ko'ring: «Под ёлкой 23 ___ (подарок)» — qaysi shakl? Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3976,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797588052,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4hrJQRU5P4nBwh-Cp6JCYKVqU8_1AACNBFrG5FaLVEyhKFEXe0O6wEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADNBFrG5FaLVF4",
+      "file_size": 1498,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4hrJQRU5P4nBwh-Cp6JCYKVqU8_1AACNBFrG5FaLVEyhKFEXe0O6wEAAwIAA20AAz0E",
+      "file_unique_id": "AQADNBFrG5FaLVFy",
+      "file_size": 30408,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4hrJQRU5P4nBwh-Cp6JCYKVqU8_1AACNBFrG5FaLVEyhKFEXe0O6wEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADNBFrG5FaLVF9",
+      "file_size": 133471,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4hrJQRU5P4nBwh-Cp6JCYKVqU8_1AACNBFrG5FaLVEyhKFEXe0O6wEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADNBFrG5FaLVF-",
+      "file_size": 273918,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4hrJQRU5P4nBwh-Cp6JCYKVqU8_1AACNBFrG5FaLVEyhKFEXe0O6wEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADNBFrG5FaLVF8",
+      "file_size": 724713,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🇷🇺 1 ПОДАРОК, 2 ПОДАРКА, 5 ПОДАРКОВ — nega har xil?\n\nRus tilida son ortidan kelgan ot sonning oxirgi raqamiga qarab o'zgaradi. Yangi yil oldidan sovg'alarni sanab o'rganamiz 🎁\n\n1️⃣ 1, 21, 31… → ot o'zgarmaydi\n1 подарок, 21 подарок\n\n2️⃣ 2, 3, 4 (22, 33, 44…) → -а / -я\n2 подарка, 3 подарка, 24 подарка\n\n3️⃣ 5–20, 0, 25… → -ов / -ей / -\n5 подарков, 10 подарков, 100 подарков\n\n⚠️ Istisno — 11, 12, 13, 14: oxiri 1–4 bo'lsa ham 3-qoida!\n12 подарка → 12 подарков\n\n📅 Yillar uchun ham shu: 1 год, 2 года, 5 лет («лет» — maxsus shakl)\n\n💬 Sinab ko'ring: «Под ёлкой 23 ___ (подарок)» — qaysi shakl? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 48,
+      "type": "bold"
+     },
+     {
+      "offset": 96,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 184,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 212,
+      "length": 21,
+      "type": "italic"
+     },
+     {
+      "offset": 239,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 271,
+      "length": 32,
+      "type": "italic"
+     },
+     {
+      "offset": 309,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 338,
+      "length": 37,
+      "type": "italic"
+     },
+     {
+      "offset": 380,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 436,
+      "length": 10,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 452,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 465,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 487,
+      "length": 20,
+      "type": "italic"
+     },
+     {
+      "offset": 621,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 621,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 647,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 647,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 665,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 706,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 706,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 722,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 722,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 739,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 739,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-18T10:00:52.785595+00:00"
+}
