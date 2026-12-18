@@ -1,8 +1,11 @@
 // Regbooks — zayavka xabarnomasi (Cloudflare Worker)
 // 1) Har yangi zayavka tushganda — darhol guruhga to'liq shablon bilan yuboradi.
-// 2) Har kuni 19:00 (Toshkent) — kunlik yig'ma hisobot yuboradi.
-// 3) Har kuni 20:00 (Toshkent) — ombor qoldig'ini Excel fayl qilib yuboradi,
-//    xabar matnida 100 donadan kam qolgan kitoblar ro'yxati bo'ladi.
+// 2) Har kuni 19:00 (Toshkent) — kunlik yig'ma hisobot.
+// 3) Har kuni 20:00 (Toshkent) — ombor qoldig'i Excel fayl bo'lib, xabar matnida
+//    100 donadan kam qolgan kitoblar ro'yxati.
+//
+// MUHIM: 1-xabar GURUHGA, 2- va 3-hisobot esa faqat SHAXSIY chatlarga ketadi
+// (obuna ro'yxati + adminlar). Hech kim topilmasa — guruhga tushadi.
 //
 // Maxfiy sozlamalar (Cloudflare secrets):
 //   BITO_PHONE  BITO_PASSWORD  BITO_USERNAME  BOT_TOKEN  GROUP_ID  TRIGGER_SECRET
@@ -92,6 +95,21 @@ const yubor = (env, text) => yuborGa(env, env.GROUP_ID, text);
 
 // Admin — ADMINS secret dagi ID lar, ustiga KV dagi ro'yxat (/admin kodi bilan qo'shilganlar).
 const kvAdminlar = async (kv) => (await kv.get("adminlar", "json")) || [];
+
+const envAdminlar = (env) =>
+  String(env.ADMINS || "").split(",").map((s) => s.trim()).filter(Boolean);
+
+// Kechki hisobotlar (kunlik yakun va ombor qoldig'i) GURUHGA EMAS, shaxsiy chatlarga ketadi:
+// obuna ro'yxati + adminlar. Hech kim topilmasa — yo'qolib ketmasin deb guruhga tushadi.
+async function hisobotQabul(env) {
+  const royxat = [
+    ...(await obunaRoyxat(env.KV)),
+    ...(await kvAdminlar(env.KV)),
+    ...envAdminlar(env),
+  ].map(String);
+  const yagona = [...new Set(royxat)];
+  return yagona.length ? yagona : [String(env.GROUP_ID)];
+}
 
 async function adminMi(env, uid) {
   if (isAdmin(env, uid)) return true;
@@ -215,8 +233,12 @@ async function kunlik(env, kun, { quruq = false } = {}) {
   const matn = kunlikMatni(kun, det);
   if (quruq) return { bosh: det.length, matn };
   if (!det.length && String(env.QUIET_IF_EMPTY || "") === "1") return { bosh: 0, skipped: true };
-  const r = await yubor(env, matn);
-  return { bosh: det.length, ok: r?.ok === true, xato: r?.description };
+  const yuborildi = [];
+  for (const chat of await hisobotQabul(env)) {
+    const r = await yuborGa(env, chat, matn);
+    yuborildi.push({ chat, ok: r?.ok === true, xato: r?.description });
+  }
+  return { bosh: det.length, yuborildi };
 }
 
 // ---------- Telegram bot: filiallar bo'limi ----------
@@ -440,7 +462,7 @@ async function omborHisobot(env, { quruq = false, kimga = null } = {}) {
 
   const fayl = xlsx(qoldiqJadval(satrlar));
   const izoh = `📦 <b>Ombor qoldig'i</b> — ${sanaDM(kun)} · ${satrlar.length} nom`;
-  const qabul = kimga ? [String(kimga)] : [String(env.GROUP_ID), ...(await obunaRoyxat(env.KV))];
+  const qabul = kimga ? [String(kimga)] : await hisobotQabul(env);
 
   const natija = [];
   for (const chat of qabul) {
@@ -459,8 +481,12 @@ export default {
     const ish = event.cron === CRON_OMBOR ? omborHisobot(env)
       : event.cron === CRON_KUNLIK ? kunlik(env, bugun())
       : yangilar(env);
+    // Xatoni guruh emas, hisobot oluvchilar ko'rsin
     ctx.waitUntil(
-      ish.catch((e) => yubor(env, "⚠️ Zayavka xabarnomasi ishlamadi: " + esc(e.message)))
+      ish.catch(async (e) => {
+        const matn = "⚠️ Zayavka xabarnomasi ishlamadi: " + esc(e.message);
+        for (const chat of await hisobotQabul(env)) await yuborGa(env, chat, matn);
+      })
     );
   },
 

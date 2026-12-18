@@ -4,11 +4,16 @@ bito (regbooks.bito.uz) dan buyurtmalarni olib, **"Buyurtmalar KITOB"** Telegram
 
 Uch xil xabar:
 
-1. **Har yangi zayavka** — har 5 daqiqada tekshiriladi, yangisi topilsa darhol to'liq shablon bilan tushadi:
+1. **Har yangi zayavka** → **guruhga**. Har 5 daqiqada tekshiriladi, yangisi topilsa darhol to'liq shablon bilan tushadi:
    filial nomi, telefon, vaqt, har kitob miqdori, jami dona, summa, holati.
-2. **Kunlik yakun** — har kuni soat **19:00 (Toshkent)**: o'sha kungi barcha zayavkalar bitta ro'yxatda va jami.
-3. **Ombor qoldig'i** — har kuni soat **20:00 (Toshkent)**: hamma kitob miqdori **Excel (.xlsx)** fayl bo'lib
+2. **Kunlik yakun** → **shaxsiy chatga**. Har kuni soat **19:00 (Toshkent)**: o'sha kungi barcha zayavkalar bitta ro'yxatda va jami.
+3. **Ombor qoldig'i** → **shaxsiy chatga**. Har kuni soat **20:00 (Toshkent)**: hamma kitob miqdori **Excel (.xlsx)** fayl bo'lib
    tushadi, xabar matnida esa **100 donadan kam** qolganlar ro'yxati (tugaganlar alohida, oz qolganlar alohida).
+
+> **Kechki ikkala hisobot guruhga tushmaydi.** Ular faqat shaxsiy chatlarga ketadi — obuna ro'yxati
+> (KV `obuna`) va adminlar (KV `adminlar` + `ADMINS` secret). Hech kim topilmasa, hisobot yo'qolib
+> ketmasin deb guruhga yuboriladi. Cron xatolari ham shu ro'yxatga boradi, guruhga emas.
+> Guruhda faqat zayavka xabarlari qoladi.
 
 ## Tuzilishi
 
@@ -46,9 +51,9 @@ Hammasi `?key=<TRIGGER_SECRET>` bilan.
 | `/last` | oxirgi zayavka shablonini ko'rsatadi — **yubormaydi** |
 | `/preview[&date=YYYY-MM-DD]` | kunlik yakun matnini ko'rsatadi — **yubormaydi** |
 | `/check` | yangi zayavkalarni tekshirib guruhga yuboradi |
-| `/daily[&date=YYYY-MM-DD]` | kunlik yakunni guruhga yuboradi |
+| `/daily[&date=YYYY-MM-DD]` | kunlik yakunni hisobot oluvchilarga yuboradi |
 | `/ombor` | kam qolgan kitoblar matnini ko'rsatadi — **yubormaydi** |
-| `/omborxls` | qoldiq matnini va Excel faylni guruhga yuboradi |
+| `/omborxls[&kimga=<chat_id>]` | qoldiq matnini va Excel faylni yuboradi — `kimga` berilsa faqat o'sha chatga |
 | `/chats` | guruh chat_id sini topadi |
 
 Birinchi `/check` da mavjud zayavkalar "yuborilgan" deb belgilanadi va guruhga hech narsa ketmaydi —
