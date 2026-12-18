@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-18-1200-qabul-ezoza-elementary",
+ "not_before": "2026-12-18T12:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-18/1200_qabul_ezoza_elementary.jpg?v=1",
+    "caption": "🎉🔥 <b>INGLIZ TILI (ELEMENTARY) GURUHIGA QABUL OCHIQ!</b> 🔥🎉\n\n👩‍🏫 <b>Ustoz: E'zoza Normurodova</b>\n\n🏅 <b>Tajriba: 3 yil · IELTS 7.5 · CEFR C1</b>\n\n📅 <b>Dars kunlari: Toq kunlar (Dushanba, Chorshanba, Juma)</b>\n\n⏰ <b>Soati: 14:00–15:30</b>\n\n🗣 <b>Ingliz tilida oddiy gaplarni tushunasizmi, lekin gapirishga qiynalasizmi? Elementary guruhda grammatika, so'z boyligi va erkin muloqotni bosqichma-bosqich mustahkamlaymiz!</b>\n\n🎁 <b>Birinchi dars mutlaqo bepul!</b>\n\n⚡️ <b>Guruhda joylar soni cheklangan, shoshiling!</b>\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3974,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797577250,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4ZrJNoirg9rEjyOBKk8TzsIRB4uwQAC3Q9rG4MqLVFWVRX5OLif6wEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD3Q9rG4MqLVF4",
+      "file_size": 1862,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4ZrJNoirg9rEjyOBKk8TzsIRB4uwQAC3Q9rG4MqLVFWVRX5OLif6wEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD3Q9rG4MqLVFy",
+      "file_size": 34613,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4ZrJNoirg9rEjyOBKk8TzsIRB4uwQAC3Q9rG4MqLVFWVRX5OLif6wEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD3Q9rG4MqLVF9",
+      "file_size": 140531,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4ZrJNoirg9rEjyOBKk8TzsIRB4uwQAC3Q9rG4MqLVFWVRX5OLif6wEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD3Q9rG4MqLVF-",
+      "file_size": 270656,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4ZrJNoirg9rEjyOBKk8TzsIRB4uwQAC3Q9rG4MqLVFWVRX5OLif6wEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD3Q9rG4MqLVF8",
+      "file_size": 693337,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🎉🔥 INGLIZ TILI (ELEMENTARY) GURUHIGA QABUL OCHIQ! 🔥🎉\n\n👩‍🏫 Ustoz: E'zoza Normurodova\n\n🏅 Tajriba: 3 yil · IELTS 7.5 · CEFR C1\n\n📅 Dars kunlari: Toq kunlar (Dushanba, Chorshanba, Juma)\n\n⏰ Soati: 14:00–15:30\n\n🗣 Ingliz tilida oddiy gaplarni tushunasizmi, lekin gapirishga qiynalasizmi? Elementary guruhda grammatika, so'z boyligi va erkin muloqotni bosqichma-bosqich mustahkamlaymiz!\n\n🎁 Birinchi dars mutlaqo bepul!\n\n⚡️ Guruhda joylar soni cheklangan, shoshiling!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 46,
+      "type": "bold"
+     },
+     {
+      "offset": 64,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 94,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 135,
+      "length": 53,
+      "type": "bold"
+     },
+     {
+      "offset": 192,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 215,
+      "length": 171,
+      "type": "bold"
+     },
+     {
+      "offset": 391,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 424,
+      "length": 43,
+      "type": "bold"
+     },
+     {
+      "offset": 472,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 472,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 498,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 498,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 516,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 557,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 557,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 573,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 573,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 590,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 590,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-18T07:00:50.981634+00:00"
+}
