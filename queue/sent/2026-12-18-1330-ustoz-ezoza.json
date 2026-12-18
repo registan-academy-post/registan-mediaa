@@ -1,0 +1,176 @@
+{
+ "id": "2026-12-18-1330-ustoz-ezoza",
+ "not_before": "2026-12-18T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-18/1330_ustoz_ezoza.jpg?v=1",
+    "caption": "👩‍🏫 <b>USTOZ BILAN TANISHUV: E'ZOZA NORMURODOVA</b> 🇬🇧\n\n📚 <b>Fan: Ingliz tili (General English va Kids)</b>\n\n🏅 <b>IELTS 7.5 · CEFR C1 · 3 yil tajriba</b>\n\n🕑 <b>Toq kunlar (Du, Chor, Ju): 14:00 Elementary · 15:30 Kids Level 1</b>\n\n🕓 <b>Juft kunlar (Se, Pay, Sha): 14:00 va 15:30 Beginner · 17:30 Pre-Intermediate</b>\n\n✨ <b>Noldan boshlayotganlar va bolalar uchun: sodda tushuntirish, ko'p gapirish amaliyoti va har dars yangi so'zlar!</b>\n\n🎁 <b>Birinchi dars mutlaqo bepul!</b>\n\n💬 <b>Ingliz tilida eng qiyin narsa nima: grammatika, so'z yodlash yoki gapirish? Izohda yozing — ustoz maslahat beradi</b> 👇\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3975,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797582645,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4drJO8178rV5k8ULJwvDcG3Mke7CQACPRBrG7tqLVHEW4qXF7TWowEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADPRBrG7tqLVF4",
+      "file_size": 1758,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4drJO8178rV5k8ULJwvDcG3Mke7CQACPRBrG7tqLVHEW4qXF7TWowEAAwIAA20AAz0E",
+      "file_unique_id": "AQADPRBrG7tqLVFy",
+      "file_size": 32280,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4drJO8178rV5k8ULJwvDcG3Mke7CQACPRBrG7tqLVHEW4qXF7TWowEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADPRBrG7tqLVF9",
+      "file_size": 139164,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4drJO8178rV5k8ULJwvDcG3Mke7CQACPRBrG7tqLVHEW4qXF7TWowEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADPRBrG7tqLVF-",
+      "file_size": 276098,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4drJO8178rV5k8ULJwvDcG3Mke7CQACPRBrG7tqLVHEW4qXF7TWowEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADPRBrG7tqLVF8",
+      "file_size": 714760,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "👩‍🏫 USTOZ BILAN TANISHUV: E'ZOZA NORMURODOVA 🇬🇧\n\n📚 Fan: Ingliz tili (General English va Kids)\n\n🏅 IELTS 7.5 · CEFR C1 · 3 yil tajriba\n\n🕑 Toq kunlar (Du, Chor, Ju): 14:00 Elementary · 15:30 Kids Level 1\n\n🕓 Juft kunlar (Se, Pay, Sha): 14:00 va 15:30 Beginner · 17:30 Pre-Intermediate\n\n✨ Noldan boshlayotganlar va bolalar uchun: sodda tushuntirish, ko'p gapirish amaliyoti va har dars yangi so'zlar!\n\n🎁 Birinchi dars mutlaqo bepul!\n\n💬 Ingliz tilida eng qiyin narsa nima: grammatika, so'z yodlash yoki gapirish? Izohda yozing — ustoz maslahat beradi 👇\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 6,
+      "length": 40,
+      "type": "bold"
+     },
+     {
+      "offset": 56,
+      "length": 42,
+      "type": "bold"
+     },
+     {
+      "offset": 103,
+      "length": 35,
+      "type": "bold"
+     },
+     {
+      "offset": 143,
+      "length": 64,
+      "type": "bold"
+     },
+     {
+      "offset": 212,
+      "length": 76,
+      "type": "bold"
+     },
+     {
+      "offset": 292,
+      "length": 111,
+      "type": "bold"
+     },
+     {
+      "offset": 408,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 441,
+      "length": 113,
+      "type": "bold"
+     },
+     {
+      "offset": 562,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 562,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 588,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 588,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 606,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 647,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 647,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 663,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 663,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 680,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 680,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-18T08:30:45.811816+00:00"
+}
