@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-18-0915-tatil",
+ "not_before": "2026-12-18T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-18/0915_tatil_4hafta.jpg?v=1",
+    "caption": "❄️ <b>QISHKI TA'TIL 4 HAFTA BO'LDI!</b>\n\nTa'lim va ilm-fan vazirligi qishki ta'tilni 2 haftadan 4 haftaga uzaytirdi (16-dekabrdagi 128-son buyruq):\n\n📅 <b>21-dekabr — 17-yanvar</b> (shu kuni ham)\n🏫 Maktab, kollej, texnikum, litsey va OTM — davlat va nodavlat\n📖 O'qish <b>2027-yil 18-yanvardan</b> qayta boshlanadi\n\n⚠️ Maktablarda o'tkazib yuborilgan darslar 3- va 4-choraklarda dasturni <b>zichlashtirish</b> hisobiga qoplanadi. Ya'ni yanvardan keyin dars tezlashadi.\n\n💡 <b>Ota-onalarga maslahat:</b> 4 hafta — uzoq muddat. Kuniga atigi 20–30 daqiqa takrorlash bilimni saqlab qoladi va yanvardagi zich dasturga tayyorlaydi.\n\nManba: spot.uz, gazeta.uz (17-dekabr)\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
