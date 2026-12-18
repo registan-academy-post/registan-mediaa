@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-18-1700-28-kun",
+ "not_before": "2026-12-18T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-18/1700_28_kun.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: B — 30!</b> ❄️=10, ⛄=5, 🧤=4. Avval ko'paytirish: 10 + 5×4 = 30. «60» deb javob berganlar amallar tartibini unutdi 😉\n\n📅 <b>QAYSI OYDA 28 KUN BOR?</b>\n\nOddiy savolga o'xshaydi, lekin ko'pchilik birinchi javobda xato qiladi!\n\n🅰️ Faqat fevralda\n🅱️ Hech birida\n🅲 Hammasida\n\n💡 Maslahat: savolni yana bir marta diqqat bilan o'qing.\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3977,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797595254,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4lrJSB2bpuJcntqUbLBesIHAsgrDAACyhBrG2jgLFEb5Lw8UcqFmwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADyhBrG2jgLFF4",
+      "file_size": 1847,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4lrJSB2bpuJcntqUbLBesIHAsgrDAACyhBrG2jgLFEb5Lw8UcqFmwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADyhBrG2jgLFFy",
+      "file_size": 20210,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4lrJSB2bpuJcntqUbLBesIHAsgrDAACyhBrG2jgLFEb5Lw8UcqFmwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADyhBrG2jgLFF9",
+      "file_size": 68112,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4lrJSB2bpuJcntqUbLBesIHAsgrDAACyhBrG2jgLFEb5Lw8UcqFmwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADyhBrG2jgLFF-",
+      "file_size": 123967,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD4lrJSB2bpuJcntqUbLBesIHAsgrDAACyhBrG2jgLFEb5Lw8UcqFmwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADyhBrG2jgLFF8",
+      "file_size": 283796,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: B — 30! ❄️=10, ⛄=5, 🧤=4. Avval ko'paytirish: 10 + 5×4 = 30. «60» deb javob berganlar amallar tartibini unutdi 😉\n\n📅 QAYSI OYDA 28 KUN BOR?\n\nOddiy savolga o'xshaydi, lekin ko'pchilik birinchi javobda xato qiladi!\n\n🅰️ Faqat fevralda\n🅱️ Hech birida\n🅲 Hammasida\n\n💡 Maslahat: savolni yana bir marta diqqat bilan o'qing.\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 22,
+      "type": "bold"
+     },
+     {
+      "offset": 135,
+      "length": 22,
+      "type": "bold"
+     },
+     {
+      "offset": 342,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 409,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 409,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 427,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 468,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 468,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 484,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 484,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 501,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 501,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-18T12:00:54.838347+00:00"
+}
