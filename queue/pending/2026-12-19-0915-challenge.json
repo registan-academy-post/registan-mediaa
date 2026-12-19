@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-19-0915-challenge",
+ "not_before": "2026-12-19T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-19/0915_tatil_challenge.jpg?v=1",
+    "caption": "🔥 <b>TA'TILDA 28 KUNLIK CHALLENGE!</b>\n\nQishki ta'til endi 4 hafta (21-dekabr — 17-yanvar). Yanvardan keyin maktablarda dastur <b>zichlashtiriladi</b> — demak, ta'tilda bilimni «muzlatib» qo'ymaslik kerak ❄️\n\n✅ <b>Har kuni atigi 30 daqiqa:</b>\n\n1️⃣ <b>10 ta yangi so'z</b> (ingliz yoki rus tili) — 28 kunda <b>280 ta so'z!</b>\n2️⃣ <b>15 daqiqa o'qish</b> — kitob, hikoya yoki maqola\n3️⃣ <b>5 ta misol</b> — matematikadan o'tilgan mavzular takrori\n\n📅 <b>Haftada 1 marta:</b> botimizdagi kunlik testda o'zingizni sinang (Se — ingliz tili, Pay — matematika, Sha — rus tili, soat 19:30)\n\n👨‍👩‍👧 <b>Ota-onalarga:</b> kalendarga har kuni ✔️ qo'yib boring — bola o'z natijasini ko'rsa, davom ettiradi.\n\n💬 Challenge'ga qo'shilasizmi? Izohda «+» qoldiring!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
