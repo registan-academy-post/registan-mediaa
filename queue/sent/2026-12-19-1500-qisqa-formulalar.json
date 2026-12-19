@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-19-1500-qisqa-formulalar",
+ "not_before": "2026-12-19T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-19/1500_qisqa_formulalar.jpg?v=1",
+    "caption": "🧮 <b>Kalkulyatorsiz hisoblash: 3 ta formula</b>\n\nQisqa ko'paytirish formulalari faqat algebra uchun emas — ular og'zaki hisobni ham tezlashtiradi!\n\n1️⃣ <b>(a − b)² = a² − 2ab + b²</b>\n49² = (50 − 1)² = 2500 − 100 + 1 = <b>2401</b>\n\n2️⃣ <b>(a + b)² = a² + 2ab + b²</b>\n102² = (100 + 2)² = 10000 + 400 + 4 = <b>10404</b>\n\n3️⃣ <b>(a − b)(a + b) = a² − b²</b>\n51 × 49 = (50 + 1)(50 − 1) = 2500 − 1 = <b>2499</b>\n\n❌ <b>Ko'p xato:</b> (a + b)² ≠ a² + b². O'rtadagi <b>2ab</b> ni unutmang!\n\n💡 Yaxlit songa (10, 50, 100) yaqin sonlarni shunday hisoblash eng oson.\n\n💬 Sinab ko'ring: <b>98 × 102 = ?</b> Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3982,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797674475,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD45rJlXrcWKLlaL6rP7aNmwoy13n_AACvRBrG_QeNFFTb8Dn9uHDwgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADvRBrG_QeNFF4",
+      "file_size": 1525,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD45rJlXrcWKLlaL6rP7aNmwoy13n_AACvRBrG_QeNFFTb8Dn9uHDwgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADvRBrG_QeNFFy",
+      "file_size": 25957,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD45rJlXrcWKLlaL6rP7aNmwoy13n_AACvRBrG_QeNFFTb8Dn9uHDwgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADvRBrG_QeNFF9",
+      "file_size": 102050,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD45rJlXrcWKLlaL6rP7aNmwoy13n_AACvRBrG_QeNFFTb8Dn9uHDwgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADvRBrG_QeNFF-",
+      "file_size": 197637,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD45rJlXrcWKLlaL6rP7aNmwoy13n_AACvRBrG_QeNFFTb8Dn9uHDwgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADvRBrG_QeNFF8",
+      "file_size": 494899,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🧮 Kalkulyatorsiz hisoblash: 3 ta formula\n\nQisqa ko'paytirish formulalari faqat algebra uchun emas — ular og'zaki hisobni ham tezlashtiradi!\n\n1️⃣ (a − b)² = a² − 2ab + b²\n49² = (50 − 1)² = 2500 − 100 + 1 = 2401\n\n2️⃣ (a + b)² = a² + 2ab + b²\n102² = (100 + 2)² = 10000 + 400 + 4 = 10404\n\n3️⃣ (a − b)(a + b) = a² − b²\n51 × 49 = (50 + 1)(50 − 1) = 2500 − 1 = 2499\n\n❌ Ko'p xato: (a + b)² ≠ a² + b². O'rtadagi 2ab ni unutmang!\n\n💡 Yaxlit songa (10, 50, 100) yaqin sonlarni shunday hisoblash eng oson.\n\n💬 Sinab ko'ring: 98 × 102 = ? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 146,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 206,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 216,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 279,
+      "length": 5,
+      "type": "bold"
+     },
+     {
+      "offset": 290,
+      "length": 24,
+      "type": "bold"
+     },
+     {
+      "offset": 355,
+      "length": 4,
+      "type": "bold"
+     },
+     {
+      "offset": 363,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 404,
+      "length": 3,
+      "type": "bold"
+     },
+     {
+      "offset": 514,
+      "length": 12,
+      "type": "bold"
+     },
+     {
+      "offset": 554,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 554,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 580,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 580,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 598,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 639,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 639,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 655,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 655,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 672,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 672,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-19T10:01:15.410636+00:00"
+}
