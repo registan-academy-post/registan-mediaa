@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-19-1700-riddle-cold",
+ "not_before": "2026-12-19T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-19/1700_riddle_cold.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: C — hammasida!</b> Har bir oyda kamida 28 kun bor 📅 «Faqat fevral» deganlar — savolni yana bir o'qing 😉\n\n❄️ <b>INGLIZCHA QISHKI TOPISHMOQ!</b>\n\n<b>What can you catch in winter but can't throw?</b>\n<i>Qishda nimani «ushlash» mumkin, lekin otib bo'lmaydi?</i>\n\n🅰️ A snowball\n🅱️ A cold\n🅲 A snowflake\n\n💡 Maslahat: inglizchada «catch» faqat «ushlash» emas — yana bir ma'nosi bor!\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3983,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797681659,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD49rJnH71seMMl83WHtxgChWeWyJpgAClxBrG1nsNFHaJa5ylf7eBwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADlxBrG1nsNFF4",
+      "file_size": 1934,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD49rJnH71seMMl83WHtxgChWeWyJpgAClxBrG1nsNFHaJa5ylf7eBwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADlxBrG1nsNFFy",
+      "file_size": 21006,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD49rJnH71seMMl83WHtxgChWeWyJpgAClxBrG1nsNFHaJa5ylf7eBwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADlxBrG1nsNFF9",
+      "file_size": 74540,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD49rJnH71seMMl83WHtxgChWeWyJpgAClxBrG1nsNFHaJa5ylf7eBwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADlxBrG1nsNFF-",
+      "file_size": 131599,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD49rJnH71seMMl83WHtxgChWeWyJpgAClxBrG1nsNFHaJa5ylf7eBwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADlxBrG1nsNFF8",
+      "file_size": 283010,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: C — hammasida! Har bir oyda kamida 28 kun bor 📅 «Faqat fevral» deganlar — savolni yana bir o'qing 😉\n\n❄️ INGLIZCHA QISHKI TOPISHMOQ!\n\nWhat can you catch in winter but can't throw?\nQishda nimani «ushlash» mumkin, lekin otib bo'lmaydi?\n\n🅰️ A snowball\n🅱️ A cold\n🅲 A snowflake\n\n💡 Maslahat: inglizchada «catch» faqat «ushlash» emas — yana bir ma'nosi bor!\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 123,
+      "length": 27,
+      "type": "bold"
+     },
+     {
+      "offset": 152,
+      "length": 45,
+      "type": "bold"
+     },
+     {
+      "offset": 198,
+      "length": 53,
+      "type": "italic"
+     },
+     {
+      "offset": 377,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 444,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 444,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 462,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 503,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 503,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 519,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 519,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 536,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 536,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-19T12:00:59.904367+00:00"
+}
