@@ -1,0 +1,145 @@
+{
+ "id": "2026-12-20-1700-snowflake",
+ "not_before": "2026-12-20T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-20/1700_snowflake.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: B — a cold!</b> Inglizchada «catch a cold» — shamollamoq 🤧 Shamollashni «ushlash» mumkin, lekin uni otib bo'lmaydi 😄\n\n❄️ <b>QISHKI SAVOL!</b>\n\n<b>Qor parchasining nechta nuri (uchi) bor?</b>\n\n🅰️ 4 ta\n🅱️ 6 ta\n🅲 8 ta\n\n💡 Maslahat: suv muzlaganda kristallari ma'lum bir shaklda joylashadi — eslab ko'ring, rasmlarda qor parchasini qanday chizamiz?\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3992,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797768055,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5hrJ8N3DsHqJ5QKuEQR8jEzA9_gsAACYBBrGwABE0VRoPwTeenWK6gBAAMCAANzAAM9BA",
+      "file_unique_id": "AQADYBBrGwABE0VReA",
+      "file_size": 1483,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5hrJ8N3DsHqJ5QKuEQR8jEzA9_gsAACYBBrGwABE0VRoPwTeenWK6gBAAMCAANtAAM9BA",
+      "file_unique_id": "AQADYBBrGwABE0VRcg",
+      "file_size": 21492,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5hrJ8N3DsHqJ5QKuEQR8jEzA9_gsAACYBBrGwABE0VRoPwTeenWK6gBAAMCAAN4AAM9BA",
+      "file_unique_id": "AQADYBBrGwABE0VRfQ",
+      "file_size": 86903,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5hrJ8N3DsHqJ5QKuEQR8jEzA9_gsAACYBBrGwABE0VRoPwTeenWK6gBAAMCAAN5AAM9BA",
+      "file_unique_id": "AQADYBBrGwABE0VRfg",
+      "file_size": 162151,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5hrJ8N3DsHqJ5QKuEQR8jEzA9_gsAACYBBrGwABE0VRoPwTeenWK6gBAAMCAAN3AAM9BA",
+      "file_unique_id": "AQADYBBrGwABE0VRfA",
+      "file_size": 405409,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: B — a cold! Inglizchada «catch a cold» — shamollamoq 🤧 Shamollashni «ushlash» mumkin, lekin uni otib bo'lmaydi 😄\n\n❄️ QISHKI SAVOL!\n\nQor parchasining nechta nuri (uchi) bor?\n\n🅰️ 4 ta\n🅱️ 6 ta\n🅲 8 ta\n\n💡 Maslahat: suv muzlaganda kristallari ma'lum bir shaklda joylashadi — eslab ko'ring, rasmlarda qor parchasini qanday chizamiz?\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 136,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 151,
+      "length": 40,
+      "type": "bold"
+     },
+     {
+      "offset": 353,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 420,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 420,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 438,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 479,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 479,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 495,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 495,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 512,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 512,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-20T12:00:55.873580+00:00"
+}
