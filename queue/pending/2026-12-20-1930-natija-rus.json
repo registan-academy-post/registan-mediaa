@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-20-1930-natija-rus",
+ "not_before": "2026-12-20T19:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-20/1930_natija_rus.jpg?v=1",
+    "caption": "🏆🔥 <b>RUS TILI: PREDLOGLAR — NATIJALAR</b> 🔥🏆\n\n👥 <b>Qatnashdi: 5 nafar</b>\n\n🥇 <b>Djalilova F. — 37.5 ball (2:01)</b>\n🥈 <b>ℳ. — 32.5 ball (2:46)</b>\n🥉 <b>Jasur R. — 30 ball (1:44)</b>\n\n🎓 <b>G‘oliblar! Botga kirib «🎓 Sertifikat olish» tugmasini bosing: sertifikat, 📚 BEPUL DARS va 🎡 sovg‘a barabani!</b>\n\n📅 <b>Keyingi test: Seshanba, 19:30 — Ingliz tili</b>\n\n🙏 <b>Barchaga rahmat! Har bir qatnashchiga xatolar tahlili botda yuborildi</b> 📚\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}
