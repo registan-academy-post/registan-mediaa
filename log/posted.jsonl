@@ -202,3 +202,4 @@
 {"date": "2026-12-19", "slot": "15:00", "kind": "maslahat", "fan": "matematika", "design": "render3:fade", "layout": "fade", "topic": "qisqa ko'paytirish: 49²=2401, 102²=10404, 51×49=2499; savol 98×102 → 9996", "message_id": 3982}
 {"date":"2026-12-19","slot":"17:00","kind":"izoh-savol","fan":"ingliz","design":"custom-html","layout":"riddle","topic":"What can you catch in winter but cant throw? (snowball/cold/snowflake)","answer":"B — a cold (catch a cold = shamollamoq)","message_id":3983}
 {"date":"2026-12-19","slot":"19:30","kind":"test-elon","fan":"rus","quiz":"20261219","design":"render3:fit","layout":"fit","topic":"Rus tili test e'loni: 15 savol, 20.12 19:30 gacha","message_id":3984}
+{"date":"2026-12-20","slot":"09:15","kind":"kun-iborasi","fan":"ingliz","design":"render3:notes","layout":"notes","topic":"idiom: get cold feet","message_id":3985}
