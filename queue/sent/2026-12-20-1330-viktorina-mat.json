@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-20-1330-viktorina-mat",
+ "not_before": "2026-12-20T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-20/1330_viktorina_mat.jpg?v=1",
+    "caption": "❄️🧮 <b>QISHKI MATEMATIKA VIKTORINASI!</b> 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Bugun 19:30 da — <b>rus tili testi natijalari</b> va TOP-3 g'oliblar! Test hali ochiq — ulguring!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) Bugun 20-dekabr. 1-yanvar — Yangi yilgacha necha kun qoldi? 🎄",
+    "options": [
+     "10",
+     "11",
+     "12",
+     "13"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "Dekabrda 31 kun: 31 − 20 = 11 kun dekabr oxirigacha, yana 1 kun — 1-yanvar. Jami 12 kun."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) Qorbobo 5 ta bolaga 3 tadan sovg'a berdi, qopida yana 2 ta qoldi. Qopda boshida nechta sovg'a bo'lgan? 🎁",
+    "options": [
+     "15",
+     "17",
+     "10",
+     "13"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "5 × 3 = 15 ta berildi, + 2 ta qoldi = 17 ta."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) Qor odam 3 ta shardan: diametrlari 60 sm, 40 sm va 20 sm. Uning bo'yi necha sm? ⛄",
+    "options": [
+     "60",
+     "100",
+     "120",
+     "240"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "Sharlar ustma-ust turadi: 60 + 40 + 20 = 120 sm."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3988,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797755468,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5RrJ5JM3w90X1eK8OHX4JRRL-5SbAACPBBrG4AORVF8TDMlb0cJvgEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADPBBrG4AORVF4",
+      "file_size": 1589,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5RrJ5JM3w90X1eK8OHX4JRRL-5SbAACPBBrG4AORVF8TDMlb0cJvgEAAwIAA20AAz0E",
+      "file_unique_id": "AQADPBBrG4AORVFy",
+      "file_size": 24304,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5RrJ5JM3w90X1eK8OHX4JRRL-5SbAACPBBrG4AORVF8TDMlb0cJvgEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADPBBrG4AORVF9",
+      "file_size": 95927,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5RrJ5JM3w90X1eK8OHX4JRRL-5SbAACPBBrG4AORVF8TDMlb0cJvgEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADPBBrG4AORVF-",
+      "file_size": 182722,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5RrJ5JM3w90X1eK8OHX4JRRL-5SbAACPBBrG4AORVF8TDMlb0cJvgEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADPBBrG4AORVF8",
+      "file_size": 470172,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🧮 QISHKI MATEMATIKA VIKTORINASI! 🧮❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Bugun 19:30 da — rus tili testi natijalari va TOP-3 g'oliblar! Test hali ochiq — ulguring!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 30,
+      "type": "bold"
+     },
+     {
+      "offset": 224,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 302,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 302,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 328,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 328,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 346,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 387,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 387,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 403,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 403,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 420,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 420,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3989,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797755469,
+    "poll": {
+     "id": "5278317951252961690",
+     "question": "1) Bugun 20-dekabr. 1-yanvar — Yangi yilgacha necha kun qoldi? 🎄",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "10",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "11",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "12",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "13",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "Dekabrda 31 kun: 31 − 20 = 11 kun dekabr oxirigacha, yana 1 kun — 1-yanvar. Jami 12 kun.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3990,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797755469,
+    "poll": {
+     "id": "5278317951252961691",
+     "question": "2) Qorbobo 5 ta bolaga 3 tadan sovg'a berdi, qopida yana 2 ta qoldi. Qopda boshida nechta sovg'a bo'lgan? 🎁",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "15",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "17",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "10",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "13",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "5 × 3 = 15 ta berildi, + 2 ta qoldi = 17 ta.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3991,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797755470,
+    "poll": {
+     "id": "5278317951252961692",
+     "question": "3) Qor odam 3 ta shardan: diametrlari 60 sm, 40 sm va 20 sm. Uning bo'yi necha sm? ⛄",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "60",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "100",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "120",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "240",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "Sharlar ustma-ust turadi: 60 + 40 + 20 = 120 sm.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-20T08:31:10.339541+00:00"
+}
