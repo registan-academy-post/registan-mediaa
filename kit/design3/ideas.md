@@ -5,6 +5,11 @@ Qoidalar: faqat haqiqiy, manbasi bor yangilik (rasmiy manba yoki 2 ta mustaqil O
 Ishlatilganini [x] qiling va sanasini yozing.
 
 ## Yangiliklar navbati (eng yangisi tepada)
+- [ ] (20-dek trend) Poyezd: talabalarga 50% chegirma 18-dek – 21-yan, 18-dekdan Afrosiyob va tezyurar poyezdlar ham kiradi (tafs.uz 18-dek, 19-dek).
+      DIQQAT: 17-dek dagi avia postimizda poyezd yo'q edi — tuzatish/qo'shimcha post sifatida berish mumkin. Chipta oldidan rasmiy saytda tekshirishni maslahat bering.
+- [ ] (20-dek trend) Vazirlik 10–11-sinflardan keyingi yil TANLOV fanlari bo'yicha so'rovnoma o'tkazmoqda — 24-dekabrgacha (tafs.uz 18-dek). G'oya: 21–22-dek 09:15 "Ovoz bering!" (havola — faqat rasmiy manbadan topilsa).
+- [ ] (20-dek trend) Ta'til uzaytirilishi o'qituvchilar soati/maoshini va xususiy maktab/OTM to'lovini o'zgartirmaydi; o'tmagan nazoratlar yanvarga (tafs.uz 17–18-dek). Ota-onalar uchun qisqa FAQ.
+- [~] Milliy sertifikat: ona tili va adabiyot (o'zbek/rus/qoraqalpoq) 26–28-dek, tarix 29-dek (infoedu.uz, xs.uz — ikkilamchi; rus tili sanasi manbalarda farqli). Post faqat "omad tilaymiz" ruhida, aniq sana uzbmb tasdig'isiz yozilmasin.
 - [x] (14-dek 09:15) 🏆 JAVOHIR SINDAROV — JAHON CHEMPIONI! 10-dekabr, Jeneva: Gukeshni 7,5–5,5 hisobida yengdi (13-o'yinda durang bilan).
       O'zbekistondan birinchi mutlaq jahon chempioni, 21 yoshda — tarixdagi 2-eng yosh chempion. Manba: chess.com, ChessBase, Euronews (11-dek), kun.uz.
       G'oya: 14-dek 09:15 hero/quote — "Mehnat + sabr = toj" + shaxmat va matematika bog'liqligi; 17:00 shaxmat jumbog'i.
@@ -61,3 +66,15 @@ Natija postlari: ingliz 3, matematika 4, rus 3 qatnashchi. TOP-3 da Jasur R. va 
 - Sha 19: 09:15 "AI — yordamchimi yoki xavf?" (dunyo yangiligi + 3 qoida) · 19:30 rus e'lon (quiz 20261219 — TUZISH KERAK).
 - Ya 20: 09:15 Multilevel natijasi chiqqan bo'lsa "Natija keldi: keyingi qadam", aks holda kun iborasi (quote) · 19:30 rus natija.
 - 17:00 g'oyalari: shaxmat jumbog'i (Sindarov sharafiga), "Faqat 1% topadi", emoji topishmoq, IQ ketma-ketlik, qishki illyuziya.
+
+## Keyingi hafta rejasi (21–27-dekabr) — 20-dekabr trend tahlili
+O'tgan hafta (14–20-dek, 41 post): photo 7, outline 3, fade 3, vertical 3, results 3, glass/badge/notes/fit 2 — 22 xil layout, yaxshi xilma-xillik; photo eng ko'p.
+Kind: qabul 7, izoh-savol 7, maslahat 6, viktorina 4, test 6, ustoz 3. Testlar: ingliz 5, matematika 4, rus 5 qatnashchi; Djalilova F. 3 testda 1-o'rin (~2 daq, 37.5) — egasiga xabar berildi.
+Ta'til 21-dek–17-yan: o'quvchilar uyda — "ta'tilda foydali", challenge, o'yin formatlari ko'proq; qabul postlarida "ta'tilda boshlang" urg'usi.
+- Du 21: 08:00 Yangi hafta (ta'til motivatsiyasi + Se ingliz/Pay matematika/Sha rus) · 09:15 10–11-sinf tanlov fanlari so'rovnomasi (24-dekgacha) · 13:30 Odinaxon (14 kun o'tdi).
+- Se 22: 09:15 Poyezd chegirmasi Afrosiyobga ham + 21-yangacha (tafs.uz) · 13:30 viktorina · 19:30 ingliz e'lon (quiz 20261222 tuzish kerak).
+- Chor 23: 09:15 "Ta'tilda kuniga 20 daqiqa: ingliz tili uchun 5 ta bepul usul" (maslahat, manbasiz fakt yo'q) · 19:30 ingliz natija.
+- Pay 24: 09:15 Ota-onalar FAQ: ta'til uzaydi — to'lov, maosh, nazoratlar (tafs.uz) · 19:30 matematika e'lon (quiz 20261224).
+- Ju 25: 09:15 "Milliy sertifikat ona tili/rus tili topshiruvchilarga omad: oxirgi kun 3 maslahat" · 19:30 matematika natija.
+- Sha 26: 09:15 Kun iborasi (qishki: "in the dead of winter") · 19:30 rus e'lon (quiz 20261226).
+- Ya 27: 09:15 Yangi yilga 5 kun: "2027 maqsadlaringizni inglizcha yozing" (izoh) · 19:30 rus natija · haftalik trend.
