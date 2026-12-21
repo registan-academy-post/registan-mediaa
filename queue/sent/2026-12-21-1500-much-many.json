@@ -1,0 +1,216 @@
+{
+ "id": "2026-12-21-1500-much-many",
+ "not_before": "2026-12-21T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-21/1500_much_many.jpg?v=1",
+    "caption": "❄️ <b>MUCH, MANY yoki A LOT OF? — 3 ta qoida</b>\n\n1️⃣ <b>MANY — sanaladigan otlar bilan</b> (ko'plikda):\n<i>many friends, many books, How many days?</i>\n\n2️⃣ <b>MUCH — sanalmaydigan otlar bilan:</b> suv, vaqt, pul, qor, ma'lumot.\n<i>much snow, much time, How much money?</i>\n\n3️⃣ <b>A LOT OF — ikkalasi bilan ham</b> (ayniqsa darak gapda):\n<i>a lot of friends, a lot of snow</i> 🇬🇧\n\n⚠️ <b>Ko'p xato:</b> <s>many informations</s> → <b>much information</b> (information sanalmaydi, -s olmaydi!), <s>much people</s> → <b>many people</b>\n💡 Darak gapda «much» kam ishlatiladi: <s>I have much time</s> → <b>I have a lot of time</b>. «Much» ko'proq savol va inkorda: <i>I don't have much time.</i>\n\n💬 Sinab ko'ring: <b>How ___ snow fell last night?</b> Javobni izohda yozing!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3998,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797847312,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD55rKPkQINLhokUHg0os-cHXAiqAAgACgRBrG09iTFGDm8kly05arAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADgRBrG09iTFF4",
+      "file_size": 1761,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD55rKPkQINLhokUHg0os-cHXAiqAAgACgRBrG09iTFGDm8kly05arAEAAwIAA20AAz0E",
+      "file_unique_id": "AQADgRBrG09iTFFy",
+      "file_size": 25408,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD55rKPkQINLhokUHg0os-cHXAiqAAgACgRBrG09iTFGDm8kly05arAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADgRBrG09iTFF9",
+      "file_size": 95056,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD55rKPkQINLhokUHg0os-cHXAiqAAgACgRBrG09iTFGDm8kly05arAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADgRBrG09iTFF-",
+      "file_size": 176996,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD55rKPkQINLhokUHg0os-cHXAiqAAgACgRBrG09iTFGDm8kly05arAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADgRBrG09iTFF8",
+      "file_size": 431899,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️ MUCH, MANY yoki A LOT OF? — 3 ta qoida\n\n1️⃣ MANY — sanaladigan otlar bilan (ko'plikda):\nmany friends, many books, How many days?\n\n2️⃣ MUCH — sanalmaydigan otlar bilan: suv, vaqt, pul, qor, ma'lumot.\nmuch snow, much time, How much money?\n\n3️⃣ A LOT OF — ikkalasi bilan ham (ayniqsa darak gapda):\na lot of friends, a lot of snow 🇬🇧\n\n⚠️ Ko'p xato: many informations → much information (information sanalmaydi, -s olmaydi!), much people → many people\n💡 Darak gapda «much» kam ishlatiladi: I have much time → I have a lot of time. «Much» ko'proq savol va inkorda: I don't have much time.\n\n💬 Sinab ko'ring: How ___ snow fell last night? Javobni izohda yozing!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 3,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 47,
+      "length": 30,
+      "type": "bold"
+     },
+     {
+      "offset": 91,
+      "length": 40,
+      "type": "italic"
+     },
+     {
+      "offset": 137,
+      "length": 33,
+      "type": "bold"
+     },
+     {
+      "offset": 202,
+      "length": 37,
+      "type": "italic"
+     },
+     {
+      "offset": 245,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 298,
+      "length": 31,
+      "type": "italic"
+     },
+     {
+      "offset": 339,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 350,
+      "length": 17,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 370,
+      "length": 16,
+      "type": "bold"
+     },
+     {
+      "offset": 426,
+      "length": 11,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 440,
+      "length": 11,
+      "type": "bold"
+     },
+     {
+      "offset": 491,
+      "length": 16,
+      "type": "strikethrough"
+     },
+     {
+      "offset": 510,
+      "length": 20,
+      "type": "bold"
+     },
+     {
+      "offset": 565,
+      "length": 23,
+      "type": "italic"
+     },
+     {
+      "offset": 608,
+      "length": 29,
+      "type": "bold"
+     },
+     {
+      "offset": 665,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 665,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 691,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 691,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 709,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 750,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 750,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 766,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 766,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 783,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 783,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-21T10:01:52.181285+00:00"
+}
