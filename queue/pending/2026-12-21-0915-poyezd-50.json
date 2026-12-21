@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-21-0915-poyezd-50",
+ "not_before": "2026-12-21T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-21/0915_poyezd_50.jpg?v=1",
+    "caption": "🚆❄️ <b>TALABALAR UCHUN POYEZD CHIPTALARI — 50% ARZON!</b>\n\nUyga yoki sayohatga ketyapsizmi? Yaxshi xabar: chegirma kengaytirildi 👇\n\n📅 <b>Muddat:</b> 18-dekabr 2026 – 21-yanvar 2027\n🚄 <b>Endi tezyurar poyezdlar ham:</b> «Afrosiyob», «Jaloliddin Manguberdi», «Sharq», «Nasaf», «O'zbekiston»\n🎫 <b>Qayerdan:</b> vokzal kassalari yoki eticket.railway.uz\n🎓 Chegirma — <b>talabalar uchun</b>\n\n💡 Chipta olishdan oldin shartlarni rasmiy saytda yana bir bor tekshiring. Bu yangilikni talaba do'stlaringizga ham yuboring! 📲\n\nManba: gazeta.uz, zamon.uz, aniq.uz (18-dekabr)\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ]
+}

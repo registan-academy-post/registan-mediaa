@@ -5,9 +5,9 @@ Qoidalar: faqat haqiqiy, manbasi bor yangilik (rasmiy manba yoki 2 ta mustaqil O
 Ishlatilganini [x] qiling va sanasini yozing.
 
 ## Yangiliklar navbati (eng yangisi tepada)
-- [ ] (20-dek trend) Poyezd: talabalarga 50% chegirma 18-dek – 21-yan, 18-dekdan Afrosiyob va tezyurar poyezdlar ham kiradi (tafs.uz 18-dek, 19-dek).
+- [x] (21-dek 09:15 chiqdi) Poyezd: talabalarga 50% chegirma 18-dek – 21-yan, 18-dekdan Afrosiyob va tezyurar poyezdlar ham kiradi (tafs.uz 18-dek, 19-dek).
       DIQQAT: 17-dek dagi avia postimizda poyezd yo'q edi — tuzatish/qo'shimcha post sifatida berish mumkin. Chipta oldidan rasmiy saytda tekshirishni maslahat bering.
-- [ ] (20-dek trend) Vazirlik 10–11-sinflardan keyingi yil TANLOV fanlari bo'yicha so'rovnoma o'tkazmoqda — 24-dekabrgacha (tafs.uz 18-dek). G'oya: 21–22-dek 09:15 "Ovoz bering!" (havola — faqat rasmiy manbadan topilsa).
+- [ ] (20-dek trend; 21-dek: faqat tafs.uz — 2-manba topilmadi, chiqarilmadi) Vazirlik 10–11-sinflardan keyingi yil TANLOV fanlari bo'yicha so'rovnoma o'tkazmoqda — 24-dekabrgacha (tafs.uz 18-dek). G'oya: 21–22-dek 09:15 "Ovoz bering!" (havola — faqat rasmiy manbadan topilsa).
 - [ ] (20-dek trend) Ta'til uzaytirilishi o'qituvchilar soati/maoshini va xususiy maktab/OTM to'lovini o'zgartirmaydi; o'tmagan nazoratlar yanvarga (tafs.uz 17–18-dek). Ota-onalar uchun qisqa FAQ.
 - [~] Milliy sertifikat: ona tili va adabiyot (o'zbek/rus/qoraqalpoq) 26–28-dek, tarix 29-dek (infoedu.uz, xs.uz — ikkilamchi; rus tili sanasi manbalarda farqli). Post faqat "omad tilaymiz" ruhida, aniq sana uzbmb tasdig'isiz yozilmasin.
 - [x] (14-dek 09:15) 🏆 JAVOHIR SINDAROV — JAHON CHEMPIONI! 10-dekabr, Jeneva: Gukeshni 7,5–5,5 hisobida yengdi (13-o'yinda durang bilan).
