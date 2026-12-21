@@ -29,6 +29,9 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
   Yutganda konfetti + TUSHGAN SOVG'A RASMI «yomg'ir» bo'lib sochiladi. Rasmlar KV `wimg:<slug>` (v50, v100, matbook, engbook, bloknot,
   uno, mafia, coffee, gift), /img/<slug>.png orqali beriladi; repoga qo'yilmaydi (Pinterest mahsulot rasmlari, foni rembg bilan olingan;
   vaucherlar o'zimiz chizgan). Kitoblar: egasi tanlagan (21-dek).
+- MAXSUS SOVG'A (egasi, 21-dek): Mini App'da tushsa 3 ta bir xil quti chiqadi, bola birini tanlaydi; ichidagini SERVER tanlaydi
+  (SUBS / KV `subprizes`: 50 000 so'm pul, 1 oylik Telegram Premium, Koptok — teng ehtimol), keyin qolgan qutilarda nima borligi ko'rsatiladi.
+  Tanlamay yopsa — prize.pending, /sertifikat «🎁 Qutini tanlash» tugmasini beradi. GIF zaxirada sub-sovg'a darhol tanlanadi.
 - Baraban: og'irliklar KV `prizes` = [{name,w}] (tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lsin), yo'q bo'lsa worker.js PRIZES.
   Animatsiyalar: KV `wheel:<k>` (bot/wheel/prize_<k>.gif), birinchi yuborilgandan keyin `wheelfid:<k>`.
   Natija `prize:<qid>:<uid>` {prize, code}, adminlarga «🎡 Baraban» xabari. Sovg'a markazdan kod bilan olinadi.

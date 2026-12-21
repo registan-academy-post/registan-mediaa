@@ -53,7 +53,9 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
   «🎓 Sertifikat olish»: TOP-3 ga sertifikat (results.py -> KV cert:) + bir marta 🎡 baraban (bot/wheel, KV prizes og'irliklari).
   Sovg'alar (egasi, 21-dekabr): 10 segmentli baraban — 50 000 vaucher 2 ta, 100 000 vaucher 1 ta, Matematika kitoblar to'plami, Ingliz tili kitoblar
   to'plami, Bloknot + ruchka, UNO kartasi, Coffee va shirinlik, Mafia kartasi, Maxsus sovg'a; har segment teng ehtimol (KV prizes, w=1).
-  Adminlar /baraban bilan sinab aylantiradi (yozilmaydi). TOP-3 ga baraban sovg'asidan TASHQARI kafolatlangan BEPUL DARS (egasi, 2-dekabr). Sovg'a markazdan kod bilan olinadi, adminlarga xabar boradi. Testlar endi QIYINROQ.
+  Adminlar /baraban bilan sinab aylantiradi (yozilmaydi).
+  Baraban Mini App (21-dek): haqiqiy g'ildirak, tushgan sovg'a rasmi sochiladi. Maxsus sovg'a = 3 quti, ichida 50 000 so'm pul /
+  1 oylik Telegram Premium / Koptok (teng ehtimol). TOP-3 ga baraban sovg'asidan TASHQARI kafolatlangan BEPUL DARS (egasi, 2-dekabr). Sovg'a markazdan kod bilan olinadi, adminlarga xabar boradi. Testlar endi QIYINROQ.
 - FILIAL NOMI: «Uchtepa Academy» (egasi, 2-dekabr). «Uchtepa filiali» deb YOZILMAYDI (sertifikat, bot, postlar).
   LOGOTIP (egasi, 4-dekabr): post va sertifikat logolarida «REGISTON / ACADEMY FILIALI» — filial «Registan Academy filiali» nomi bilan tanilishi kerak.
 - DO'ST TAKLIF (egasi, 4-dekabr): taklif qilgan do'sti markazda o'qishni boshlasa — 100 000 so'm bonus (bot/ref_contest.json -> KV ref:contest).

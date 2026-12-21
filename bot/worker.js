@@ -511,6 +511,10 @@ const PRIZES = [ // tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lishi
   { name: V50, w: 1 }, { name: "Matematika kitoblar to'plami", w: 1 }, { name: "Bloknot + ruchka", w: 1 },
   { name: "100 000 so'mlik vaucher", w: 1 }, { name: "Ingliz tili kitoblar to'plami", w: 1 }, { name: "UNO kartasi", w: 1 },
   { name: V50, w: 1 }, { name: "Coffee va shirinlik", w: 1 }, { name: "Mafia kartasi", w: 1 }, { name: "Maxsus sovg'a", w: 1 } ];
+// MAXSUS SOVG'A (egasi, 21-dek): 3 ta bir xil quti, bola bittasini tanlaydi; ichidagini SERVER tanlaydi (teng ehtimol)
+const MAXSUS = "Maxsus sovg'a";
+const SUBS = ["50 000 so'm pul", "1 oylik Telegram Premium", "Koptok"];
+async function pickSub(env) { const l = (await getJ(env, "subprizes")) || SUBS; return { l, i: Math.floor(Math.random() * l.length) }; }
 async function pickPrize(env) {
   const list = (await getJ(env, "prizes")) || PRIZES;
   let x = Math.random() * list.reduce((a, p) => a + p.w, 0), k = 0;
@@ -566,6 +570,7 @@ async function certFlow(env, from, chat) {
     if (img) await sendFile(env, "sendDocument", "document", chat, img, `Sertifikat_${place + 1}-orin.jpg`, "image/jpeg", { caption: cap, parse_mode: "HTML" });
     else await send(env, chat, cap.replace("tayyor!", "tayyorlanmoqda — administrator tez orada yuboradi."));
     const got = await getJ(env, `prize:${id}:${uid}`);
+    if (got?.pending) return send(env, chat, "🎁 Sizga <b>MAXSUS SOVG'A</b> tushgan! 3 ta qutidan birini tanlang 👇", { reply_markup: { inline_keyboard: [[wheelBtn(id, "🎁 Qutini tanlash")]] } });
     if (got) return menu(env, chat, prizeText(got, quiz));
     return send(env, chat, "🎡 <b>Sovg'a barabani!</b>\n\nSiz TOP-3 dasiz — barabanni bir marta aylantirish huquqingiz bor. Tushgan sovg'ani markazdan olib ketasiz 🎁",
       { reply_markup: { inline_keyboard: [[wheelBtn(id)]] } });
@@ -573,7 +578,7 @@ async function certFlow(env, from, chat) {
   return menu(env, chat, "🎓 Sertifikat haftalik test <b>TOP-3</b> g'oliblariga beriladi.\n\nSiz yaqinda testda qatnashmagansiz. 📝 «Test ishlash» tugmasini bosing — omad! 🍀");
 }
 // Natija SERVERDA aniqlanadi (Mini App ham, eski GIF tugmasi ham shu funksiyadan foydalanadi)
-async function spinCore(env, from, id) {
+async function spinCore(env, from, id, boxes = false) {
   const uid = String(from.id);
   const quiz = await getJ(env, `quiz:${id}`);
   if (!quiz || Date.now() < tash(quiz.closes) || !(await topOf(env, quiz)).includes(uid)) return { err: "Baraban faqat TOP-3 g'oliblari uchun." };
@@ -582,6 +587,10 @@ async function spinCore(env, from, id) {
   const { list, k } = await pickPrize(env);
   const u = await getJ(env, `user:${uid}`);
   const p = { prize: list[k].name, k, code: `R${id.slice(4)}-${uid.slice(-4)}`, at: new Date().toISOString(), name: u?.name || from.first_name };
+  if (p.prize === MAXSUS) {
+    if (boxes) p.pending = true;                       // Mini App: bola qutini o'zi tanlaydi
+    else { const { l, i } = await pickSub(env); p.sub = l[i]; p.prize = `${MAXSUS}: ${l[i]}`; }  // GIF zaxira: darhol
+  }
   await putJ(env, `prize:${id}:${uid}`, p, { expirationTtl: 60 * 86400 });
   return { p, quiz };
 }
@@ -626,20 +635,30 @@ async function wheelApi(req, env, ctx) {
   if (!from) return J({ ok: false, prizes, msg: "Barabanni Telegram ichida, bot tugmasi orqali oching." });
   if (b.test) {
     if (!isAdmin(env, from.id)) return J({ ok: false, prizes, msg: "Sinov rejimi faqat adminlar uchun." });
+    if (b.act === "pick") { const { l, i } = await pickSub(env); return J({ ok: true, prizes, state: "opened", test: true, sub: l[i], others: l.filter((_, j) => j !== i), prize: `${MAXSUS}: ${l[i]}` }); }
     if (b.act !== "spin") return J({ ok: true, prizes, state: "ready", test: true });
     const { k } = await pickPrize(env);
-    return J({ ok: true, prizes, state: "spun", test: true, k, prize: list[k].name });
+    return J({ ok: true, prizes, state: list[k].name === MAXSUS ? "pick" : "spun", test: true, k, prize: list[k].name });
   }
   const id = String(b.q || "").replace(/[^0-9]/g, "");
   const quiz = await getJ(env, `quiz:${id}`), uid = String(from.id);
   if (!quiz || Date.now() < tash(quiz.closes) || !(await topOf(env, quiz)).includes(uid))
     return J({ ok: false, prizes, msg: "Baraban faqat haftalik test TOP-3 g'oliblari uchun 🏆" });
   const got = await getJ(env, `prize:${id}:${uid}`);
+  if (got?.pending) {
+    if (b.act !== "pick") return J({ ok: true, prizes, state: "pick", k: got.k, prize: got.prize });
+    const { l, i } = await pickSub(env);
+    Object.assign(got, { sub: l[i], prize: `${MAXSUS}: ${l[i]}`, box: Number(b.box) || 0, pending: false });
+    await putJ(env, `prize:${id}:${uid}`, got, { expirationTtl: 60 * 86400 });
+    ctx.waitUntil(new Promise(z => setTimeout(z, 4500)).then(() => afterSpin(env, from, uid, got, quiz)));
+    return J({ ok: true, prizes, state: "opened", k: got.k, sub: l[i], others: l.filter((_, j) => j !== i), prize: got.prize, code: got.code });
+  }
   if (got) return J({ ok: true, prizes, state: "done", k: got.k, prize: got.prize, code: got.code });
   if (b.act !== "spin") return J({ ok: true, prizes, state: "ready" });
-  const r = await spinCore(env, from, id);
+  const r = await spinCore(env, from, id, true);
   if (r.err) return J({ ok: false, prizes, msg: r.err });
   if (r.already) return J({ ok: true, prizes, state: "done", k: r.p.k, prize: r.p.prize, code: r.p.code });
+  if (r.p.pending) return J({ ok: true, prizes, state: "pick", k: r.p.k, prize: r.p.prize });
   ctx.waitUntil(new Promise(z => setTimeout(z, 7000)).then(() => afterSpin(env, from, uid, r.p, r.quiz)));  // animatsiya tugagach chatga
   return J({ ok: true, prizes, state: "spun", k: r.p.k, prize: r.p.prize, code: r.p.code });
 }
@@ -665,6 +684,19 @@ button:disabled{opacity:.55}
 .card b{display:block;font-size:26px;font-weight:900;color:#EA5A0C;margin:6px 0 8px;line-height:1.05}
 .card p{font-weight:600;font-size:14px;line-height:1.4}.card code{background:#FFF1E6;padding:3px 8px;border-radius:8px;font-weight:800}
 .card button{width:100%;margin-top:16px}
+.boxes{margin-top:22px;width:min(92vw,420px);text-align:center}
+.boxes h2{font-weight:900;font-size:24px;text-transform:uppercase;letter-spacing:-.01em}
+.boxes p{font-weight:600;font-size:14px;margin-top:4px;opacity:.95}
+.row{display:flex;gap:10px;justify-content:center;margin-top:16px}
+.bx{flex:1;position:relative;background:rgba(255,255,255,.12);border-radius:20px;padding:10px 6px 8px;cursor:pointer;transition:transform .3s,opacity .4s}
+.bx img{width:100%;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))}
+.bx span{display:block;font-weight:800;font-size:12px;margin-top:4px;min-height:30px;line-height:1.2}
+.bx.idle img{animation:bob 1.6s ease-in-out infinite}.bx.idle:nth-child(2) img{animation-delay:.25s}.bx.idle:nth-child(3) img{animation-delay:.5s}
+.bx.shake img{animation:shake .5s linear 2}
+.bx.win{transform:scale(1.12);background:#fff;color:#7A2E00;box-shadow:0 0 0 4px #FACC15,0 16px 40px rgba(0,0,0,.35)}
+.bx.lose{opacity:.55;transform:scale(.92)}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes shake{25%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}}
 .hide{display:none}
 @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
 .cf{position:fixed;top:-20px;width:10px;height:16px;z-index:9;animation:fall linear forwards}
@@ -677,6 +709,7 @@ button:disabled{opacity:.55}
 <div id="sub">Yuklanmoqda...</div>
 <div class="wrap"><div class="ptr"></div><canvas id="c" width="720" height="720"></canvas><div class="hub">R</div></div>
 <button id="go" disabled>🎡 AYLANTIRISH</button>
+<div id="bxs" class="boxes hide"></div>
 <div id="res" class="card hide"></div>
 <script>
 var tw = window.Telegram && Telegram.WebApp; if (tw) { tw.ready(); tw.expand(); try { tw.setHeaderColor("#EA5A0C"); tw.setBackgroundColor("#EA5A0C"); } catch (e) {} }
@@ -684,7 +717,7 @@ var qs = new URLSearchParams(location.search), Q = qs.get("q") || "", T = qs.get
 var P = [], seg = 0, rot = 0, c = document.getElementById("c"), x = c.getContext("2d");
 var sub = document.getElementById("sub"), go = document.getElementById("go"), res = document.getElementById("res");
 function isV(n) { return /vaucher/i.test(n); }
-function slug(n) { return /100 000/.test(n) ? "v100" : isV(n) ? "v50" : /Matematika/i.test(n) ? "matbook" : /Ingliz/i.test(n) ? "engbook" :
+function slug(n) { return /pul$/.test(n) ? "cash" : /Premium/i.test(n) ? "premium" : /Koptok/i.test(n) ? "ball" : /100 000/.test(n) ? "v100" : isV(n) ? "v50" : /Matematika/i.test(n) ? "matbook" : /Ingliz/i.test(n) ? "engbook" :
   /Bloknot/i.test(n) ? "bloknot" : /UNO/i.test(n) ? "uno" : /Coffee/i.test(n) ? "coffee" : /Mafia/i.test(n) ? "mafia" : "gift"; }
 function src(n) { return "/img/" + slug(n) + ".png"; }
 function label(n) {
@@ -712,9 +745,9 @@ function draw() {
   }
 }
 function setRot(d) { rot = d; c.style.transform = "rotate(" + d + "deg)"; }
-function api(act) {
+function api(act, box) {
   return fetch("/api/wheel", { method: "POST", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ initData: tw ? tw.initData : "", q: Q, test: T, act: act }) }).then(function (r) { return r.json(); });
+    body: JSON.stringify({ initData: tw ? tw.initData : "", q: Q, test: T, act: act, box: box }) }).then(function (r) { return r.json(); });
 }
 function confetti(n) {
   var cols = ["#FACC15", "#FFFFFF", "#FF8A3D", "#22C55E", "#38BDF8"];
@@ -732,12 +765,37 @@ function show(j) {
   go.classList.add("hide"); res.classList.remove("hide");
   if (j.test) res.innerHTML = "🧪 SINOV — tushgan sovg'a<b></b><p>Bu sinov: sovg'a yozilmaydi, kod berilmaydi.</p>";
   else res.innerHTML = "🎉 Tabriklaymiz! Sovg'angiz:<b></b><p>📚 + <strong>BEPUL DARS</strong> (TOP-3 uchun)<br>🔖 Kod: <code></code><br>📍 Sovg'ani markazdan oling — administratorga kodni ko'rsating.</p>";
-  var pi = document.createElement("img"); pi.className = "pi"; pi.src = src(j.prize); res.insertBefore(pi, res.firstChild);
+  var pi = document.createElement("img"); pi.className = "pi"; pi.src = src(j.sub || j.prize); res.insertBefore(pi, res.firstChild);
   res.style.marginTop = "70px";
   res.querySelector("b").textContent = j.prize; if (res.querySelector("code")) res.querySelector("code").textContent = j.code || "";
   var btn = document.createElement("button"); btn.textContent = T ? "🔄 YANA AYLANTIRISH" : "✅ YOPISH";
-  btn.onclick = function () { if (T) { res.classList.add("hide"); go.classList.remove("hide"); go.disabled = false; } else if (tw) tw.close(); };
+  btn.onclick = function () { if (T) { res.classList.add("hide"); bxs.classList.add("hide"); res.style.marginTop = ""; go.classList.remove("hide"); go.disabled = false; sub.textContent = "🧪 Sinov rejimi (adminlar)"; } else if (tw) tw.close(); };
   res.appendChild(btn);
+  setTimeout(function () { res.scrollIntoView({ behavior: "smooth", block: "center" }); }, 200);
+}
+var bxs = document.getElementById("bxs");
+function boxes(j) {  // MAXSUS SOVG'A: 3 ta bir xil quti
+  go.classList.add("hide"); bxs.classList.remove("hide");
+  bxs.innerHTML = "<h2>🎁 Maxsus sovg'a!</h2><p>3 ta qutidan BIRINI tanlang — ichida 50 000 so'm pul, Telegram Premium yoki koptok</p><div class='row'></div>";
+  var row = bxs.querySelector(".row"), busy = false;
+  setTimeout(function () { bxs.scrollIntoView({ behavior: "smooth", block: "center" }); }, 300);
+  for (var i = 0; i < 3; i++) { var d = document.createElement("div"); d.className = "bx idle";
+    d.innerHTML = "<img src='/img/gift.png'><span>" + (i + 1) + "-quti</span>"; d.dataset.i = i; row.appendChild(d);
+    d.onclick = function () { if (busy) return; busy = true; var me = this, all = row.children;
+      for (var a = 0; a < 3; a++) all[a].classList.remove("idle"); me.classList.add("shake"); sub.textContent = "Ochilmoqda... 🤞";
+      try { tw && tw.HapticFeedback.impactOccurred("heavy"); } catch (e) {}
+      api("pick", Number(me.dataset.i)).then(function (r) {
+        if (!r.ok) { sub.textContent = r.msg || "Xatolik"; return; }
+        setTimeout(function () {
+          me.classList.remove("shake"); me.classList.add("win"); me.querySelector("img").src = src(r.sub); me.querySelector("span").textContent = r.sub;
+          try { tw && tw.HapticFeedback.notificationOccurred("success"); } catch (e) {} confetti(r.sub); sub.textContent = "🎉🎉🎉";
+          setTimeout(function () { var o = 0;  // qolgan qutilarda nima bor edi
+            for (var a = 0; a < 3; a++) if (all[a] !== me) { all[a].classList.add("lose"); all[a].querySelector("img").src = src(r.others[o]); all[a].querySelector("span").textContent = r.others[o++]; } }, 1200);
+          setTimeout(function () { show(r); }, 2600);
+        }, 1000);
+      }).catch(function () { sub.textContent = "Internet bilan muammo. Qayta urinib ko'ring."; busy = false; });
+    };
+  }
 }
 function spinTo(k, done) {
   var jit = (Math.random() - .5) * seg * .7, start = rot, base = start - (start % 360);
@@ -755,12 +813,15 @@ go.onclick = function () {
   api("spin").then(function (j) {
     if (!j.ok) { sub.textContent = j.msg || "Xatolik"; return; }
     if (j.state === "done") { sub.textContent = "Siz barabanni allaqachon aylantirgansiz 🙂"; show(j); return; }
-    spinTo(j.k, function () { sub.textContent = "🎉🎉🎉"; try { tw && tw.HapticFeedback.notificationOccurred("success"); } catch (e) {} confetti(j.prize); show(j); });
+    spinTo(j.k, function () { try { tw && tw.HapticFeedback.notificationOccurred("success"); } catch (e) {}
+      if (j.state === "pick") { sub.textContent = "Wow! MAXSUS SOVG'A! 🤩"; confetti(); boxes(j); return; }
+      sub.textContent = "🎉🎉🎉"; confetti(j.prize); show(j); });
   }).catch(function () { sub.textContent = "Internet bilan muammo. Qayta urinib ko'ring."; go.disabled = false; });
 };
 api("state").then(function (j) {
   P = j.prizes || []; P.forEach(function (n) { new Image().src = src(n); }); if (document.fonts) document.fonts.load("800 27px Inter").then(draw, draw); draw();
   if (!j.ok) { sub.textContent = j.msg || "Xatolik"; return; }
+  if (j.state === "pick") { if (P[j.k] === j.prize) setRot(360 - j.k * seg); sub.textContent = "Qutini tanlang 👇"; boxes(j); return; }
   if (j.state === "done") { if (P[j.k] === j.prize) setRot(360 - j.k * seg); sub.textContent = "Siz barabanni aylantirgansiz 🙂"; show(j); return; }
   sub.textContent = T ? "🧪 Sinov rejimi (adminlar)" : "Siz TOP-3 dasiz! Bir marta aylantirish huquqi 🎁"; go.disabled = false;
 }).catch(function () { sub.textContent = "Internet bilan muammo."; });
