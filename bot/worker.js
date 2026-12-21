@@ -525,7 +525,7 @@ async function sendWheel(env, chat, k) {
     const f = r.result?.animation?.file_id || r.result?.document?.file_id; if (f) await env.KV.put(`wheelfid:${k}`, f); }
 }
 // Admin sinovi (/baraban): istalgancha aylantiradi, hech narsa yozilmaydi, kod berilmaydi, adminlarga xabar ketmaydi
-const testKb = { reply_markup: { inline_keyboard: [[{ text: "🎡 Sinov: aylantirish", callback_data: "tspin" }]] } };
+const testKb = { reply_markup: { inline_keyboard: [[{ text: "🎡 Sinov: Mini App baraban", web_app: { url: "https://registan-test-bot.registan-academy.workers.dev/wheel?test=1" } }], [{ text: "🎞 Sinov: eski GIF", callback_data: "tspin" }]] } };
 async function testSpin(env, cb) {
   const chat = cb.message.chat.id;
   if (!isAdmin(env, cb.from.id)) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Faqat adminlar uchun.", show_alert: true });
@@ -568,29 +568,191 @@ async function certFlow(env, from, chat) {
     const got = await getJ(env, `prize:${id}:${uid}`);
     if (got) return menu(env, chat, prizeText(got, quiz));
     return send(env, chat, "🎡 <b>Sovg'a barabani!</b>\n\nSiz TOP-3 dasiz — barabanni bir marta aylantirish huquqingiz bor. Tushgan sovg'ani markazdan olib ketasiz 🎁",
-      { reply_markup: { inline_keyboard: [[{ text: "🎡 Barabanni aylantirish", callback_data: `spin:${id}` }]] } });
+      { reply_markup: { inline_keyboard: [[wheelBtn(id)]] } });
   }
   return menu(env, chat, "🎓 Sertifikat haftalik test <b>TOP-3</b> g'oliblariga beriladi.\n\nSiz yaqinda testda qatnashmagansiz. 📝 «Test ishlash» tugmasini bosing — omad! 🍀");
 }
-async function spin(env, cb, id) {
-  const uid = String(cb.from.id), chat = cb.message.chat.id;
+// Natija SERVERDA aniqlanadi (Mini App ham, eski GIF tugmasi ham shu funksiyadan foydalanadi)
+async function spinCore(env, from, id) {
+  const uid = String(from.id);
   const quiz = await getJ(env, `quiz:${id}`);
-  if (!quiz || Date.now() < tash(quiz.closes) || !(await topOf(env, quiz)).includes(uid))
-    return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Baraban faqat TOP-3 g'oliblari uchun.", show_alert: true });
+  if (!quiz || Date.now() < tash(quiz.closes) || !(await topOf(env, quiz)).includes(uid)) return { err: "Baraban faqat TOP-3 g'oliblari uchun." };
   const got = await getJ(env, `prize:${id}:${uid}`);
-  if (got) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Siz barabanni aylantirgansiz 🙂" }); return menu(env, chat, prizeText(got, quiz)); }
-  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "🎡 Aylanmoqda..." });
-  await tg(env, "editMessageReplyMarkup", { chat_id: chat, message_id: cb.message.message_id, reply_markup: { inline_keyboard: [] } });
+  if (got) return { p: got, quiz, already: true };
   const { list, k } = await pickPrize(env);
   const u = await getJ(env, `user:${uid}`);
-  const p = { prize: list[k].name, k, code: `R${id.slice(4)}-${uid.slice(-4)}`, at: new Date().toISOString(), name: u?.name || cb.from.first_name };
+  const p = { prize: list[k].name, k, code: `R${id.slice(4)}-${uid.slice(-4)}`, at: new Date().toISOString(), name: u?.name || from.first_name };
   await putJ(env, `prize:${id}:${uid}`, p, { expirationTtl: 60 * 86400 });
-  await sendWheel(env, chat, k);
-  await new Promise(r => setTimeout(r, 3500));
-  await menu(env, chat, "🎉🎉🎉\n\n" + prizeText(p, quiz));
-  const un = cb.from.username ? ` @${cb.from.username}` : "";
-  for (const a of admins(env)) await send(env, a, `🎡 <b>Baraban:</b> ${esc(p.name)}${un} (<code>${uid}</code>)\n🧪 ${esc(quiz.title)}\n🎁 <b>${esc(p.prize)}</b> + 📚 bepul dars · kod <code>${p.code}</code>\n\n👉 Bepul dars vaqtini kelishish uchun bog'laning.`);
+  return { p, quiz };
 }
+async function afterSpin(env, from, chat, p, quiz) {
+  await menu(env, chat, "🎉🎉🎉\n\n" + prizeText(p, quiz));
+  const un = from.username ? ` @${from.username}` : "";
+  for (const a of admins(env)) await send(env, a, `🎡 <b>Baraban:</b> ${esc(p.name)}${un} (<code>${from.id}</code>)\n🧪 ${esc(quiz.title)}\n🎁 <b>${esc(p.prize)}</b> + 📚 bepul dars · kod <code>${p.code}</code>\n\n👉 Bepul dars vaqtini kelishish uchun bog'laning.`);
+}
+async function spin(env, cb, id) { // eski xabarlardagi GIF tugmasi (zaxira)
+  const chat = cb.message.chat.id, r = await spinCore(env, cb.from, id);
+  if (r.err) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: r.err, show_alert: true });
+  if (r.already) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Siz barabanni aylantirgansiz 🙂" }); return menu(env, chat, prizeText(r.p, r.quiz)); }
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "🎡 Aylanmoqda..." });
+  await tg(env, "editMessageReplyMarkup", { chat_id: chat, message_id: cb.message.message_id, reply_markup: { inline_keyboard: [] } });
+  await sendWheel(env, chat, r.p.k);
+  await new Promise(r => setTimeout(r, 3500));
+  await afterSpin(env, cb.from, chat, r.p, r.quiz);
+}
+
+// ---------- MINI APP BARABAN (21-dekabr) ----------
+// Tugma: web_app -> ORIGIN/wheel?q=<quiz> (yoki ?test=1 adminlar uchun). Sahifa /api/wheel ga Telegram initData yuboradi,
+// server imzoni BOT_TOKEN bilan tekshiradi, sovg'ani O'ZI tanlaydi; sahifa faqat shu segmentga aylantirib ko'rsatadi.
+const ORIGIN = "https://registan-test-bot.registan-academy.workers.dev";
+const wheelBtn = (id, text = "🎡 Barabanni aylantirish") => ({ text, web_app: { url: `${ORIGIN}/wheel?q=${id}` } });
+async function verifyInit(env, initData) {
+  const p = new URLSearchParams(initData || ""), hash = p.get("hash"); if (!hash) return null;
+  p.delete("hash");
+  const dcs = [...p.entries()].sort((x, y) => (x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : 0)).map(([k, v]) => `${k}=${v}`).join("\n");
+  const enc = new TextEncoder(), H = { name: "HMAC", hash: "SHA-256" };
+  const k1 = await crypto.subtle.importKey("raw", enc.encode("WebAppData"), H, false, ["sign"]);
+  const sec = await crypto.subtle.sign("HMAC", k1, enc.encode(env.BOT_TOKEN));
+  const k2 = await crypto.subtle.importKey("raw", sec, H, false, ["sign"]);
+  const sig = [...new Uint8Array(await crypto.subtle.sign("HMAC", k2, enc.encode(dcs)))].map(b => b.toString(16).padStart(2, "0")).join("");
+  if (sig !== hash || Date.now() / 1000 - Number(p.get("auth_date") || 0) > 86400) return null;
+  try { return JSON.parse(p.get("user")); } catch { return null; }
+}
+async function wheelApi(req, env, ctx) {
+  const J = (o, st = 200) => new Response(JSON.stringify(o), { status: st, headers: { "content-type": "application/json; charset=utf-8" } });
+  const b = await req.json().catch(() => ({}));
+  const list = (await getJ(env, "prizes")) || PRIZES, prizes = list.map(x => x.name);
+  const from = await verifyInit(env, b.initData);
+  if (!from) return J({ ok: false, prizes, msg: "Barabanni Telegram ichida, bot tugmasi orqali oching." });
+  if (b.test) {
+    if (!isAdmin(env, from.id)) return J({ ok: false, prizes, msg: "Sinov rejimi faqat adminlar uchun." });
+    if (b.act !== "spin") return J({ ok: true, prizes, state: "ready", test: true });
+    const { k } = await pickPrize(env);
+    return J({ ok: true, prizes, state: "spun", test: true, k, prize: list[k].name });
+  }
+  const id = String(b.q || "").replace(/[^0-9]/g, "");
+  const quiz = await getJ(env, `quiz:${id}`), uid = String(from.id);
+  if (!quiz || Date.now() < tash(quiz.closes) || !(await topOf(env, quiz)).includes(uid))
+    return J({ ok: false, prizes, msg: "Baraban faqat haftalik test TOP-3 g'oliblari uchun 🏆" });
+  const got = await getJ(env, `prize:${id}:${uid}`);
+  if (got) return J({ ok: true, prizes, state: "done", k: got.k, prize: got.prize, code: got.code });
+  if (b.act !== "spin") return J({ ok: true, prizes, state: "ready" });
+  const r = await spinCore(env, from, id);
+  if (r.err) return J({ ok: false, prizes, msg: r.err });
+  if (r.already) return J({ ok: true, prizes, state: "done", k: r.p.k, prize: r.p.prize, code: r.p.code });
+  ctx.waitUntil(new Promise(z => setTimeout(z, 7000)).then(() => afterSpin(env, from, uid, r.p, r.quiz)));  // animatsiya tugagach chatga
+  return J({ ok: true, prizes, state: "spun", k: r.p.k, prize: r.p.prize, code: r.p.code });
+}
+const WHEEL_HTML = `<!doctype html><html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Sovg'a barabani</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{min-height:100vh;background:radial-gradient(circle at 50% 30%,#FF8A3D 0,#EA5A0C 45%,#9A3507 100%);color:#fff;font-family:Inter,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:18px 16px 28px;overflow-x:hidden}
+.logo{align-self:flex-start;font-weight:900;font-size:20px;letter-spacing:.02em;line-height:1}.logo small{display:block;font-size:9px;letter-spacing:.32em;font-weight:800;opacity:.9;margin-top:3px}
+h1{margin-top:16px;font-weight:900;font-size:clamp(30px,9vw,42px);letter-spacing:-.03em;text-align:center;line-height:.95;text-transform:uppercase}
+#sub{margin-top:8px;font-weight:600;font-size:15px;text-align:center;opacity:.95;min-height:20px}
+.wrap{position:relative;width:min(88vw,400px);aspect-ratio:1;margin-top:20px}
+.wrap canvas{width:100%;height:100%;border-radius:50%;box-shadow:0 22px 60px rgba(0,0,0,.4)}
+.ptr{position:absolute;left:50%;top:-14px;transform:translateX(-50%);width:0;height:0;border-left:20px solid transparent;border-right:20px solid transparent;border-top:44px solid #141414;z-index:3;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4))}
+.hub{position:absolute;left:50%;top:50%;width:19%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#fff;border:6px solid #C2410C;display:grid;place-items:center;color:#EA5A0C;font-weight:900;font-size:clamp(22px,7vw,32px);z-index:2}
+button{margin-top:24px;width:min(88vw,400px);border:0;border-radius:18px;padding:18px;font:900 20px Inter,system-ui;letter-spacing:.02em;background:#FACC15;color:#7A2E00;box-shadow:0 8px 0 #B45309,0 18px 30px rgba(0,0,0,.3);cursor:pointer}
+button:active{transform:translateY(4px);box-shadow:0 4px 0 #B45309}
+button:disabled{opacity:.55}
+.card{margin-top:22px;width:min(88vw,400px);background:#fff;color:#7A2E00;border-radius:22px;padding:20px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.3);animation:pop .5s cubic-bezier(.2,1.6,.4,1)}
+.card b{display:block;font-size:26px;font-weight:900;color:#EA5A0C;margin:6px 0 8px;line-height:1.05}
+.card p{font-weight:600;font-size:14px;line-height:1.4}.card code{background:#FFF1E6;padding:3px 8px;border-radius:8px;font-weight:800}
+.card button{width:100%;margin-top:16px}
+.hide{display:none}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.cf{position:fixed;top:-20px;width:10px;height:16px;z-index:9;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style></head><body>
+<div class="logo">REGISTON<small>ACADEMY FILIALI</small></div>
+<h1>Sovg'a<br>barabani</h1>
+<div id="sub">Yuklanmoqda...</div>
+<div class="wrap"><div class="ptr"></div><canvas id="c" width="720" height="720"></canvas><div class="hub">R</div></div>
+<button id="go" disabled>🎡 AYLANTIRISH</button>
+<div id="res" class="card hide"></div>
+<script>
+var tw = window.Telegram && Telegram.WebApp; if (tw) { tw.ready(); tw.expand(); try { tw.setHeaderColor("#EA5A0C"); tw.setBackgroundColor("#EA5A0C"); } catch (e) {} }
+var qs = new URLSearchParams(location.search), Q = qs.get("q") || "", T = qs.get("test") === "1";
+var P = [], seg = 0, rot = 0, c = document.getElementById("c"), x = c.getContext("2d");
+var sub = document.getElementById("sub"), go = document.getElementById("go"), res = document.getElementById("res");
+function isV(n) { return /vaucher/i.test(n); }
+function label(n) {
+  var s = n.replace(" so'mlik", "").replace(" kitoblar to'plami", " kitoblari").replace(" va ", " + ");
+  var w = s.split(" "); if (w.length < 2) return [s]; var h = Math.ceil(w.length / 2);
+  if (isV(s)) h = w.length - 1; return [w.slice(0, h).join(" "), w.slice(h).join(" ")];
+}
+function draw() {
+  var C = 360, R = 344; seg = 360 / P.length; x.clearRect(0, 0, 720, 720);
+  x.beginPath(); x.arc(C, C, R + 16, 0, 7); x.fillStyle = "#C2410C"; x.fill();
+  for (var i = 0; i < P.length; i++) {
+    var a0 = (i * seg - 90 - seg / 2) * Math.PI / 180, a1 = a0 + seg * Math.PI / 180;
+    x.beginPath(); x.moveTo(C, C); x.arc(C, C, R, a0, a1); x.closePath();
+    x.fillStyle = isV(P[i]) ? "#FACC15" : (i % 2 ? "#FFFFFF" : "#EA5A0C"); x.fill();
+    x.lineWidth = 3; x.strokeStyle = "#C2410C"; x.stroke();
+  }
+  for (var i = 0; i < P.length; i++) {
+    var a = (i * seg - 90) * Math.PI / 180, L = label(P[i]);
+    x.save(); x.translate(C + Math.cos(a) * R * 0.62, C + Math.sin(a) * R * 0.62);
+    x.rotate(a + (Math.cos(a) < -0.01 ? Math.PI : 0));
+    x.fillStyle = isV(P[i]) ? "#7A2E00" : (i % 2 ? "#C2410C" : "#FFFFFF");
+    x.font = "800 " + (P.length > 10 ? 25 : 27) + "px Inter, system-ui, sans-serif"; x.textAlign = "center"; x.textBaseline = "middle";
+    for (var j = 0; j < L.length; j++) x.fillText(L[j], 0, (j - (L.length - 1) / 2) * 30);
+    x.restore();
+  }
+}
+function setRot(d) { rot = d; c.style.transform = "rotate(" + d + "deg)"; }
+function api(act) {
+  return fetch("/api/wheel", { method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ initData: tw ? tw.initData : "", q: Q, test: T, act: act }) }).then(function (r) { return r.json(); });
+}
+function confetti() {
+  var cols = ["#FACC15", "#FFFFFF", "#FF8A3D", "#22C55E", "#38BDF8"];
+  for (var i = 0; i < 80; i++) { var d = document.createElement("div"); d.className = "cf";
+    d.style.left = Math.random() * 100 + "vw"; d.style.background = cols[i % cols.length];
+    d.style.animationDuration = (2 + Math.random() * 2.5) + "s"; d.style.animationDelay = Math.random() * .6 + "s";
+    document.body.appendChild(d); setTimeout(function (e) { e.remove(); }.bind(null, d), 5500); }
+}
+function show(j) {
+  go.classList.add("hide"); res.classList.remove("hide");
+  if (j.test) res.innerHTML = "🧪 SINOV — tushgan sovg'a<b></b><p>Bu sinov: sovg'a yozilmaydi, kod berilmaydi.</p>";
+  else res.innerHTML = "🎉 Tabriklaymiz! Sovg'angiz:<b></b><p>📚 + <strong>BEPUL DARS</strong> (TOP-3 uchun)<br>🔖 Kod: <code></code><br>📍 Sovg'ani markazdan oling — administratorga kodni ko'rsating.</p>";
+  res.querySelector("b").textContent = j.prize; if (res.querySelector("code")) res.querySelector("code").textContent = j.code || "";
+  var btn = document.createElement("button"); btn.textContent = T ? "🔄 YANA AYLANTIRISH" : "✅ YOPISH";
+  btn.onclick = function () { if (T) { res.classList.add("hide"); go.classList.remove("hide"); go.disabled = false; } else if (tw) tw.close(); };
+  res.appendChild(btn);
+}
+function spinTo(k, done) {
+  var jit = (Math.random() - .5) * seg * .7, start = rot, base = start - (start % 360);
+  var target = base + 360 * 7 + (360 - k * seg) % 360 + jit, t0 = performance.now(), D = 6500, last = Math.floor(start / seg);
+  function f(now) {
+    var t = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - t, 4), d = start + (target - start) * e;
+    setRot(d); var s = Math.floor((d + seg / 2) / seg);
+    if (s !== last) { last = s; try { tw && tw.HapticFeedback.selectionChanged(); } catch (er) {} }
+    if (t < 1) requestAnimationFrame(f); else done();
+  }
+  requestAnimationFrame(f);
+}
+go.onclick = function () {
+  go.disabled = true; sub.textContent = "Aylanmoqda... 🤞";
+  api("spin").then(function (j) {
+    if (!j.ok) { sub.textContent = j.msg || "Xatolik"; return; }
+    if (j.state === "done") { sub.textContent = "Siz barabanni allaqachon aylantirgansiz 🙂"; show(j); return; }
+    spinTo(j.k, function () { sub.textContent = "🎉🎉🎉"; try { tw && tw.HapticFeedback.notificationOccurred("success"); } catch (e) {} confetti(); show(j); });
+  }).catch(function () { sub.textContent = "Internet bilan muammo. Qayta urinib ko'ring."; go.disabled = false; });
+};
+api("state").then(function (j) {
+  P = j.prizes || []; if (document.fonts) document.fonts.load("800 27px Inter").then(draw, draw); draw();
+  if (!j.ok) { sub.textContent = j.msg || "Xatolik"; return; }
+  if (j.state === "done") { if (P[j.k] === j.prize) setRot(360 - j.k * seg); sub.textContent = "Siz barabanni aylantirgansiz 🙂"; show(j); return; }
+  sub.textContent = T ? "🧪 Sinov rejimi (adminlar)" : "Siz TOP-3 dasiz! Bir marta aylantirish huquqi 🎁"; go.disabled = false;
+}).catch(function () { sub.textContent = "Internet bilan muammo."; });
+</script></body></html>`;
 
 async function onMessage(env, m) {
   if (m.chat.type === "group" || m.chat.type === "supergroup") return antispam(env, m);
@@ -642,8 +804,10 @@ async function onMessage(env, m) {
 }
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    if (url.pathname === "/wheel") return new Response(WHEEL_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
+    if (url.pathname === "/api/wheel" && req.method === "POST") return wheelApi(req, env, ctx);
     if (url.pathname === "/tg" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
       const u = await req.json(); DBG = [];

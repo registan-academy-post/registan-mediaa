@@ -23,6 +23,9 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
   va bir martalik «🎡 Barabanni aylantirish». Qolganlarga o'rni va bali.
 - Baraban (21-dekabr, egasi): 10 segment — 50 000 vaucher ×2, 100 000 vaucher ×1, Matematika kitoblar to'plami, Ingliz tili kitoblar to'plami,
   Bloknot + ruchka, UNO kartasi, Coffee va shirinlik, Mafia kartasi, Maxsus sovg'a; har segment teng (w=1). Admin sinovi: /baraban (hech narsa yozilmaydi).
+- MINI APP baraban (21-dekabr): «🎡 Barabanni aylantirish» tugmasi web_app — /wheel?q=<quiz> sahifasi (worker ichida, WHEEL_HTML).
+  Sahifa /api/wheel ga Telegram initData yuboradi; worker imzoni BOT_TOKEN bilan tekshiradi, TOP-3 ni tekshiradi va sovg'ani O'ZI tanlaydi
+  (spinCore), sahifa faqat o'sha bo'lakka aylantirib ko'rsatadi. Chatga tabrik + adminlarga xabar ~7 s dan keyin. Eski GIF tugmasi (spin:) zaxira.
 - Baraban: og'irliklar KV `prizes` = [{name,w}] (tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lsin), yo'q bo'lsa worker.js PRIZES.
   Animatsiyalar: KV `wheel:<k>` (bot/wheel/prize_<k>.gif), birinchi yuborilgandan keyin `wheelfid:<k>`.
   Natija `prize:<qid>:<uid>` {prize, code}, adminlarga «🎡 Baraban» xabari. Sovg'a markazdan kod bilan olinadi.
