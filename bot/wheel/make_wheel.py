@@ -1,11 +1,11 @@
 """Baraban animatsiyalari: har bir SEGMENT uchun bitta GIF (oxirida strelka o'sha segmentda to'xtaydi).
 python3 bot/wheel/make_wheel.py  ->  bot/wheel/prize_<i>.gif, preview.png
-21-dekabr (egasi): 10 segment — 50 000 vaucher 2 ta, 100 000 vaucher 1 ta. Har segment teng ehtimol
+21-dekabr (egasi): 9 segment — 50 000 vaucher 2 ta, 100 000 vaucher 1 ta (bloknot olib tashlandi). Har segment teng ehtimol
 (worker.js PRIZES / KV `prizes` dagi w=1) — tartib shu P bilan BIR XIL bo'lishi shart."""
 import math, pathlib
 from PIL import Image, ImageDraw, ImageFont
 V = "50 000\nvaucher"; V2 = "100 000\nvaucher"
-P = [V, "Matematika\nkitoblari", "Bloknot +\nruchka", V2, "Ingliz tili\nkitoblari", "UNO\nkartasi",
+P = [V, "Matematika\nkitoblari", V2, "Ingliz tili\nkitoblari", "UNO\nkartasi",
      V, "Coffee +\nshirinlik", "Mafia\nkartasi", "Maxsus\nsovg'a"]
 OUT = pathlib.Path(__file__).parent
 F = '/usr/share/fonts/opentype/inter/'
