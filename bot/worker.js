@@ -782,7 +782,7 @@ function show(j) {
 var bxs = document.getElementById("bxs");
 function boxes(j) {  // MAXSUS SOVG'A: 3 ta bir xil quti
   go.classList.add("hide"); bxs.classList.remove("hide");
-  bxs.innerHTML = "<h2>🎁 Maxsus sovg'a!</h2><p>3 ta qutidan BIRINI tanlang — ichida 50 000 so'm pul, Telegram Premium yoki koptok</p><div class='row'></div>";
+  bxs.innerHTML = "<h2>🎁 Maxsus sovg'a!</h2><p>3 ta qutidan BIRINI tanlang — omadingizni sinang! 🍀</p><div class='row'></div>";
   var row = bxs.querySelector(".row"), busy = false;
   setTimeout(function () { bxs.scrollIntoView({ behavior: "smooth", block: "center" }); }, 300);
   for (var i = 0; i < 3; i++) { var d = document.createElement("div"); d.className = "bx idle";
