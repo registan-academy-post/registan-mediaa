@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-21-0915-poyezd-50",
+ "not_before": "2026-12-21T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-21/0915_poyezd_50.jpg?v=1",
+    "caption": "🚆❄️ <b>TALABALAR UCHUN POYEZD CHIPTALARI — 50% ARZON!</b>\n\nUyga yoki sayohatga ketyapsizmi? Yaxshi xabar: chegirma kengaytirildi 👇\n\n📅 <b>Muddat:</b> 18-dekabr 2026 – 21-yanvar 2027\n🚄 <b>Endi tezyurar poyezdlar ham:</b> «Afrosiyob», «Jaloliddin Manguberdi», «Sharq», «Nasaf», «O'zbekiston»\n🎫 <b>Qayerdan:</b> vokzal kassalari yoki eticket.railway.uz\n🎓 Chegirma — <b>talabalar uchun</b>\n\n💡 Chipta olishdan oldin shartlarni rasmiy saytda yana bir bor tekshiring. Bu yangilikni talaba do'stlaringizga ham yuboring! 📲\n\nManba: gazeta.uz, zamon.uz, aniq.uz (18-dekabr)\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 3995,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797826554,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5trKKf63bBQm8W-cA9HtZ-RMmibIAAC_g9rGymzTFEkro6dODFTCAEAAwIAA3MAAz0E",
+      "file_unique_id": "AQAD_g9rGymzTFF4",
+      "file_size": 1683,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5trKKf63bBQm8W-cA9HtZ-RMmibIAAC_g9rGymzTFEkro6dODFTCAEAAwIAA20AAz0E",
+      "file_unique_id": "AQAD_g9rGymzTFFy",
+      "file_size": 30032,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5trKKf63bBQm8W-cA9HtZ-RMmibIAAC_g9rGymzTFEkro6dODFTCAEAAwIAA3gAAz0E",
+      "file_unique_id": "AQAD_g9rGymzTFF9",
+      "file_size": 127189,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5trKKf63bBQm8W-cA9HtZ-RMmibIAAC_g9rGymzTFEkro6dODFTCAEAAwIAA3kAAz0E",
+      "file_unique_id": "AQAD_g9rGymzTFF-",
+      "file_size": 254711,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD5trKKf63bBQm8W-cA9HtZ-RMmibIAAC_g9rGymzTFEkro6dODFTCAEAAwIAA3cAAz0E",
+      "file_unique_id": "AQAD_g9rGymzTFF8",
+      "file_size": 643523,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🚆❄️ TALABALAR UCHUN POYEZD CHIPTALARI — 50% ARZON!\n\nUyga yoki sayohatga ketyapsizmi? Yaxshi xabar: chegirma kengaytirildi 👇\n\n📅 Muddat: 18-dekabr 2026 – 21-yanvar 2027\n🚄 Endi tezyurar poyezdlar ham: «Afrosiyob», «Jaloliddin Manguberdi», «Sharq», «Nasaf», «O'zbekiston»\n🎫 Qayerdan: vokzal kassalari yoki eticket.railway.uz\n🎓 Chegirma — talabalar uchun\n\n💡 Chipta olishdan oldin shartlarni rasmiy saytda yana bir bor tekshiring. Bu yangilikni talaba do'stlaringizga ham yuboring! 📲\n\nManba: gazeta.uz, zamon.uz, aniq.uz (18-dekabr)\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 46,
+      "type": "bold"
+     },
+     {
+      "offset": 130,
+      "length": 7,
+      "type": "bold"
+     },
+     {
+      "offset": 173,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 275,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 307,
+      "length": 18,
+      "type": "url"
+     },
+     {
+      "offset": 340,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 494,
+      "length": 9,
+      "type": "url"
+     },
+     {
+      "offset": 505,
+      "length": 8,
+      "type": "url"
+     },
+     {
+      "offset": 515,
+      "length": 7,
+      "type": "url"
+     },
+     {
+      "offset": 539,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 539,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 565,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 565,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 583,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 624,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 624,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 640,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 640,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 657,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 657,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-21T04:15:54.802942+00:00"
+}
