@@ -668,6 +668,8 @@ button:disabled{opacity:.55}
 .hide{display:none}
 @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
 .cf{position:fixed;top:-20px;width:10px;height:16px;z-index:9;animation:fall linear forwards}
+.pf{position:fixed;top:-120px;z-index:8;animation:fall linear forwards;filter:drop-shadow(0 8px 12px rgba(0,0,0,.35));pointer-events:none}
+.card .pi{display:block;margin:-60px auto 6px;max-width:58%;max-height:170px;filter:drop-shadow(0 12px 18px rgba(0,0,0,.3));animation:pop .7s cubic-bezier(.2,1.6,.4,1)}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
 </style></head><body>
 <div class="logo">REGISTON<small>ACADEMY FILIALI</small></div>
@@ -682,6 +684,9 @@ var qs = new URLSearchParams(location.search), Q = qs.get("q") || "", T = qs.get
 var P = [], seg = 0, rot = 0, c = document.getElementById("c"), x = c.getContext("2d");
 var sub = document.getElementById("sub"), go = document.getElementById("go"), res = document.getElementById("res");
 function isV(n) { return /vaucher/i.test(n); }
+function slug(n) { return /100 000/.test(n) ? "v100" : isV(n) ? "v50" : /Matematika/i.test(n) ? "matbook" : /Ingliz/i.test(n) ? "engbook" :
+  /Bloknot/i.test(n) ? "bloknot" : /UNO/i.test(n) ? "uno" : /Coffee/i.test(n) ? "coffee" : /Mafia/i.test(n) ? "mafia" : "gift"; }
+function src(n) { return "/img/" + slug(n) + ".png"; }
 function label(n) {
   var s = n.replace(" so'mlik", "").replace(" kitoblar to'plami", " kitoblari").replace(" va ", " + ");
   var w = s.split(" "); if (w.length < 2) return [s]; var h = Math.ceil(w.length / 2);
@@ -711,17 +716,24 @@ function api(act) {
   return fetch("/api/wheel", { method: "POST", headers: { "content-type": "application/json" },
     body: JSON.stringify({ initData: tw ? tw.initData : "", q: Q, test: T, act: act }) }).then(function (r) { return r.json(); });
 }
-function confetti() {
+function confetti(n) {
   var cols = ["#FACC15", "#FFFFFF", "#FF8A3D", "#22C55E", "#38BDF8"];
-  for (var i = 0; i < 80; i++) { var d = document.createElement("div"); d.className = "cf";
+  for (var i = 0; i < 70; i++) { var d = document.createElement("div"); d.className = "cf";
     d.style.left = Math.random() * 100 + "vw"; d.style.background = cols[i % cols.length];
     d.style.animationDuration = (2 + Math.random() * 2.5) + "s"; d.style.animationDelay = Math.random() * .6 + "s";
     document.body.appendChild(d); setTimeout(function (e) { e.remove(); }.bind(null, d), 5500); }
+  if (!n) return;
+  for (var i = 0; i < 22; i++) { var m = document.createElement("img"); m.className = "pf"; m.src = src(n);  // tushgan sovg'a "yomg'iri"
+    var w = 54 + Math.random() * 46; m.style.width = w + "px"; m.style.left = (Math.random() * 100 - 8) + "vw";
+    m.style.animationDuration = (2.4 + Math.random() * 2.6) + "s"; m.style.animationDelay = Math.random() * 1.4 + "s";
+    document.body.appendChild(m); setTimeout(function (e) { e.remove(); }.bind(null, m), 6500); }
 }
 function show(j) {
   go.classList.add("hide"); res.classList.remove("hide");
   if (j.test) res.innerHTML = "🧪 SINOV — tushgan sovg'a<b></b><p>Bu sinov: sovg'a yozilmaydi, kod berilmaydi.</p>";
   else res.innerHTML = "🎉 Tabriklaymiz! Sovg'angiz:<b></b><p>📚 + <strong>BEPUL DARS</strong> (TOP-3 uchun)<br>🔖 Kod: <code></code><br>📍 Sovg'ani markazdan oling — administratorga kodni ko'rsating.</p>";
+  var pi = document.createElement("img"); pi.className = "pi"; pi.src = src(j.prize); res.insertBefore(pi, res.firstChild);
+  res.style.marginTop = "70px";
   res.querySelector("b").textContent = j.prize; if (res.querySelector("code")) res.querySelector("code").textContent = j.code || "";
   var btn = document.createElement("button"); btn.textContent = T ? "🔄 YANA AYLANTIRISH" : "✅ YOPISH";
   btn.onclick = function () { if (T) { res.classList.add("hide"); go.classList.remove("hide"); go.disabled = false; } else if (tw) tw.close(); };
@@ -743,11 +755,11 @@ go.onclick = function () {
   api("spin").then(function (j) {
     if (!j.ok) { sub.textContent = j.msg || "Xatolik"; return; }
     if (j.state === "done") { sub.textContent = "Siz barabanni allaqachon aylantirgansiz 🙂"; show(j); return; }
-    spinTo(j.k, function () { sub.textContent = "🎉🎉🎉"; try { tw && tw.HapticFeedback.notificationOccurred("success"); } catch (e) {} confetti(); show(j); });
+    spinTo(j.k, function () { sub.textContent = "🎉🎉🎉"; try { tw && tw.HapticFeedback.notificationOccurred("success"); } catch (e) {} confetti(j.prize); show(j); });
   }).catch(function () { sub.textContent = "Internet bilan muammo. Qayta urinib ko'ring."; go.disabled = false; });
 };
 api("state").then(function (j) {
-  P = j.prizes || []; if (document.fonts) document.fonts.load("800 27px Inter").then(draw, draw); draw();
+  P = j.prizes || []; P.forEach(function (n) { new Image().src = src(n); }); if (document.fonts) document.fonts.load("800 27px Inter").then(draw, draw); draw();
   if (!j.ok) { sub.textContent = j.msg || "Xatolik"; return; }
   if (j.state === "done") { if (P[j.k] === j.prize) setRot(360 - j.k * seg); sub.textContent = "Siz barabanni aylantirgansiz 🙂"; show(j); return; }
   sub.textContent = T ? "🧪 Sinov rejimi (adminlar)" : "Siz TOP-3 dasiz! Bir marta aylantirish huquqi 🎁"; go.disabled = false;
@@ -808,6 +820,11 @@ export default {
     const url = new URL(req.url);
     if (url.pathname === "/wheel") return new Response(WHEEL_HTML, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
     if (url.pathname === "/api/wheel" && req.method === "POST") return wheelApi(req, env, ctx);
+    if (url.pathname.startsWith("/img/")) { // sovg'a rasmlari (KV wimg:<slug>), Mini App uchun
+      const k = url.pathname.slice(5).replace(/\.png$/, "").replace(/[^a-z0-9]/g, "");
+      const b = await env.KV.get(`wimg:${k}`, "arrayBuffer");
+      return b ? new Response(b, { headers: { "content-type": "image/png", "cache-control": "public, max-age=86400" } }) : new Response("404", { status: 404 });
+    }
     if (url.pathname === "/tg" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
       const u = await req.json(); DBG = [];
