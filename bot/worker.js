@@ -823,7 +823,7 @@ export default {
     if (url.pathname.startsWith("/img/")) { // sovg'a rasmlari (KV wimg:<slug>), Mini App uchun
       const k = url.pathname.slice(5).replace(/\.png$/, "").replace(/[^a-z0-9]/g, "");
       const b = await env.KV.get(`wimg:${k}`, "arrayBuffer");
-      return b ? new Response(b, { headers: { "content-type": "image/png", "cache-control": "public, max-age=86400" } }) : new Response("404", { status: 404 });
+      return b ? new Response(b, { headers: { "content-type": "image/png", "cache-control": "public, max-age=600" } }) : new Response("404", { status: 404 });
     }
     if (url.pathname === "/tg" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
