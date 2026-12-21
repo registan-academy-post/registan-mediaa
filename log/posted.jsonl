@@ -212,3 +212,4 @@
 {"date":"2026-12-21","slot":"12:00","kind":"qabul","fan":"matematika","design":"render3:bottom","layout":"bottom","topic":"MR_Mirzohid_Matematika_T/T/S_16:00 (3 o'quvchi, snapshot 12-01 — EduTizim uzilgan)","message_id":3996}
 {"date":"2026-12-21","slot":"13:30","kind":"ustoz","fan":"rus","design":"render3:behind","layout":"behind","topic":"Odinaxon Akromxo'jayeva, rus tili, 3 yil, juft 09:00/10:30/17:00 (3-dek EduTizim)","message_id":3997}
 {"date":"2026-12-21","slot":"15:00","kind":"maslahat","fan":"ingliz","design":"render3:sticker","layout":"sticker","topic":"much/many/a lot of: sanaladigan/sanalmaydigan, information, much darak gapda kam; savol How ___ snow → much","message_id":3998}
+{"date":"2026-12-21","slot":"17:00","kind":"izoh-savol","design":"render3:tiles","layout":"tiles","topic":"harflar ketma-ketligi Y F M A M I I ? (oy nomlari bosh harflari)","answer":"A — Avgust (Yanvar, Fevral, Mart, Aprel, May, Iyun, Iyul, Avgust)","message_id":3999}
