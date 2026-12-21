@@ -209,3 +209,4 @@
 {"date":"2026-12-20","slot":"19:30","kind":"test-natija","fan":"rus","quiz":"20261219","design":"results","layout":"results","topic":"Rus natija: 5 qatnashchi; TOP-3 Djalilova F. 37.5, ℳ. 32.5, Jasur R. 30; 3 sertifikat KV ga","message_id":3993}
 {"date":"2026-12-21","slot":"08:00","kind":"yangi-hafta","design":"render3:top","layout":"top","topic":"Yangi hafta: ta'tilning 1-haftasi, test jadvali Se/Pay/Sha, kuniga 10 so'z/5 misol, Yangi yilga 11 kun","message_id":3994}
 {"date":"2026-12-21","slot":"09:15","kind":"yangilik","design":"render3:badge","layout":"badge","topic":"Poyezd 50% talabalarga 18-dek–21-yan, endi Afrosiyob/Sharq/Nasaf ham (gazeta.uz, zamon.uz, aniq.uz 18-dek)","message_id":3995}
+{"date":"2026-12-21","slot":"12:00","kind":"qabul","fan":"matematika","design":"render3:bottom","layout":"bottom","topic":"MR_Mirzohid_Matematika_T/T/S_16:00 (3 o'quvchi, snapshot 12-01 — EduTizim uzilgan)","message_id":3996}
