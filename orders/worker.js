@@ -4,7 +4,10 @@
 // 3) Har kuni 20:00 (Toshkent) — ombor qoldig'i Excel fayl bo'lib, xabar matnida
 //    100 donadan kam qolgan kitoblar ro'yxati.
 //
-// MUHIM: 1-xabar GURUHGA, 2- va 3-hisobot esa faqat SHAXSIY chatlarga ketadi
+// 4) Qorovul (har 5 daqiqada) — Shirin omborida har bir tranzaksiya va bito ga ulangan
+//    yangi qurilma haqida shaxsiy xabar.
+//
+// MUHIM: 1-xabar GURUHGA, qolgani esa faqat SHAXSIY chatlarga ketadi
 // (obuna ro'yxati + adminlar). Hech kim topilmasa — guruhga tushadi.
 //
 // Maxfiy sozlamalar (Cloudflare secrets):
@@ -22,6 +25,9 @@ import {
 } from "./branches.js";
 import { qoldiqlar, kamMatni, qoldiqJadval, faylNomi, CHEGARA } from "./ombor.js";
 import { xlsx } from "./xlsx.js";
+import {
+  SHIRIN_OMBOR, savdoMatni, qurilmaMatni, qurilmaHolati, qurilmaOzgardi,
+} from "./qorovul.js";
 
 const API = "https://api.bito.uz/back-api";
 const TZ = 5 * 3600 * 1000; // Toshkent UTC+5
@@ -473,6 +479,53 @@ async function omborHisobot(env, { quruq = false, kimga = null } = {}) {
   return { nomlar: satrlar.length, kam, yuborildi: natija };
 }
 
+// ---------- 4) qorovul: omborda tranzaksiya va yangi qurilma ----------
+// Har 5 daqiqada ishlaydi. Birinchi ishga tushganda mavjudlari jimgina belgilanadi,
+// shuning uchun eski 2900 ta savdo birdan tushib ketmaydi.
+async function qorovul(env, { quruq = false } = {}) {
+  const token = await bitoLogin(env);
+  const qabul = await hisobotQabul(env);
+  const xabar = async (matn) => {
+    if (quruq) return;
+    for (const chat of qabul) await yuborGa(env, chat, matn);
+  };
+  const birinchi = (await env.KV.get("qorovul_seeded")) === null;
+
+  // --- omborda savdo (tranzaksiya) ---
+  const td = await bito(token, "admin/trade/get-paging", { page: 1, limit: 50 });
+  const savdolar = (td?.data || []).filter((t) => (t.warehouse?._id || "") === SHIRIN_OMBOR);
+  const yangiSavdo = [];
+  for (const t of savdolar) {
+    if (await env.KV.get(`sv:${t._id}`)) continue;
+    yangiSavdo.push(t);
+  }
+  // eskidan yangiga qarab yuboriladi
+  for (const t of [...yangiSavdo].reverse()) {
+    if (!birinchi) await xabar(savdoMatni(t));
+    if (!quruq) await env.KV.put(`sv:${t._id}`, "1", { expirationTtl: 60 * 60 * 24 * 90 });
+  }
+
+  // --- bito ga ulangan qurilmalar ---
+  const qd = await bito(token, "admin/settings/device/get-paging", { page: 1, limit: 100 });
+  const qurilmalar = qd?.data || [];
+  const yangiQurilma = [];
+  for (const d of qurilmalar) {
+    const hozir = qurilmaHolati(d);
+    const eski = await env.KV.get(`qr:${d._id}`, "json");
+    if (!qurilmaOzgardi(eski, hozir)) continue;
+    yangiQurilma.push({ nom: hozir.nom, sabab: eski ? "ozgardi" : "yangi" });
+    if (!birinchi) await xabar(qurilmaMatni(d, eski ? "ozgardi" : "yangi"));
+    if (!quruq) await env.KV.put(`qr:${d._id}`, JSON.stringify(hozir));
+  }
+
+  if (birinchi && !quruq) await env.KV.put("qorovul_seeded", new Date().toISOString());
+  return {
+    birinchi,
+    savdo: { omborda: savdolar.length, yangi: yangiSavdo.length },
+    qurilma: { jami: qurilmalar.length, ozgargan: yangiQurilma },
+  };
+}
+
 const sozlangan = (env) => Boolean(env.BITO_PHONE && env.BITO_PASSWORD && env.BOT_TOKEN && env.GROUP_ID && env.KV);
 
 export default {
@@ -480,7 +533,7 @@ export default {
     if (!sozlangan(env)) return;
     const ish = event.cron === CRON_OMBOR ? omborHisobot(env)
       : event.cron === CRON_KUNLIK ? kunlik(env, bugun())
-      : yangilar(env);
+      : yangilar(env).then(() => qorovul(env)); // har 5 daqiqada: zayavka + qorovul
     // Xatoni guruh emas, hisobot oluvchilar ko'rsin
     ctx.waitUntil(
       ish.catch(async (e) => {
@@ -496,6 +549,7 @@ export default {
   //  /check?key=…                      — yangi zayavkalarni tekshirib, guruhga yuboradi
   //  /daily?key=…[&date=…]             — kunlik yakunni guruhga yuboradi
   //  /ombor?key=…                      — kam qolgan kitoblar matnini ko'rsatadi (yubormaydi)
+  //  /qorovul?key=…[&quruq=1]          — ombordagi yangi savdo va qurilmalarni tekshiradi
   //  /omborxls?key=…                   — ombor qoldig'ini matn + Excel qilib guruhga yuboradi
   async fetch(req, env) {
     const u = new URL(req.url);
@@ -579,6 +633,7 @@ export default {
       if (u.pathname === "/check") return Response.json(await yangilar(env));
       if (u.pathname === "/daily") return Response.json(await kunlik(env, kun));
       if (u.pathname === "/ombor") return matnJavob((await omborHisobot(env, { quruq: true })).matn);
+      if (u.pathname === "/qorovul") return Response.json(await qorovul(env, { quruq: u.searchParams.get("quruq") === "1" }));
       if (u.pathname === "/omborxls") {
         // ?kimga=<chat_id> — faqat o'sha chatga yuboradi (guruhga tegmaydi)
         return Response.json(await omborHisobot(env, { kimga: u.searchParams.get("kimga") }));

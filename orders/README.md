@@ -53,11 +53,33 @@ Hammasi `?key=<TRIGGER_SECRET>` bilan.
 | `/check` | yangi zayavkalarni tekshirib guruhga yuboradi |
 | `/daily[&date=YYYY-MM-DD]` | kunlik yakunni hisobot oluvchilarga yuboradi |
 | `/ombor` | kam qolgan kitoblar matnini ko'rsatadi — **yubormaydi** |
+| `/qorovul[&quruq=1]` | ombordagi yangi savdo va qurilmalarni tekshiradi; `quruq=1` — yubormaydi |
 | `/omborxls[&kimga=<chat_id>]` | qoldiq matnini va Excel faylni yuboradi — `kimga` berilsa faqat o'sha chatga |
 | `/chats` | guruh chat_id sini topadi |
 
 Birinchi `/check` da mavjud zayavkalar "yuborilgan" deb belgilanadi va guruhga hech narsa ketmaydi —
 shu tufayli ulanganda eski 50 ta zayavka birdan tushib ketmaydi.
+
+## Qorovul — ombordagi tranzaksiya va qurilmalar
+
+Har 5 daqiqada (zayavka tekshiruvi bilan birga) `qorovul.js` ikki narsani ko'radi:
+
+1. **Asosiy ombor (Shirin)** dagi yangi savdo (`admin/trade/get-paging`) — hujjat raqami,
+   **kim kiritgani**, mijoz, summa, vaqt, holati.
+2. **bito ga ulangan qurilmalar** (`admin/settings/device/get-paging`) — yangi qurilma qo'shilsa
+   yoki holati/IMEI si o'zgarsa (masalan `blocked` → `approved`).
+
+Xabar faqat shaxsiy chatlarga ketadi (hisobot oluvchilar ro'yxati), guruhga emas.
+Birinchi ishga tushganda mavjud savdo va qurilmalar jimgina belgilanadi — eski 2900 ta savdo tushmaydi.
+KV: `sv:<tradeId>` (90 kun), `qr:<deviceId>`, `qorovul_seeded`.
+
+### Nimani ko'ra olmaydi
+
+bito API si **qaysi kompyuterdan kirilganini ko'rsatmaydi**: IP, brauzer yoki sessiya jurnali yo'q.
+`created_by` faqat qaysi *hisob* ekanini aytadi — birov egasining hisobiga kirsa, baribir egasining
+ismi chiqadi. Shuning uchun qorovul har bir tranzaksiyani xabar qiladi: egasi o'zi qilmaganini
+darhol payqaydi. `admin/settings/web-hook` (bito ning o'z xabarnomasi) uchun **"boss" roli** kerak —
+hozirgi hisobda ruxsat yo'q (403).
 
 ## Botdagi buyruqlar (shaxsiy chat)
 
