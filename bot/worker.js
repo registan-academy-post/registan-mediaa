@@ -505,13 +505,12 @@ async function onChatMember(env, u) {
 // ---------- SERTIFIKAT + BARABAN (2-dekabr) ----------
 // KV: top:<qid> = [uid,...] (results.py yozadi), cert:<qid>:<uid> = JPG, prize:<qid>:<uid> = {prize,code,at,name},
 //     wheel:<k> = GIF (bot/wheel/prize_<k>.gif), wheelfid:<k> = Telegram file_id, prizes = [{name,w}] (ixtiyoriy)
-// 21-dekabr (egasi): 11 segment, 50 000 vaucher 4 ta; har segment teng ehtimol (w=1)
+// 21-dekabr (egasi): 10 segment — 50 000 vaucher 2 ta, 100 000 vaucher 1 ta; har segment teng ehtimol (w=1)
 const V50 = "50 000 so'mlik vaucher";
 const PRIZES = [ // tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lishi shart (segmentlar)
   { name: V50, w: 1 }, { name: "Matematika kitoblar to'plami", w: 1 }, { name: "Bloknot + ruchka", w: 1 },
-  { name: V50, w: 1 }, { name: "Ingliz tili kitoblar to'plami", w: 1 }, { name: "UNO kartasi", w: 1 },
-  { name: V50, w: 1 }, { name: "Coffee va shirinlik", w: 1 }, { name: "Mafia kartasi", w: 1 },
-  { name: V50, w: 1 }, { name: "Maxsus sovg'a", w: 1 } ];
+  { name: "100 000 so'mlik vaucher", w: 1 }, { name: "Ingliz tili kitoblar to'plami", w: 1 }, { name: "UNO kartasi", w: 1 },
+  { name: V50, w: 1 }, { name: "Coffee va shirinlik", w: 1 }, { name: "Mafia kartasi", w: 1 }, { name: "Maxsus sovg'a", w: 1 } ];
 async function pickPrize(env) {
   const list = (await getJ(env, "prizes")) || PRIZES;
   let x = Math.random() * list.reduce((a, p) => a + p.w, 0), k = 0;

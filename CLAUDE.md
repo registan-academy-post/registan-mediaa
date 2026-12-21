@@ -51,7 +51,7 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
   Narx AYTILMAYDI (egasi): menejerga yo'naltiriladi.
 - 2-dekabr: Manzil so'ralsa lokatsiya (sendVenue 41.2892999, 69.1696822; mo'ljal Uchtepa prokuraturasi, 238-maktab).
   «🎓 Sertifikat olish»: TOP-3 ga sertifikat (results.py -> KV cert:) + bir marta 🎡 baraban (bot/wheel, KV prizes og'irliklari).
-  Sovg'alar (egasi, 21-dekabr): 11 segmentli baraban — 50 000 vaucher 4 ta segment, Matematika kitoblar to'plami, Ingliz tili kitoblar
+  Sovg'alar (egasi, 21-dekabr): 10 segmentli baraban — 50 000 vaucher 2 ta, 100 000 vaucher 1 ta, Matematika kitoblar to'plami, Ingliz tili kitoblar
   to'plami, Bloknot + ruchka, UNO kartasi, Coffee va shirinlik, Mafia kartasi, Maxsus sovg'a; har segment teng ehtimol (KV prizes, w=1).
   Adminlar /baraban bilan sinab aylantiradi (yozilmaydi). TOP-3 ga baraban sovg'asidan TASHQARI kafolatlangan BEPUL DARS (egasi, 2-dekabr). Sovg'a markazdan kod bilan olinadi, adminlarga xabar boradi. Testlar endi QIYINROQ.
 - FILIAL NOMI: «Uchtepa Academy» (egasi, 2-dekabr). «Uchtepa filiali» deb YOZILMAYDI (sertifikat, bot, postlar).

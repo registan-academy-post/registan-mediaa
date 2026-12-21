@@ -1,19 +1,19 @@
 """Baraban animatsiyalari: har bir SEGMENT uchun bitta GIF (oxirida strelka o'sha segmentda to'xtaydi).
 python3 bot/wheel/make_wheel.py  ->  bot/wheel/prize_<i>.gif, preview.png
-21-dekabr (egasi): 8 xil sovg'a, 50 000 vaucher barabanda 4 ta segment. Har segment teng ehtimol
+21-dekabr (egasi): 10 segment — 50 000 vaucher 2 ta, 100 000 vaucher 1 ta. Har segment teng ehtimol
 (worker.js PRIZES / KV `prizes` dagi w=1) — tartib shu P bilan BIR XIL bo'lishi shart."""
 import math, pathlib
 from PIL import Image, ImageDraw, ImageFont
-V = "50 000\nvaucher"
-P = [V, "Matematika\nkitoblari", "Bloknot +\nruchka", V, "Ingliz tili\nkitoblari", "UNO\nkartasi",
-     V, "Coffee +\nshirinlik", "Mafia\nkartasi", V, "Maxsus\nsovg'a"]
+V = "50 000\nvaucher"; V2 = "100 000\nvaucher"
+P = [V, "Matematika\nkitoblari", "Bloknot +\nruchka", V2, "Ingliz tili\nkitoblari", "UNO\nkartasi",
+     V, "Coffee +\nshirinlik", "Mafia\nkartasi", "Maxsus\nsovg'a"]
 OUT = pathlib.Path(__file__).parent
 F = '/usr/share/fonts/opentype/inter/'
 S = 720; C = S // 2; R = 320; n = len(P); seg = 360 / n
 fnt = ImageFont.truetype(F + 'Inter-ExtraBold.otf', 23); big = ImageFont.truetype(F + 'Inter-Black.otf', 40)
 O, D, Y = (234, 90, 12), (194, 65, 12), (250, 204, 21)
-def fill(i): return Y if P[i] == V else (O if i % 2 == 0 else (255, 255, 255))
-def ink(i): return (120, 40, 0) if P[i] == V else ((255, 255, 255) if i % 2 == 0 else D)
+def fill(i): return Y if P[i] in (V, V2) else (O if i % 2 == 0 else (255, 255, 255))
+def ink(i): return (120, 40, 0) if P[i] in (V, V2) else ((255, 255, 255) if i % 2 == 0 else D)
 def wheel(angle):
     im = Image.new('RGB', (S, S), (255, 241, 230)); d = ImageDraw.Draw(im)
     d.ellipse([C-R-16, C-R-16, C+R+16, C+R+16], fill=D)
