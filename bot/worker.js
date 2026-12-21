@@ -714,7 +714,7 @@ button:disabled{opacity:.55}
 <script>
 var tw = window.Telegram && Telegram.WebApp; if (tw) { tw.ready(); tw.expand(); try { tw.setHeaderColor("#EA5A0C"); tw.setBackgroundColor("#EA5A0C"); } catch (e) {} }
 var qs = new URLSearchParams(location.search), Q = qs.get("q") || "", T = qs.get("test") === "1";
-var P = [], seg = 0, rot = 0, c = document.getElementById("c"), x = c.getContext("2d");
+var IM = {}, P = [], seg = 0, rot = 0, c = document.getElementById("c"), x = c.getContext("2d");
 var sub = document.getElementById("sub"), go = document.getElementById("go"), res = document.getElementById("res");
 function isV(n) { return /vaucher/i.test(n); }
 function slug(n) { return /pul$/.test(n) ? "cash" : /Premium/i.test(n) ? "premium" : /Koptok/i.test(n) ? "ball" : /100 000/.test(n) ? "v100" : isV(n) ? "v50" : /Matematika/i.test(n) ? "matbook" : /Ingliz/i.test(n) ? "engbook" :
@@ -736,11 +736,17 @@ function draw() {
   }
   for (var i = 0; i < P.length; i++) {
     var a = (i * seg - 90) * Math.PI / 180, L = label(P[i]);
-    x.save(); x.translate(C + Math.cos(a) * R * 0.62, C + Math.sin(a) * R * 0.62);
+    var im = IM[slug(P[i])];
+    if (im && im.complete && im.naturalWidth) {  // sovg'a rasmi bo'lak chetida
+      var s0 = 86, sc = Math.min(s0 / im.naturalWidth, s0 / im.naturalHeight), w0 = im.naturalWidth * sc, h0 = im.naturalHeight * sc;
+      x.save(); x.translate(C + Math.cos(a) * R * 0.80, C + Math.sin(a) * R * 0.80); x.rotate(a + Math.PI / 2);
+      x.shadowColor = "rgba(0,0,0,.35)"; x.shadowBlur = 10; x.shadowOffsetY = 4; x.drawImage(im, -w0 / 2, -h0 / 2, w0, h0); x.restore();
+    }
+    x.save(); x.translate(C + Math.cos(a) * R * 0.47, C + Math.sin(a) * R * 0.47);
     x.rotate(a + (Math.cos(a) < -0.01 ? Math.PI : 0));
     x.fillStyle = isV(P[i]) ? "#7A2E00" : (i % 2 ? "#C2410C" : "#FFFFFF");
-    x.font = "800 " + (P.length > 10 ? 25 : 27) + "px Inter, system-ui, sans-serif"; x.textAlign = "center"; x.textBaseline = "middle";
-    for (var j = 0; j < L.length; j++) x.fillText(L[j], 0, (j - (L.length - 1) / 2) * 30);
+    x.font = "800 " + (P.length > 10 ? 20 : 22) + "px Inter, system-ui, sans-serif"; x.textAlign = "center"; x.textBaseline = "middle";
+    for (var j = 0; j < L.length; j++) x.fillText(L[j], 0, (j - (L.length - 1) / 2) * 24);
     x.restore();
   }
 }
@@ -819,7 +825,7 @@ go.onclick = function () {
   }).catch(function () { sub.textContent = "Internet bilan muammo. Qayta urinib ko'ring."; go.disabled = false; });
 };
 api("state").then(function (j) {
-  P = j.prizes || []; P.forEach(function (n) { new Image().src = src(n); }); if (document.fonts) document.fonts.load("800 27px Inter").then(draw, draw); draw();
+  P = j.prizes || []; P.forEach(function (n) { var k = slug(n); if (IM[k]) return; var m = new Image(); m.onload = draw; m.src = src(n); IM[k] = m; }); if (document.fonts) document.fonts.load("800 27px Inter").then(draw, draw); draw();
   if (!j.ok) { sub.textContent = j.msg || "Xatolik"; return; }
   if (j.state === "pick") { if (P[j.k] === j.prize) setRot(360 - j.k * seg); sub.textContent = "Qutini tanlang 👇"; boxes(j); return; }
   if (j.state === "done") { if (P[j.k] === j.prize) setRot(360 - j.k * seg); sub.textContent = "Siz barabanni aylantirgansiz 🙂"; show(j); return; }
