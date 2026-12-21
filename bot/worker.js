@@ -505,9 +505,37 @@ async function onChatMember(env, u) {
 // ---------- SERTIFIKAT + BARABAN (2-dekabr) ----------
 // KV: top:<qid> = [uid,...] (results.py yozadi), cert:<qid>:<uid> = JPG, prize:<qid>:<uid> = {prize,code,at,name},
 //     wheel:<k> = GIF (bot/wheel/prize_<k>.gif), wheelfid:<k> = Telegram file_id, prizes = [{name,w}] (ixtiyoriy)
-const PRIZES = [ // tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lishi shart
-  { name: "Bloknot", w: 35 }, { name: "Kitoblar to'plami", w: 25 }, { name: "50 000 so'mlik vaucher", w: 20 },
-  { name: "Smart watch", w: 3 }, { name: "100 000 so'mlik vaucher", w: 10 }, { name: "Maxsus sovg'a", w: 7 } ];
+// 21-dekabr (egasi): 11 segment, 50 000 vaucher 4 ta; har segment teng ehtimol (w=1)
+const V50 = "50 000 so'mlik vaucher";
+const PRIZES = [ // tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lishi shart (segmentlar)
+  { name: V50, w: 1 }, { name: "Matematika kitoblar to'plami", w: 1 }, { name: "Bloknot + ruchka", w: 1 },
+  { name: V50, w: 1 }, { name: "Ingliz tili kitoblar to'plami", w: 1 }, { name: "UNO kartasi", w: 1 },
+  { name: V50, w: 1 }, { name: "Coffee va shirinlik", w: 1 }, { name: "Mafia kartasi", w: 1 },
+  { name: V50, w: 1 }, { name: "Maxsus sovg'a", w: 1 } ];
+async function pickPrize(env) {
+  const list = (await getJ(env, "prizes")) || PRIZES;
+  let x = Math.random() * list.reduce((a, p) => a + p.w, 0), k = 0;
+  while (k < list.length - 1 && (x -= list[k].w) >= 0) k++;
+  return { list, k };
+}
+async function sendWheel(env, chat, k) {
+  const fid = await env.KV.get(`wheelfid:${k}`);
+  if (fid) return tg(env, "sendAnimation", { chat_id: chat, animation: fid });
+  const gif = await env.KV.get(`wheel:${k}`, "arrayBuffer");
+  if (gif) { const r = await sendFile(env, "sendAnimation", "animation", chat, gif, "baraban.gif", "image/gif");
+    const f = r.result?.animation?.file_id || r.result?.document?.file_id; if (f) await env.KV.put(`wheelfid:${k}`, f); }
+}
+// Admin sinovi (/baraban): istalgancha aylantiradi, hech narsa yozilmaydi, kod berilmaydi, adminlarga xabar ketmaydi
+const testKb = { reply_markup: { inline_keyboard: [[{ text: "🎡 Sinov: aylantirish", callback_data: "tspin" }]] } };
+async function testSpin(env, cb) {
+  const chat = cb.message.chat.id;
+  if (!isAdmin(env, cb.from.id)) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Faqat adminlar uchun.", show_alert: true });
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "🎡 Aylanmoqda..." });
+  const { list, k } = await pickPrize(env);
+  await sendWheel(env, chat, k);
+  await new Promise(r => setTimeout(r, 3500));
+  return send(env, chat, `🧪 <b>SINOV</b> — tushgan sovg'a: <b>${esc(list[k].name)}</b> (segment ${k + 1}/${list.length})\n\nBu sinov: sovg'a yozilmaydi, kod berilmaydi.`, testKb);
+}
 async function topOf(env, quiz) {
   const t = await getJ(env, `top:${quiz.id}`); if (t) return t.map(String);
   const minScore = Number(env.MIN_SCORE ?? 5);
@@ -554,19 +582,11 @@ async function spin(env, cb, id) {
   if (got) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Siz barabanni aylantirgansiz 🙂" }); return menu(env, chat, prizeText(got, quiz)); }
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "🎡 Aylanmoqda..." });
   await tg(env, "editMessageReplyMarkup", { chat_id: chat, message_id: cb.message.message_id, reply_markup: { inline_keyboard: [] } });
-  const list = (await getJ(env, "prizes")) || PRIZES;
-  let x = Math.random() * list.reduce((a, p) => a + p.w, 0), k = 0;
-  while (k < list.length - 1 && (x -= list[k].w) >= 0) k++;
+  const { list, k } = await pickPrize(env);
   const u = await getJ(env, `user:${uid}`);
   const p = { prize: list[k].name, k, code: `R${id.slice(4)}-${uid.slice(-4)}`, at: new Date().toISOString(), name: u?.name || cb.from.first_name };
   await putJ(env, `prize:${id}:${uid}`, p, { expirationTtl: 60 * 86400 });
-  const fid = await env.KV.get(`wheelfid:${k}`);
-  if (fid) await tg(env, "sendAnimation", { chat_id: chat, animation: fid });
-  else {
-    const gif = await env.KV.get(`wheel:${k}`, "arrayBuffer");
-    if (gif) { const r = await sendFile(env, "sendAnimation", "animation", chat, gif, "baraban.gif", "image/gif");
-      const f = r.result?.animation?.file_id || r.result?.document?.file_id; if (f) await env.KV.put(`wheelfid:${k}`, f); }
-  }
+  await sendWheel(env, chat, k);
   await new Promise(r => setTimeout(r, 3500));
   await menu(env, chat, "🎉🎉🎉\n\n" + prizeText(p, quiz));
   const un = cb.from.username ? ` @${cb.from.username}` : "";
@@ -604,6 +624,8 @@ async function onMessage(env, m) {
     const u = await getJ(env, `user:${uid}`); u.state = "await_name"; await putJ(env, `user:${uid}`, u);
     return send(env, chat, "Natijalarda ko‘rinadigan ism-familiyangizni yozing (masalan: <i>Aziza Karimova</i>).");
   }
+  if (text === "/baraban" && isAdmin(env, uid))
+    return send(env, chat, "🧪 <b>Baraban sinovi</b> (faqat adminlar)\n\nIstalgancha aylantiring — sovg'a yozilmaydi, kod berilmaydi.", testKb);
   if (text === "/havola" && isAdmin(env, uid)) {
     const me = await tg(env, "getMe", {});
     const qs = (await Promise.all((await allQuizzes(env)).map(id => getJ(env, `quiz:${id}`)))).filter(q => q && q.opens);
@@ -635,6 +657,7 @@ export default {
           if (data.startsWith("go:")) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id }); await begin(env, cb, data.slice(3)); }
           else if (data.startsWith("cert:")) { await tg(env, "answerCallbackQuery", { callback_query_id: cb.id }); await certFlow(env, cb.from, cb.message.chat.id); }
           else if (data.startsWith("spin:")) await spin(env, cb, data.slice(5));
+          else if (data === "tspin") await testSpin(env, cb);
           else if (data.startsWith("k:") || data.startsWith("i:") || data.startsWith("lt:") || data === "enr") {
             await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
             const ch = cb.message.chat.id, mid = cb.message.message_id;

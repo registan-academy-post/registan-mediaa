@@ -51,8 +51,9 @@ Egasi "post" yoki "kanal yuritish" deganda shu loyihani nazarda tutadi: @Regista
   Narx AYTILMAYDI (egasi): menejerga yo'naltiriladi.
 - 2-dekabr: Manzil so'ralsa lokatsiya (sendVenue 41.2892999, 69.1696822; mo'ljal Uchtepa prokuraturasi, 238-maktab).
   «🎓 Sertifikat olish»: TOP-3 ga sertifikat (results.py -> KV cert:) + bir marta 🎡 baraban (bot/wheel, KV prizes og'irliklari).
-  Sovg'alar: Bloknot 35, Kitoblar to'plami 25, 50 000 vaucher 20, 100 000 vaucher 10, Maxsus sovg'a 7, Smart watch 3 (% ehtimol;
-  egasi o'zgartirishi mumkin). TOP-3 ga baraban sovg'asidan TASHQARI kafolatlangan BEPUL DARS (egasi, 2-dekabr). Sovg'a markazdan kod bilan olinadi, adminlarga xabar boradi. Testlar endi QIYINROQ.
+  Sovg'alar (egasi, 21-dekabr): 11 segmentli baraban — 50 000 vaucher 4 ta segment, Matematika kitoblar to'plami, Ingliz tili kitoblar
+  to'plami, Bloknot + ruchka, UNO kartasi, Coffee va shirinlik, Mafia kartasi, Maxsus sovg'a; har segment teng ehtimol (KV prizes, w=1).
+  Adminlar /baraban bilan sinab aylantiradi (yozilmaydi). TOP-3 ga baraban sovg'asidan TASHQARI kafolatlangan BEPUL DARS (egasi, 2-dekabr). Sovg'a markazdan kod bilan olinadi, adminlarga xabar boradi. Testlar endi QIYINROQ.
 - FILIAL NOMI: «Uchtepa Academy» (egasi, 2-dekabr). «Uchtepa filiali» deb YOZILMAYDI (sertifikat, bot, postlar).
   LOGOTIP (egasi, 4-dekabr): post va sertifikat logolarida «REGISTON / ACADEMY FILIALI» — filial «Registan Academy filiali» nomi bilan tanilishi kerak.
 - DO'ST TAKLIF (egasi, 4-dekabr): taklif qilgan do'sti markazda o'qishni boshlasa — 100 000 so'm bonus (bot/ref_contest.json -> KV ref:contest).

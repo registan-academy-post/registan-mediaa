@@ -21,6 +21,8 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
 ## Sertifikat va sovg'a barabani (2-dekabr)
 - Menyu «🎓 Sertifikat olish» (yoki /sertifikat): oxirgi yopilgan testda TOP-3 bo'lsa — sertifikat (KV `cert:<qid>:<uid>`, kit/design3/results.py yasaydi)
   va bir martalik «🎡 Barabanni aylantirish». Qolganlarga o'rni va bali.
+- Baraban (21-dekabr, egasi): 11 segment — 50 000 vaucher ×4, Matematika kitoblar to'plami, Ingliz tili kitoblar to'plami,
+  Bloknot + ruchka, UNO kartasi, Coffee va shirinlik, Mafia kartasi, Maxsus sovg'a; har segment teng (w=1). Admin sinovi: /baraban (hech narsa yozilmaydi).
 - Baraban: og'irliklar KV `prizes` = [{name,w}] (tartib bot/wheel/make_wheel.py dagi P bilan bir xil bo'lsin), yo'q bo'lsa worker.js PRIZES.
   Animatsiyalar: KV `wheel:<k>` (bot/wheel/prize_<k>.gif), birinchi yuborilgandan keyin `wheelfid:<k>`.
   Natija `prize:<qid>:<uid>` {prize, code}, adminlarga «🎡 Baraban» xabari. Sovg'a markazdan kod bilan olinadi.
