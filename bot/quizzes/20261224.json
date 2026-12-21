@@ -1,0 +1,176 @@
+{
+ "id": "20261224",
+ "title": "Matematika: qiyin bosqich",
+ "opens": "2026-12-24 19:30",
+ "closes": "2026-12-25 19:30",
+ "limit_min": 15,
+ "point": 2.5,
+ "topics": "Geometrik progressiya, logarifm, Viyet teoremasi, ketma-ket foiz, ish masalasi, ehtimollik (kubik), uchburchak burchaklari nisbati, Pifagor teoremasi, eritma konsentratsiyasi, daraja xossalari, kombinatorika, tenglamalar sistemasi, o'rta qiymat, doira yuzi, modulli tengsizlik",
+ "questions": [
+  {
+   "q": "Geometrik progressiyada b₁ = 3, q = 2. b₆ = ?",
+   "o": [
+    "192",
+    "48",
+    "96",
+    "64"
+   ],
+   "c": 2,
+   "e": "b₆ = b₁·q⁵ = 3·32 = 96."
+  },
+  {
+   "q": "log₃81 + log₂8 = ?",
+   "o": [
+    "11",
+    "12",
+    "7",
+    "5"
+   ],
+   "c": 2,
+   "e": "log₃81 = 4 (3⁴ = 81), log₂8 = 3. Jami 7."
+  },
+  {
+   "q": "2x² − 8x + 6 = 0 tenglama ildizlari yig'indisi?",
+   "o": [
+    "8",
+    "4",
+    "−4",
+    "3"
+   ],
+   "c": 1,
+   "e": "Viyet teoremasi: x₁ + x₂ = −b/a = 8/2 = 4."
+  },
+  {
+   "q": "Narx avval 25% oshdi, keyin 20% kamaydi. Oxirgi narx dastlabkisiga nisbatan qanday?",
+   "o": [
+    "5% qimmat",
+    "5% arzon",
+    "O'zgarmadi",
+    "10% qimmat"
+   ],
+   "c": 2,
+   "e": "1,25 · 0,8 = 1,00 — narx o'zgarmadi."
+  },
+  {
+   "q": "Ali ishni 6 kunda, Vali 12 kunda bajaradi. Birgalikda necha kunda bajarishadi?",
+   "o": [
+    "6",
+    "3",
+    "9",
+    "4"
+   ],
+   "c": 3,
+   "e": "1/6 + 1/12 = 3/12 = 1/4 → 4 kun."
+  },
+  {
+   "q": "Ikkita o'yin kubigi tashlandi. Yig'indi 7 bo'lish ehtimoli?",
+   "o": [
+    "1/9",
+    "1/6",
+    "1/12",
+    "7/36"
+   ],
+   "c": 1,
+   "e": "Qulay holatlar: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6 ta. 6/36 = 1/6."
+  },
+  {
+   "q": "Uchburchak burchaklari 2 : 3 : 4 nisbatda. Eng katta burchak?",
+   "o": [
+    "100°",
+    "60°",
+    "80°",
+    "90°"
+   ],
+   "c": 2,
+   "e": "2x + 3x + 4x = 180°, x = 20°, eng kattasi 4·20° = 80°."
+  },
+  {
+   "q": "To'g'ri burchakli uchburchak katetlari 9 va 12. Gipotenuza?",
+   "o": [
+    "13",
+    "15",
+    "21",
+    "17"
+   ],
+   "c": 1,
+   "e": "√(81 + 144) = √225 = 15."
+  },
+  {
+   "q": "200 g 15% li tuz eritmasiga 100 g suv qo'shildi. Yangi konsentratsiya?",
+   "o": [
+    "12%",
+    "7,5%",
+    "5%",
+    "10%"
+   ],
+   "c": 3,
+   "e": "Tuz: 200·0,15 = 30 g. Yangi massa 300 g. 30/300 = 10%."
+  },
+  {
+   "q": "(2³)² · 2⁻⁴ = ?",
+   "o": [
+    "4",
+    "2",
+    "16",
+    "8"
+   ],
+   "c": 0,
+   "e": "2⁶ · 2⁻⁴ = 2² = 4."
+  },
+  {
+   "q": "6 kishidan 2 kishilik guruh necha xil usulda tanlanadi?",
+   "o": [
+    "15",
+    "36",
+    "12",
+    "30"
+   ],
+   "c": 0,
+   "e": "C(6,2) = 6·5/2 = 15."
+  },
+  {
+   "q": "x + y = 10, x − y = 4 bo'lsa, x·y = ?",
+   "o": [
+    "24",
+    "16",
+    "21",
+    "40"
+   ],
+   "c": 2,
+   "e": "x = 7, y = 3, x·y = 21."
+  },
+  {
+   "q": "5 ta sonning o'rta qiymati 12. Bitta son olib tashlangach, qolgan 4 tasining o'rtachasi 10. Olib tashlangan son?",
+   "o": [
+    "12",
+    "20",
+    "22",
+    "2"
+   ],
+   "c": 1,
+   "e": "Yig'indi 60, qolgani 40. Olib tashlangan: 60 − 40 = 20."
+  },
+  {
+   "q": "Doira uzunligi 10π. Uning yuzi?",
+   "o": [
+    "25π",
+    "10π",
+    "100π",
+    "50π"
+   ],
+   "c": 0,
+   "e": "2πr = 10π → r = 5. S = πr² = 25π."
+  },
+  {
+   "q": "|2x − 3| < 5 tengsizlikning butun yechimlari nechta?",
+   "o": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "c": 0,
+   "e": "−5 < 2x − 3 < 5 → −1 < x < 4. Butun yechimlar: 0, 1, 2, 3 — 4 ta."
+  }
+ ]
+}

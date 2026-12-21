@@ -1,0 +1,176 @@
+{
+ "id": "20261222",
+ "title": "Ingliz tili: B1–B2 grammatika",
+ "opens": "2026-12-22 19:30",
+ "closes": "2026-12-23 19:30",
+ "limit_min": 15,
+ "point": 2.5,
+ "topics": "Third Conditional, be used to + -ing, ko'chirma so'roq gap, causative have, stop + -ing/to, must have + V3, vergulli who-gap, inversiya (Hardly had…), unless, despite/although, phrasal verb (turn down), question tag, wish + Past Perfect, as if, orttirma daraja + the",
+ "questions": [
+  {
+   "q": "If you ___ me, I would have helped you.",
+   "o": [
+    "had told",
+    "have told",
+    "told",
+    "would tell"
+   ],
+   "c": 0,
+   "e": "Third Conditional (o'tmishdagi xayoliy holat): If + Past Perfect, would have + V3 → If you had told me."
+  },
+  {
+   "q": "I'm not used to ___ up so early.",
+   "o": [
+    "got",
+    "get",
+    "have got",
+    "getting"
+   ],
+   "c": 3,
+   "e": "«be used to» = ko'nikkan bo'lmoq; to — predlog, keyin -ing: used to getting up."
+  },
+  {
+   "q": "She asked me where I ___.",
+   "o": [
+    "lived",
+    "do I live",
+    "live",
+    "did I live"
+   ],
+   "c": 0,
+   "e": "Ko'chirma so'roq gapda so'z tartibi darak gapdagidek va zamon orqaga suriladi: where I lived."
+  },
+  {
+   "q": "I had my hair ___ yesterday.",
+   "o": [
+    "cutting",
+    "cut",
+    "cuts",
+    "to cut"
+   ],
+   "c": 1,
+   "e": "Causative: have + narsa + V3 — birov men uchun qildi: had my hair cut (cut — V3)."
+  },
+  {
+   "q": "He stopped ___ because he was tired.",
+   "o": [
+    "working",
+    "work",
+    "to work",
+    "worked"
+   ],
+   "c": 0,
+   "e": "stop + -ing = ishni to'xtatmoq: stopped working. «stopped to work» = ishlash uchun to'xtadi."
+  },
+  {
+   "q": "The lights are off. They ___ gone to bed.",
+   "o": [
+    "should",
+    "must",
+    "can't have",
+    "must have"
+   ],
+   "c": 3,
+   "e": "O'tmish haqida ishonchli taxmin — must have + V3: They must have gone to bed."
+  },
+  {
+   "q": "My brother, ___ lives in London, is a doctor.",
+   "o": [
+    "whose",
+    "that",
+    "which",
+    "who"
+   ],
+   "c": 3,
+   "e": "Qo'shimcha (vergulli) aniqlovchi ergash gapda odam uchun — who; «that» vergul bilan ishlatilmaydi."
+  },
+  {
+   "q": "Hardly ___ home when it started to rain.",
+   "o": [
+    "had I got",
+    "did I got",
+    "I got",
+    "I had got"
+   ],
+   "c": 0,
+   "e": "Inversiya: Hardly + had + ega + V3 … when: Hardly had I got home when…"
+  },
+  {
+   "q": "You won't pass the exam ___ you study harder.",
+   "o": [
+    "if",
+    "unless",
+    "when",
+    "as long as"
+   ],
+   "c": 1,
+   "e": "unless = if … not: Ko'proq o'qimasang, imtihondan o'tolmaysan."
+  },
+  {
+   "q": "___ the rain, we went for a walk.",
+   "o": [
+    "Despite",
+    "Although",
+    "However",
+    "Even"
+   ],
+   "c": 0,
+   "e": "Despite + ot/-ing: Despite the rain. «Although» dan keyin to'liq gap keladi: Although it rained."
+  },
+  {
+   "q": "I can't hear you. Please turn ___ the music.",
+   "o": [
+    "up",
+    "over",
+    "out",
+    "down"
+   ],
+   "c": 3,
+   "e": "turn down = ovozni pasaytirmoq. turn up = balandlatmoq."
+  },
+  {
+   "q": "You're coming to the party, ___?",
+   "o": [
+    "aren't you",
+    "don't you",
+    "won't you",
+    "are you"
+   ],
+   "c": 0,
+   "e": "Darak gap tasdiq bo'lsa, so'roq qo'shimchasi inkor: You're coming…, aren't you?"
+  },
+  {
+   "q": "I wish I ___ harder last year.",
+   "o": [
+    "had studied",
+    "study",
+    "would study",
+    "studied"
+   ],
+   "c": 0,
+   "e": "O'tmishga afsus — wish + Past Perfect: I wish I had studied."
+  },
+  {
+   "q": "He talks as if he ___ everything.",
+   "o": [
+    "will know",
+    "knew",
+    "has known",
+    "knows"
+   ],
+   "c": 1,
+   "e": "as if + Past Simple — haqiqatga to'g'ri kelmaydigan holat: as if he knew everything."
+  },
+  {
+   "q": "This is ___ most interesting book I have ever read.",
+   "o": [
+    "the",
+    "a",
+    "an",
+    "—"
+   ],
+   "c": 0,
+   "e": "Orttirma daraja oldidan — the: the most interesting."
+  }
+ ]
+}
