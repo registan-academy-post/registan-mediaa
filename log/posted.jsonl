@@ -211,3 +211,4 @@
 {"date":"2026-12-21","slot":"09:15","kind":"yangilik","design":"render3:badge","layout":"badge","topic":"Poyezd 50% talabalarga 18-dek–21-yan, endi Afrosiyob/Sharq/Nasaf ham (gazeta.uz, zamon.uz, aniq.uz 18-dek)","message_id":3995}
 {"date":"2026-12-21","slot":"12:00","kind":"qabul","fan":"matematika","design":"render3:bottom","layout":"bottom","topic":"MR_Mirzohid_Matematika_T/T/S_16:00 (3 o'quvchi, snapshot 12-01 — EduTizim uzilgan)","message_id":3996}
 {"date":"2026-12-21","slot":"13:30","kind":"ustoz","fan":"rus","design":"render3:behind","layout":"behind","topic":"Odinaxon Akromxo'jayeva, rus tili, 3 yil, juft 09:00/10:30/17:00 (3-dek EduTizim)","message_id":3997}
+{"date":"2026-12-21","slot":"15:00","kind":"maslahat","fan":"ingliz","design":"render3:sticker","layout":"sticker","topic":"much/many/a lot of: sanaladigan/sanalmaydigan, information, much darak gapda kam; savol How ___ snow → much","message_id":3998}
