@@ -977,6 +977,16 @@ export default {
       if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
       return new Response(JSON.stringify(await getJ(env, "dbg"), null, 1), { headers: { "content-type": "application/json; charset=utf-8" } });
     }
+    if (url.pathname === "/notify" && req.method === "POST") { // jarima/davomat xabarlari (sessiyadan): KV ping:key bir martalik
+      const b = await req.json().catch(() => ({})), pk = await env.KV.get("ping:key");
+      if (!pk || b.key !== pk) return new Response("forbidden", { status: 403 });
+      await env.KV.delete("ping:key");
+      const to = b.to === "staff" ? await env.KV.get("staff:chat") : admins(env)[0];
+      const out = [];
+      for (const t of (b.texts || [b.text]).filter(Boolean)) { const r = await tg(env, "sendMessage", { chat_id: to, parse_mode: "HTML", text: t }); out.push(r.ok ? r.result.message_id : r.description); }
+      if (b.fines) for (const f of b.fines) await putJ(env, `fine:${f.code}`, f);
+      return new Response(JSON.stringify({ to: b.to || "owner", out }), { headers: { "content-type": "application/json" } });
+    }
     if (url.pathname === "/staffping") { // sinov: KV ping:key bilan; staff:chat bo'lsa guruhga, aks holda egasiga
       const pk = await env.KV.get("ping:key");
       if (!pk || url.searchParams.get("key") !== pk) return new Response("forbidden", { status: 403 });

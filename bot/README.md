@@ -50,3 +50,10 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
   Har kuni ertalab EduTizim `edutizim_timetable_list` dan yangilanadi (scheduled task). Rayxona Temirova kiritilmaydi.
 - Cron `*/5 * * * *`: dars boshlangandan 0–10 daqiqa ichida bir marta xabar (`staffsent:` kaliti). wrapClosed har soat :05 da.
 - Xabar matnida "bot" so'zi yo'q (egasi: ustozlar bot ekanini bilmasin).
+
+## Davomat jarimalari (egasi, 22-dekabr) — SINOV: xabarlar faqat egasiga
+- Davomat dars boshlanishidan hisoblanadi (birinchi belgi vaqti = attendance markHistory[0].date, guruh bo'yicha eng ertasi):
+  15 daqiqadan kech — 30 000; 45 daqiqadan kech — "Jarima summasi o'zgartirildi" 50 000; dars tugaguncha (yoki 23:39 gacha) qilinmasa — 150 000.
+- Har jarimaga kod: `J-YYMMDD-NN`. KV `fine:<kod>`. Sessiyadan `/notify` (POST, bir martalik KV `ping:key`) orqali yuboriladi.
+- Tekshiruv nuqtalari: har dars uchun start+15, start+45, end (+1 daq) va 23:39 kunlik yakun. EduTizim: edutizim_attendance_history
+  (state attended/unreasonable/reasonable, groupId, limit 1). O'qituvchi ismlari va jarimalar REPOGA YOZILMAYDI (repo ochiq).
