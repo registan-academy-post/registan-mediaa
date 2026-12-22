@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-22-1500-rus-tabrik",
+ "not_before": "2026-12-22T15:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-22/1500_rus_tabrik.jpg?v=1",
+    "caption": "🎄🇷🇺 <b>Ruscha Yangi yil tabriklari — xatosiz!</b>\n\nUstozingiz, qo'shningiz yoki do'stingizni ruscha tabriklamoqchimisiz? Mana tayyor iboralar 👇\n\n1️⃣ <b>С Новым годом!</b> — Yangi yil bilan! (1-yanvar va undan keyin)\n2️⃣ <b>С наступающим (Новым годом)!</b> — Kirib kelayotgan Yangi yil bilan! (31-dekabrgacha aytiladi)\n3️⃣ <b>Поздравляю с Новым годом!</b> — «поздравляю <b>с</b> + чем?»: с праздником, с днём рождения\n4️⃣ <b>Желаю счастья, здоровья и успехов!</b> — «желаю + чего?»: счастья, здоровья, удачи\n\n❌ <b>Ko'p xato:</b> «Желаю счастье» emas — <b>счастья</b>! «Желаю» dan keyin so'z «чего?» savoliga javob beradi.\n\n💡 Kattalarga: <b>«Поздравляю Вас…»</b>, do'stga: <b>«Поздравляю тебя…»</b>\n\n💬 Izohda ruscha tabrik yozing — kim eng chiroyli tabriklaydi? ✍️\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 4006,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797933651,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6ZrKkpTnv-843TiQPUlzXsasUvYEAACYxFrGx0nVFHepU6yrL8WuwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADYxFrGx0nVFF4",
+      "file_size": 1857,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6ZrKkpTnv-843TiQPUlzXsasUvYEAACYxFrGx0nVFHepU6yrL8WuwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADYxFrGx0nVFFy",
+      "file_size": 30391,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6ZrKkpTnv-843TiQPUlzXsasUvYEAACYxFrGx0nVFHepU6yrL8WuwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADYxFrGx0nVFF9",
+      "file_size": 135332,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6ZrKkpTnv-843TiQPUlzXsasUvYEAACYxFrGx0nVFHepU6yrL8WuwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADYxFrGx0nVFF-",
+      "file_size": 289526,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6ZrKkpTnv-843TiQPUlzXsasUvYEAACYxFrGx0nVFHepU6yrL8WuwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADYxFrGx0nVFF8",
+      "file_size": 823119,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "🎄🇷🇺 Ruscha Yangi yil tabriklari — xatosiz!\n\nUstozingiz, qo'shningiz yoki do'stingizni ruscha tabriklamoqchimisiz? Mana tayyor iboralar 👇\n\n1️⃣ С Новым годом! — Yangi yil bilan! (1-yanvar va undan keyin)\n2️⃣ С наступающим (Новым годом)! — Kirib kelayotgan Yangi yil bilan! (31-dekabrgacha aytiladi)\n3️⃣ Поздравляю с Новым годом! — «поздравляю с + чем?»: с праздником, с днём рождения\n4️⃣ Желаю счастья, здоровья и успехов! — «желаю + чего?»: счастья, здоровья, удачи\n\n❌ Ko'p xato: «Желаю счастье» emas — счастья! «Желаю» dan keyin so'z «чего?» savoliga javob beradi.\n\n💡 Kattalarga: «Поздравляю Вас…», do'stga: «Поздравляю тебя…»\n\n💬 Izohda ruscha tabrik yozing — kim eng chiroyli tabriklaydi? ✍️\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 38,
+      "type": "bold"
+     },
+     {
+      "offset": 146,
+      "length": 14,
+      "type": "bold"
+     },
+     {
+      "offset": 210,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 305,
+      "length": 25,
+      "type": "bold"
+     },
+     {
+      "offset": 345,
+      "length": 1,
+      "type": "bold"
+     },
+     {
+      "offset": 390,
+      "length": 34,
+      "type": "bold"
+     },
+     {
+      "offset": 472,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 506,
+      "length": 7,
+      "type": "bold"
+     },
+     {
+      "offset": 585,
+      "length": 17,
+      "type": "bold"
+     },
+     {
+      "offset": 613,
+      "length": 18,
+      "type": "bold"
+     },
+     {
+      "offset": 703,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 703,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 729,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 729,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 747,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 788,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 788,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 804,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 804,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 821,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 821,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-22T10:00:51.188577+00:00"
+}
