@@ -978,7 +978,9 @@ export default {
       if (!pk || url.searchParams.get("key") !== pk) return new Response("forbidden", { status: 403 });
       await env.KV.delete("ping:key");
       const staff = await env.KV.get("staff:chat"), to = staff || admins(env)[0], n = tashNow();
-      const r = await tg(env, "sendMessage", { chat_id: to, parse_mode: "HTML", text: `🔔 <b>${n.hm} — dars boshlandi</b> (sinov xabari)\n👨‍🏫 Ustoz ismi\n📚 Guruh nomi\n\n✅ Davomatni EduTizimda belgilashni unutmang!` });
+      const now = (await staffLessons(env, n)).filter(l => hm2min(l.start) <= n.min && n.min < hm2min(l.end || l.start) + 1);
+      const text = now.length ? `🔔 <b>Hozir davom etayotgan darslar (${n.hm})</b>\n\n` + now.map(l => `⏰ ${l.start}–${l.end} · 👨‍🏫 ${esc(l.teacher)}\n📚 ${esc(l.group)}`).join("\n\n") + "\n\n✅ Davomatni EduTizimda belgilashni unutmang!" : `📋 Hozir (${n.hm}) dars yo'q.`;
+      const r = await tg(env, "sendMessage", { chat_id: to, parse_mode: "HTML", text });
       return new Response(JSON.stringify({ to: staff ? "staff" : "owner", ok: r.ok, err: r.description || null }), { headers: { "content-type": "application/json" } });
     }
     if (url.pathname === "/diag") { // kanal va izohlar guruhi holati (faqat kalit bilan)
