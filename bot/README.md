@@ -42,3 +42,11 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
 - Menyu: «📚 Kurslar» (10 fan: umumiy, kurs haqida, darsliklar, ustozlar, savollar), «ℹ️ Biz haqimizda» (nega Registon, tarix, Prezident tashrifi,
   natijalar, ustozlar, 3 qadam, FAQ, manzil), «📊 Darajamni bilish» (saytdagi daraja testlari; natija adminlarga boradi — lid).
 - Sayt yangilansa: site.json ni qayta yasab KV `site` ga yuklash kifoya (kod o'zgarmaydi).
+
+## STAFF guruhi — dars boshlandi + davomat eslatmasi (22-dekabr)
+- Bot ustozlar guruhida (STAFF) admin. Guruhda admin `/staff` yozadi -> KV `staff:chat`. `/bugun` — bugungi darslar.
+- Antispam va izohlarga avto-javob endi FAQAT kanalning izohlar guruhida (KV `linked_chat`); boshqa guruhlar `grp:<id>` ga yoziladi.
+- Jadval: KV `staff:tt` = `{updated, source, lessons:[{date:"YYYY-MM-DD"| wd:[1..7], start, end, teacher, group, tg?}]}`.
+  Har kuni ertalab EduTizim `edutizim_timetable_list` dan yangilanadi (scheduled task). Rayxona Temirova kiritilmaydi.
+- Cron `*/5 * * * *`: dars boshlangandan 0–10 daqiqa ichida bir marta xabar (`staffsent:` kaliti). wrapClosed har soat :05 da.
+- Xabar matnida "bot" so'zi yo'q (egasi: ustozlar bot ekanini bilmasin).

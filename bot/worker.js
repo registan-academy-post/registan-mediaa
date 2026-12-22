@@ -347,6 +347,55 @@ async function antispam(env, m) {
   for (const a of admins(env)) await send(env, a, `🛡 <b>Izohlarda himoya</b>\n\n${action}\n👤 ${who}\n🔎 Sabab: ${why}\n\n📝 ${esc(text.trim().slice(0, 300))}`);
 }
 
+// ---------- STAFF: ustozlar guruhi — dars boshlandi + davomat eslatmasi (22-dekabr) ----------
+// Antispam/izohga javob FAQAT kanalning izohlar guruhida. Boshqa guruhlar KV grp:<id> ga yoziladi.
+// STAFF guruhi: KV staff:chat (admin guruhda /staff yozadi yoki nomida "staff" bo'lsa avtomatik).
+// Jadval: KV staff:tt = {updated, source, lessons:[{wd:[1..7] (1=Du), start:"HH:MM", end, teacher, group, tg?}]}
+//   wd yo'q bo'lsa {date:"YYYY-MM-DD"} (EduTizim timetable dan kunlik). Cron har 5 daqiqada (*/5).
+async function linkedChat(env) {
+  let c = await env.KV.get("linked_chat");
+  if (c === null) { const ch = await tg(env, "getChat", { chat_id: "@RegistanLC_Academy" }); c = String(ch.result?.linked_chat_id || ""); await env.KV.put("linked_chat", c, { expirationTtl: 86400 }); }
+  return c;
+}
+async function onGroup(env, m) {
+  const chat = String(m.chat.id);
+  if (chat === await linkedChat(env)) return antispam(env, m);
+  const k = `grp:${chat}`;
+  if (!(await env.KV.get(k))) await putJ(env, k, { title: m.chat.title, type: m.chat.type, ts: new Date().toISOString() });
+  const staff = await env.KV.get("staff:chat"), text = (m.text || "").trim().toLowerCase(), uid = m.from?.id;
+  const cmd = text.split(/[\s@]/)[0];
+  if (cmd === "/staff" && uid && (isAdmin(env, uid) || await isGroupAdmin(env, m.chat.id, uid))) {
+    await env.KV.put("staff:chat", chat);
+    return send(env, chat, "✅ Bu guruh <b>STAFF</b> sifatida ulandi.\n\n🔔 Har bir dars boshlanganda shu yerga xabar va davomat eslatmasi keladi.\n📋 Bugungi darslar: /bugun");
+  }
+  if (!staff && /staff/i.test(m.chat.title || "")) await env.KV.put("staff:chat", chat);
+  if (chat === (staff || ((/staff/i.test(m.chat.title || "")) ? chat : "")) && cmd === "/bugun") return send(env, chat, await staffToday(env));
+}
+function tashNow() { const d = new Date(Date.now() + 5 * 3600e3); return { date: d.toISOString().slice(0, 10), hm: d.toISOString().slice(11, 16), wd: d.getUTCDay() || 7, min: d.getUTCHours() * 60 + d.getUTCMinutes() }; }
+const hm2min = (t) => { const [h, m] = String(t).split(":").map(Number); return h * 60 + m; };
+async function staffLessons(env, n) {
+  const tt = await getJ(env, "staff:tt"); if (!tt?.lessons) return [];
+  return tt.lessons.filter(l => l.date ? l.date === n.date : (l.wd || []).includes(n.wd)).sort((a, b) => hm2min(a.start) - hm2min(b.start));
+}
+async function staffToday(env) {
+  const n = tashNow(), ls = await staffLessons(env, n);
+  if (!ls.length) return "📋 Bugun jadvalda dars yo'q.";
+  return "📋 <b>Bugungi darslar</b>\n\n" + ls.map(l => `⏰ ${l.start}${l.end ? "–" + l.end : ""} · ${esc(l.teacher)} · ${esc(l.group)}`).join("\n");
+}
+async function staffTick(env) {
+  const chat = await env.KV.get("staff:chat"); if (!chat) return;
+  const n = tashNow();
+  for (const l of await staffLessons(env, n)) {
+    const d = n.min - hm2min(l.start);
+    if (d < 0 || d > 10) continue;                       // boshlangandan 0–10 daqiqa ichida, bir marta
+    const key = `staffsent:${n.date}:${l.start}:${l.group}`;
+    if (await env.KV.get(key)) continue;
+    await env.KV.put(key, "1", { expirationTtl: 2 * 86400 });
+    const who = l.tg ? ` ${esc(l.tg)}` : "";
+    await send(env, chat, `🔔 <b>${esc(l.start)} — dars boshlandi</b>\n👨‍🏫 ${esc(l.teacher)}${who}\n📚 ${esc(l.group)}\n\n✅ Davomatni EduTizimda belgilashni unutmang!`);
+  }
+}
+
 // ---------- SAYT BO'LIMLARI (3-dekabr) ----------
 // KV "site" = bot/site.json (registanlc-academy-branch.netlify.app dan, egasi tuzatishlari bilan). Inline tugmalar faqat shaxsiy chatda.
 const B = (text, data) => ({ text, callback_data: data });
@@ -834,10 +883,9 @@ api("state").then(function (j) {
 </script></body></html>`;
 
 async function onMessage(env, m) {
-  if (m.chat.type === "group" || m.chat.type === "supergroup") return antispam(env, m);
+  if (m.chat.type === "group" || m.chat.type === "supergroup") return onGroup(env, m);
   if (!m.from) return;
   const uid = m.from.id, chat = m.chat.id, text = (m.text || "").trim();
-  if (m.chat.type === "group" || m.chat.type === "supergroup") return antispam(env, m);
   if (m.chat.type !== "private") return;
   await ensureUser(env, m.from);
   if (text.startsWith("/start")) {
@@ -952,5 +1000,5 @@ export default {
     }
     return new Response("Registan Academy test bot ishlayapti ✅", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
-  async scheduled(event, env, ctx) { ctx.waitUntil(wrapClosed(env)); },
+  async scheduled(event, env, ctx) { ctx.waitUntil(staffTick(env)); if (new Date(event.scheduledTime || Date.now()).getUTCMinutes() === 5) ctx.waitUntil(wrapClosed(env)); },
 };
