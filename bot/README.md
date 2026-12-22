@@ -53,7 +53,8 @@ Cloudflare Worker `registan-test-bot` (hisob: egasining Cloudflare hisobi), KV: 
 
 ## Davomat jarimalari (egasi, 22-dekabr) — SINOV: xabarlar faqat egasiga
 - Davomat dars boshlanishidan hisoblanadi (birinchi belgi vaqti = attendance markHistory[0].date, guruh bo'yicha eng ertasi):
-  15 daqiqadan kech — 30 000; 45 daqiqadan kech — "Jarima summasi o'zgartirildi" 50 000; dars tugaguncha (yoki 23:39 gacha) qilinmasa — 150 000.
+  Ko'pi bilan 3 xabar, bitta kod bilan (egasi, 22-dek): start+15 qilinmagan — 30 000; start+45 qilinmagan — "Jarima yangilandi" 50 000;
+  23:39 gacha qilinmagan — 150 000. Har xabar oxirida: "Hurmatli ustoz, bu jarima oyligingizdan kesib tashlanadi. Tartib-intizomga jiddiy rioya qilaylik."
 - Har jarimaga kod: `J-YYMMDD-NN`. KV `fine:<kod>`. Sessiyadan `/notify` (POST, bir martalik KV `ping:key`) orqali yuboriladi.
-- Tekshiruv nuqtalari: har dars uchun start+15, start+45, end (+1 daq) va 23:39 kunlik yakun. EduTizim: edutizim_attendance_history
+- Tekshiruv nuqtalari: har dars uchun start+15, start+45 va 23:39 kunlik yakun. EduTizim: edutizim_attendance_history
   (state attended/unreasonable/reasonable, groupId, limit 1). O'qituvchi ismlari va jarimalar REPOGA YOZILMAYDI (repo ochiq).
