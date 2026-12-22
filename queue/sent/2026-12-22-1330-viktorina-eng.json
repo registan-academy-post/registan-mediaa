@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-22-1330-viktorina-eng",
+ "not_before": "2026-12-22T13:30:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-22/1330_viktorina_eng.jpg?v=1",
+    "caption": "❄️🇬🇧 <b>QISHKI INGLIZ TILI VIKTORINASI!</b> 🇬🇧❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Bugun 19:30 da — <b>yangi ingliz tili testi</b> boshlanadi! TOP-3 ga sertifikat va 🎡 sovg'ali baraban!\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "1) «Snowman» so'zining ko'plik shakli qaysi? ⛄",
+    "options": [
+     "snowmans",
+     "snowmen",
+     "snowmens",
+     "snowman"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "man → men, shuning uchun snowman → snowmen (xuddi woman → women kabi)."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "2) She ___ skiing every winter. ⛷",
+    "options": [
+     "go",
+     "goes",
+     "going",
+     "gone"
+    ],
+    "type": "quiz",
+    "correct_option_id": 1,
+    "is_anonymous": true,
+    "explanation": "Present Simple: he/she/it bilan fe'lga -s/-es qo'shiladi: she goes."
+   }
+  },
+  {
+   "method": "sendPoll",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "question": "3) We celebrate New Year ___ January 1st. 🎆",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "by"
+    ],
+    "type": "quiz",
+    "correct_option_id": 2,
+    "is_anonymous": true,
+    "explanation": "Aniq sana bilan «on» ishlatiladi: on January 1st. Oy bilan — in January."
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 4002,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797928257,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6JrKjVBLxmaNI28-cOofH3SoGS6XAACThBrG45nXVELgQs84C0FbwEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADThBrG45nXVF4",
+      "file_size": 1879,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6JrKjVBLxmaNI28-cOofH3SoGS6XAACThBrG45nXVELgQs84C0FbwEAAwIAA20AAz0E",
+      "file_unique_id": "AQADThBrG45nXVFy",
+      "file_size": 32421,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6JrKjVBLxmaNI28-cOofH3SoGS6XAACThBrG45nXVELgQs84C0FbwEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADThBrG45nXVF9",
+      "file_size": 132091,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6JrKjVBLxmaNI28-cOofH3SoGS6XAACThBrG45nXVELgQs84C0FbwEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADThBrG45nXVF-",
+      "file_size": 255943,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6JrKjVBLxmaNI28-cOofH3SoGS6XAACThBrG45nXVELgQs84C0FbwEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADThBrG45nXVF8",
+      "file_size": 655766,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "❄️🇬🇧 QISHKI INGLIZ TILI VIKTORINASI! 🇬🇧❄️\n\nPastdagi 3 ta so'rovnomada javobni belgilang — to'g'ri javob va izoh darhol chiqadi 👇\n\n🏆 Uchala savolga ham to'g'ri javob berdingizmi? Izohda «3/3» deb yozing!\n\n⏳ Bugun 19:30 da — yangi ingliz tili testi boshlanadi! TOP-3 ga sertifikat va 🎡 sovg'ali baraban!\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 7,
+      "length": 31,
+      "type": "bold"
+     },
+     {
+      "offset": 229,
+      "length": 23,
+      "type": "bold"
+     },
+     {
+      "offset": 313,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 313,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 339,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 339,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 357,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 398,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 398,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 414,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 414,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 431,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 431,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 4003,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797928257,
+    "poll": {
+     "id": "5283034297790371642",
+     "question": "1) «Snowman» so'zining ko'plik shakli qaysi? ⛄",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "snowmans",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "snowmen",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "snowmens",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "snowman",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "man → men, shuning uchun snowman → snowmen (xuddi woman → women kabi).",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 4004,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797928258,
+    "poll": {
+     "id": "5283034297790371643",
+     "question": "2) She ___ skiing every winter. ⛷",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "go",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "goes",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "going",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "gone",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 1,
+     "correct_option_ids": [
+      1
+     ],
+     "explanation": "Present Simple: he/she/it bilan fe'lga -s/-es qo'shiladi: she goes.",
+     "explanation_entities": []
+    }
+   }
+  },
+  {
+   "ok": true,
+   "result": {
+    "message_id": 4005,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797928258,
+    "poll": {
+     "id": "5283034297790371644",
+     "question": "3) We celebrate New Year ___ January 1st. 🎆",
+     "options": [
+      {
+       "persistent_id": "0",
+       "text": "in",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "1",
+       "text": "at",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "2",
+       "text": "on",
+       "voter_count": 0
+      },
+      {
+       "persistent_id": "3",
+       "text": "by",
+       "voter_count": 0
+      }
+     ],
+     "total_voter_count": 0,
+     "is_closed": false,
+     "is_anonymous": true,
+     "allows_multiple_answers": false,
+     "allows_revoting": false,
+     "members_only": false,
+     "type": "quiz",
+     "correct_option_id": 2,
+     "correct_option_ids": [
+      2
+     ],
+     "explanation": "Aniq sana bilan «on» ishlatiladi: on January 1st. Oy bilan — in January.",
+     "explanation_entities": []
+    }
+   }
+  }
+ ],
+ "posted_at": "2026-12-22T08:30:58.722569+00:00"
+}
