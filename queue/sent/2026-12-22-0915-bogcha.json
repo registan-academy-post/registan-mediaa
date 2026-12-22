@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-22-0915-bogcha",
+ "not_before": "2026-12-22T09:15:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-22/0915_bogcha.jpg?v=1",
+    "caption": "👶❄️ <b>TA'TILDA BOG'CHALAR ISHLAYDIMI? — HA!</b>\n\nMaktablarda qishki ta'til boshlandi (21-dekabr – 17-yanvar). Kichkintoyi bor ota-onalar uchun muhim 👇\n\n✅ <b>Bog'chalar</b> — davlat, nodavlat va oilaviy bog'chalar odatdagi tartibda ishlaydi\n🚫 <b>Maktablardagi bir yillik tayyorlov guruhlari</b> — ta'til davomida vaqtincha to'xtatiladi\n✅ <b>Bog'chalardagi tayyorlov guruhlari</b> — odatdagidek davom etadi\n\n💡 Farzandingiz maktabdagi tayyorlov guruhiga borsa, ta'tilni uyda foydali o'tkazing: har kuni 15 daqiqa kitob, harflar va sanash o'yinlari 📚\n\nBu xabarni boshqa ota-onalarga ham yuboring! 📲\n\nManba: gazeta.uz (17-dekabr), infoedu.uz, talimxabarlari.uz\n\n📌 <a href=\"https://registan.edutizim.uz/order/entry/?survey=s33\"><b>Bepul darsga yozilish</b></a>\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 4000,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797912961,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6BrKfmBugZa8ltjmcbpucdSXQ1cjAACyBFrG54nVFFZ9JFbyOB-nQEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADyBFrG54nVFF4",
+      "file_size": 1828,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6BrKfmBugZa8ltjmcbpucdSXQ1cjAACyBFrG54nVFFZ9JFbyOB-nQEAAwIAA20AAz0E",
+      "file_unique_id": "AQADyBFrG54nVFFy",
+      "file_size": 32039,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6BrKfmBugZa8ltjmcbpucdSXQ1cjAACyBFrG54nVFFZ9JFbyOB-nQEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADyBFrG54nVFF9",
+      "file_size": 131928,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6BrKfmBugZa8ltjmcbpucdSXQ1cjAACyBFrG54nVFFZ9JFbyOB-nQEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADyBFrG54nVFF-",
+      "file_size": 258624,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6BrKfmBugZa8ltjmcbpucdSXQ1cjAACyBFrG54nVFFZ9JFbyOB-nQEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADyBFrG54nVFF8",
+      "file_size": 665261,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "👶❄️ TA'TILDA BOG'CHALAR ISHLAYDIMI? — HA!\n\nMaktablarda qishki ta'til boshlandi (21-dekabr – 17-yanvar). Kichkintoyi bor ota-onalar uchun muhim 👇\n\n✅ Bog'chalar — davlat, nodavlat va oilaviy bog'chalar odatdagi tartibda ishlaydi\n🚫 Maktablardagi bir yillik tayyorlov guruhlari — ta'til davomida vaqtincha to'xtatiladi\n✅ Bog'chalardagi tayyorlov guruhlari — odatdagidek davom etadi\n\n💡 Farzandingiz maktabdagi tayyorlov guruhiga borsa, ta'tilni uyda foydali o'tkazing: har kuni 15 daqiqa kitob, harflar va sanash o'yinlari 📚\n\nBu xabarni boshqa ota-onalarga ham yuboring! 📲\n\nManba: gazeta.uz (17-dekabr), infoedu.uz, talimxabarlari.uz\n\n📌 Bepul darsga yozilish\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 5,
+      "length": 37,
+      "type": "bold"
+     },
+     {
+      "offset": 150,
+      "length": 10,
+      "type": "bold"
+     },
+     {
+      "offset": 232,
+      "length": 44,
+      "type": "bold"
+     },
+     {
+      "offset": 320,
+      "length": 34,
+      "type": "bold"
+     },
+     {
+      "offset": 582,
+      "length": 9,
+      "type": "url"
+     },
+     {
+      "offset": 605,
+      "length": 10,
+      "type": "url"
+     },
+     {
+      "offset": 617,
+      "length": 17,
+      "type": "url"
+     },
+     {
+      "offset": 639,
+      "length": 21,
+      "type": "text_link",
+      "url": "https://registan.edutizim.uz/order/entry/?survey=s33"
+     },
+     {
+      "offset": 639,
+      "length": 21,
+      "type": "bold"
+     },
+     {
+      "offset": 665,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 665,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 683,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 724,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 724,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 740,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 740,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 757,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 757,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-22T04:16:01.655819+00:00"
+}
