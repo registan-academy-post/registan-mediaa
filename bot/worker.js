@@ -973,6 +973,14 @@ export default {
       if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
       return new Response(JSON.stringify(await getJ(env, "dbg"), null, 1), { headers: { "content-type": "application/json; charset=utf-8" } });
     }
+    if (url.pathname === "/staffping") { // sinov: KV ping:key bilan; staff:chat bo'lsa guruhga, aks holda egasiga
+      const pk = await env.KV.get("ping:key");
+      if (!pk || url.searchParams.get("key") !== pk) return new Response("forbidden", { status: 403 });
+      await env.KV.delete("ping:key");
+      const staff = await env.KV.get("staff:chat"), to = staff || admins(env)[0], n = tashNow();
+      const r = await tg(env, "sendMessage", { chat_id: to, parse_mode: "HTML", text: `🔔 <b>${n.hm} — dars boshlandi</b> (sinov xabari)\n👨‍🏫 Ustoz ismi\n📚 Guruh nomi\n\n✅ Davomatni EduTizimda belgilashni unutmang!` });
+      return new Response(JSON.stringify({ to: staff ? "staff" : "owner", ok: r.ok, err: r.description || null }), { headers: { "content-type": "application/json" } });
+    }
     if (url.pathname === "/diag") { // kanal va izohlar guruhi holati (faqat kalit bilan)
       if (url.searchParams.get("key") !== env.WEBHOOK_SECRET) return new Response("forbidden", { status: 403 });
       const me = await tg(env, "getMe", {}), ch = await tg(env, "getChat", { chat_id: "@RegistanLC_Academy" });
