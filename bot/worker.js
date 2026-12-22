@@ -982,6 +982,7 @@ export default {
       if (!pk || b.key !== pk) return new Response("forbidden", { status: 403 });
       await env.KV.delete("ping:key");
       const to = b.to === "staff" ? await env.KV.get("staff:chat") : admins(env)[0];
+      if (b.op === "admins") { const r = await tg(env, "getChatAdministrators", { chat_id: await env.KV.get("staff:chat") }); return new Response(JSON.stringify((r.result || []).map(a => ({ id: a.user.id, name: [a.user.first_name, a.user.last_name].filter(Boolean).join(" "), username: a.user.username || null, bot: a.user.is_bot }))), { headers: { "content-type": "application/json" } }); }
       const out = [];
       for (const t of (b.texts || [b.text]).filter(Boolean)) { const r = await tg(env, "sendMessage", { chat_id: to, parse_mode: "HTML", text: t }); out.push(r.ok ? r.result.message_id : r.description); }
       if (b.fines) for (const f of b.fines) await putJ(env, `fine:${f.code}`, f);
