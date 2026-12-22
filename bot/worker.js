@@ -369,6 +369,10 @@ async function onGroup(env, m) {
     return send(env, chat, "✅ Bu guruh <b>STAFF</b> sifatida ulandi.\n\n🔔 Har bir dars boshlanganda shu yerga xabar va davomat eslatmasi keladi.\n📋 Bugungi darslar: /bugun");
   }
   if (!staff && /staff/i.test(m.chat.title || "")) await env.KV.put("staff:chat", chat);
+  if (m.from && !m.from.is_bot && chat === (staff || chat) && /staff/i.test(m.chat.title || "") || (m.from && staff === chat)) {
+    const mk = `staffmem:${m.from.id}`;               // ustozlarni tanish uchun: ism + username (jadvaldagi "tg" ga qo'yiladi)
+    if (!(await env.KV.get(mk))) await putJ(env, mk, { name: [m.from.first_name, m.from.last_name].filter(Boolean).join(" "), username: m.from.username || null, ts: new Date().toISOString() });
+  }
   if (chat === (staff || ((/staff/i.test(m.chat.title || "")) ? chat : "")) && cmd === "/bugun") return send(env, chat, await staffToday(env));
 }
 function tashNow() { const d = new Date(Date.now() + 5 * 3600e3); return { date: d.toISOString().slice(0, 10), hm: d.toISOString().slice(11, 16), wd: d.getUTCDay() || 7, min: d.getUTCHours() * 60 + d.getUTCMinutes() }; }
