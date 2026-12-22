@@ -216,3 +216,4 @@
 {"date":"2026-12-22","slot":"09:15","kind":"yangilik","design":"render3:glass","layout":"glass","topic":"Ta'tilda bog'chalar ishlaydi; maktabdagi tayyorlov guruhlari 21-dek–17-yan to'xtaydi, bog'chadagisi davom etadi (gazeta.uz 17-dek, infoedu.uz, talimxabarlari.uz)","message_id":4000}
 {"date":"2026-12-22","slot":"12:00","kind":"qabul","fan":"ingliz","design":"render3:orange","layout":"orange","topic":"MR_Jons_IELTS_M/W/F_19:00 (1 o'quvchi, snapshot 12-01 — EduTizim uzilgan)","message_id":4001}
 {"date":"2026-12-22","slot":"13:30","kind":"viktorina","fan":"ingliz","design":"render3:top","layout":"top","topic":"qishki: snowmen / she goes / on January 1st (rasm + 3 quiz poll); seshanba","message_id":4002}
+{"date":"2026-12-22","slot":"15:00","kind":"maslahat","fan":"rus","design":"render3:notes","layout":"notes","topic":"Yangi yil tabriklari: С Новым годом / С наступающим / поздравляю с + чем / желаю + чего (счастья, xato: счастье); Вас/тебя","message_id":4006}
