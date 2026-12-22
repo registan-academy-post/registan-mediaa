@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-22-1700-mandarin",
+ "not_before": "2026-12-22T17:00:00+05:00",
+ "steps": [
+  {
+   "method": "sendPhoto",
+   "params": {
+    "chat_id": "@RegistanLC_Academy",
+    "photo": "https://raw.githubusercontent.com/registan-academy-post/registan-mediaa/main/posts/2026-12-22/1700_mandarin.jpg?v=1",
+    "caption": "✅ <b>Kechagi javob: A — Avgust!</b> Bu oylarning bosh harflari: Yanvar, Fevral, Mart, Aprel, May, Iyun, Iyul — keyingisi <b>A</b>vgust 📅\n\n🍊 <b>MANTIQIY SAVOL!</b>\n\nOnam savatdagi <b>3 ta mandarinni 3 farzandiga</b> bittadan bo'lib berdi.\nHar bir farzand bittadan mandarin oldi, lekin savatda <b>baribir bitta mandarin qoldi</b> 🤔\n\nBu qanday bo'lishi mumkin?\n\n🅰️ Onam bittasini yashirib qo'ygan\n🅱️ Bir farzand mandarinni savati bilan oldi\n🅲 Mandarinlar 4 ta bo'lgan\n\n💡 Maslahat: mandarin savatdan chiqmagan bo'lishi ham mumkin 😉\n\n💬 <b>Javobingizni izohlarda yozing! To'g'ri javob ertangi postda</b> 👇\n\n📞 <b>+998935512700</b>\n\n📲 <b>Bizni ijtimoiy tarmoqlarda kuzating:</b>\n\n✈️ <a href=\"https://t.me/RegistanLC_Academy\"><b>Telegram</b></a>  |  📸 <a href=\"https://instagram.com/registanlc_academy\"><b>Instagram</b></a>  |  📍 <a href=\"https://goo.gl/maps/ziHA5ukgVtbGmwwR6\"><b>Manzil</b></a>",
+    "parse_mode": "HTML"
+   }
+  }
+ ],
+ "results": [
+  {
+   "ok": true,
+   "result": {
+    "message_id": 4007,
+    "sender_chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "chat": {
+     "id": -1001675672165,
+     "title": "Registan LC | Academy filiali",
+     "username": "RegistanLC_Academy",
+     "type": "channel"
+    },
+    "date": 1797940864,
+    "photo": [
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6drKmZ_fxhN3bdIKiJ-Yzj1a99eFQACiRBrGwtEXVEVjxElsaGY1QEAAwIAA3MAAz0E",
+      "file_unique_id": "AQADiRBrGwtEXVF4",
+      "file_size": 1991,
+      "width": 72,
+      "height": 90
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6drKmZ_fxhN3bdIKiJ-Yzj1a99eFQACiRBrGwtEXVEVjxElsaGY1QEAAwIAA20AAz0E",
+      "file_unique_id": "AQADiRBrGwtEXVFy",
+      "file_size": 27235,
+      "width": 256,
+      "height": 320
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6drKmZ_fxhN3bdIKiJ-Yzj1a99eFQACiRBrGwtEXVEVjxElsaGY1QEAAwIAA3gAAz0E",
+      "file_unique_id": "AQADiRBrGwtEXVF9",
+      "file_size": 97218,
+      "width": 640,
+      "height": 800
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6drKmZ_fxhN3bdIKiJ-Yzj1a99eFQACiRBrGwtEXVEVjxElsaGY1QEAAwIAA3kAAz0E",
+      "file_unique_id": "AQADiRBrGwtEXVF-",
+      "file_size": 181486,
+      "width": 1024,
+      "height": 1280
+     },
+     {
+      "file_id": "AgACAgQAAx0EY-C6ZQACD6drKmZ_fxhN3bdIKiJ-Yzj1a99eFQACiRBrGwtEXVEVjxElsaGY1QEAAwIAA3cAAz0E",
+      "file_unique_id": "AQADiRBrGwtEXVF8",
+      "file_size": 451075,
+      "width": 2048,
+      "height": 2560
+     }
+    ],
+    "caption": "✅ Kechagi javob: A — Avgust! Bu oylarning bosh harflari: Yanvar, Fevral, Mart, Aprel, May, Iyun, Iyul — keyingisi Avgust 📅\n\n🍊 MANTIQIY SAVOL!\n\nOnam savatdagi 3 ta mandarinni 3 farzandiga bittadan bo'lib berdi.\nHar bir farzand bittadan mandarin oldi, lekin savatda baribir bitta mandarin qoldi 🤔\n\nBu qanday bo'lishi mumkin?\n\n🅰️ Onam bittasini yashirib qo'ygan\n🅱️ Bir farzand mandarinni savati bilan oldi\n🅲 Mandarinlar 4 ta bo'lgan\n\n💡 Maslahat: mandarin savatdan chiqmagan bo'lishi ham mumkin 😉\n\n💬 Javobingizni izohlarda yozing! To'g'ri javob ertangi postda 👇\n\n📞 +998935512700\n\n📲 Bizni ijtimoiy tarmoqlarda kuzating:\n\n✈️ Telegram  |  📸 Instagram  |  📍 Manzil",
+    "caption_entities": [
+     {
+      "offset": 2,
+      "length": 26,
+      "type": "bold"
+     },
+     {
+      "offset": 114,
+      "length": 1,
+      "type": "bold"
+     },
+     {
+      "offset": 128,
+      "length": 15,
+      "type": "bold"
+     },
+     {
+      "offset": 160,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 266,
+      "length": 28,
+      "type": "bold"
+     },
+     {
+      "offset": 505,
+      "length": 59,
+      "type": "bold"
+     },
+     {
+      "offset": 572,
+      "length": 13,
+      "type": "phone_number"
+     },
+     {
+      "offset": 572,
+      "length": 13,
+      "type": "bold"
+     },
+     {
+      "offset": 590,
+      "length": 36,
+      "type": "bold"
+     },
+     {
+      "offset": 631,
+      "length": 8,
+      "type": "text_link",
+      "url": "https://t.me/RegistanLC_Academy"
+     },
+     {
+      "offset": 631,
+      "length": 8,
+      "type": "bold"
+     },
+     {
+      "offset": 647,
+      "length": 9,
+      "type": "text_link",
+      "url": "https://instagram.com/registanlc_academy"
+     },
+     {
+      "offset": 647,
+      "length": 9,
+      "type": "bold"
+     },
+     {
+      "offset": 664,
+      "length": 6,
+      "type": "text_link",
+      "url": "https://goo.gl/maps/ziHA5ukgVtbGmwwR6"
+     },
+     {
+      "offset": 664,
+      "length": 6,
+      "type": "bold"
+     }
+    ]
+   }
+  }
+ ],
+ "posted_at": "2026-12-22T12:01:04.098217+00:00"
+}
